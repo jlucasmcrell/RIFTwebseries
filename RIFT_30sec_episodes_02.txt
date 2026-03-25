@@ -1,0 +1,160 @@
+positive: Vertical 9:16. Medium tight two-shot, locked-off with 1% slow push-in. Photoreal live-action with raw 35mm grain, cold fluorescent overhead and amber emergency backup. Bunker corridor or kit room. Marcus (present) and Colt (future Marcus) stand facing each other — both large, muscular, same frame, same tattoo sleeves, same short blonde buzzed hair — but Colt's is streaked with silver, his face carries more lines, and his tactical uniform is worn thinner at the elbows. Both roll up a sleeve simultaneously. Colt points to a scar on his forearm — a specific one. Marcus looks at his own forearm. He has the same one. Colt points to another. Marcus looks. Same one there too. Colt points to a third — Marcus looks. His forearm is clear there. Colt taps his own scar. Looks at Marcus.
+
+Style: photorealistic bunker corridor, practical cold fluorescent and amber emergency lighting, locked camera with slow push-in, clean presentation.
+
+Audio: fabric rustle, quiet tension, clear voices. COLT (thick Boston accent, tapping the third scar, quietly): "This one you get on a Friday. Don't open it." MARCUS (thick Boston accent, looking at the blank spot on his own arm, flat): "You keep saying that." COLT (Boston accent, pulling sleeve down): "I keep being right." Beat. MARCUS (Boston accent, looking at Colt's forearm): "Because you're applying a Bayesian update across loop iterations. Scar density as your evidence base. Posterior probability converges on the same Friday event every time." Colt goes very still. He looks at Marcus. Long silence. MARCUS (Boston accent, already looking at the ceiling): "What." COLT (Boston accent, quiet): "Nobody said that. Not in any loop." MARCUS (Boston accent): "I figured it out myself. Don't write it down."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium tight shot on Vex, locked-off with 1% slow push-in. Photoreal live-action with raw 35mm grain, sickly jagged green light from the tear behind him, practical cold fluorescent overhead washing out at his edges. Bunker lab or corridor junction. Vex stands — too-long limbs, suit jacket that fits wrong at the elbows and shoulders, polished shoes that end with one too many toes, skin the color of overcast sky, eyes like processed documents, smile designed by committee. The RIFT tear behind him is green — jagged, wrong, corporate. He gestures pleasantly with too-long hands. His intro is a performance. Everything about it is deeply, deliberately wrong.
+
+Style: photorealistic bunker lab, practical sickly green tear light and cold fluorescent, locked camera with slow push-in, clean presentation.
+
+Audio: jagged green RIFT tear hiss, corporate ambient muzak beneath, clear voice. VEX (pleasant, measured, with a faint wrong resonance on certain syllables): "Apologies for the unannounced entry. We represent an interested party. We want your real estate — specifically, the space between your heartbeats. It's underutilized. We can offer competitive terms." Pause. "I'll leave the paperwork."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium three-shot — Marcus, Zara, Glyph each isolated in the frame as camera slowly sweeps, locked-off. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent overhead, RIFT's hairline tear pulsing violet close behind the group in the background. Bunker main lab. The RIFT breathes — a wet, proximate sound that seems to move closer behind the camera lens rather than away. Marcus goes rigid and reaches for his sidearm without drawing it, hand resting on grip, scanning. Zara's head snaps to her workstation instruments and she reads something — her jaw tightens. Glyph turns her head very slowly toward wherever the sound was and holds perfectly still, large pupil-less black eyes tracking something the camera cannot see. Three separate reactions. One thing.
+
+Style: photorealistic bunker main lab, practical cold fluorescent and violet RIFT lighting, locked camera with slow sweep, clean presentation.
+
+Audio: RIFT wet breath sound — organic, close, wrong — behind camera, bunker ventilation, tight silence, clear voices. MARCUS (thick Boston accent, low and controlled): "Nobody move." ZARA (thick Australian accent, reading instruments, tight): "It's right here. It's right here in the room." GLYPH (posh British accent, very quiet, tracking): "Yes. It has been here for some time. I was wondering when you would notice."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight medium shot, locked-off. Photoreal live-action with raw 35mm grain, single amber emergency light at end of corridor, near-dark. Bunker corridor late — Friday. Marcus stands alone with his sidearm drawn but low, watching the corridor end — large, muscular, mid-30s, short blonde buzzed hair, tattoo sleeves, tight black tactical uniform. The corridor is completely still. Nothing happens. He watches the RIFT's hairline tear — visible at the corridor's far wall, pulsing very faintly violet in the dark. He hasn't looked away from it in what appears to be a long time. He checks his watch. Looks back. The RIFT pulses. He watches it.
+
+Style: photorealistic bunker corridor at night, single practical amber emergency lighting, locked camera, clean presentation.
+
+Audio: total bunker silence except deep ventilation, faint RIFT violet pulse, distant pipe creak, clear voice. MARCUS (thick Boston accent, to himself, flat): "Colt said Friday. Since when does anything actually work on the timeline you're given." Pause. His eyes don't leave the tear. "Stand by."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight medium shot on Glyph, locked-off. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent overhead, realistic packaging detail. Bunker canteen. Glyph stands at the counter holding an open bag of Flamin' Hot Cheetos — unnervingly tall strikingly beautiful sharp-featured alien woman, iridescent-silver skin, dreadlock-like tentacles tied back, large pupil-less black almond-shaped eyes examining the snack with scientific intensity, small lipless mouth, extra-jointed fingers — she eats one. Processing. Eats another. Her expression doesn't change but her posture updates to one of considered appreciation. She looks toward the corridor and then looks back at the bag. She tucks it toward the wall, behind a rack.
+
+Style: photorealistic bunker canteen, practical cold fluorescent overhead lighting, locked camera, clean presentation.
+
+Audio: bag crinkle, Cheeto crunch, ventilation hum, clear voice. GLYPH (posh British accent, quiet and conspiratorial, to herself): "Do not tell Alcott. He will want to shoot the bag." She eats another one. A long pause. "He would be correct to."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Three-shot medium — Vex, Glyph, Marcus — locked-off with 1% slow push-in. Photoreal live-action with raw 35mm grain, sickly green tear light on Vex, cold fluorescent on Marcus and Glyph. Bunker lab junction. Vex stands at one end with his too-long limbs arranged pleasantly — corporate horror in a bad suit. Glyph faces him from the center — unnervingly tall, iridescent-silver skin, dreadlock-like tentacles tied back, large pupil-less black eyes, small lipless mouth. Marcus flanks behind Glyph — large, muscular, tattoo sleeves, hand resting on sidearm. Vex speaks to Glyph. His tone is that of a performance review delivered by something without empathy that has read a great deal about empathy.
+
+Style: photorealistic bunker lab junction, practical sickly green and cold fluorescent lighting, locked camera with slow push-in, clean presentation.
+
+Audio: green tear hiss, corporate muzak beneath, clear voices. VEX (pleasant, wrong resonance): "You've been flagged for a factory reset at the end of fiscal quarter. It's nothing personal — you're simply running legacy firmware in a growth environment." MARCUS (thick Boston accent, stepping forward, flat and cold): "Get away from her." Glyph puts one extra-jointed hand back to stop Marcus without looking at him. She does not look away from Vex. The room gets very quiet.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium shot, locked-off. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent overhead, realistic denim texture. Bunker bunk area. Round two: Glyph attempts jeans again, this time with Zara coaching — Zara: adorably petite East Asian teen (17), jet-black hair with vivid purple streaks, black rectangular glasses, black lab coat, plaid mini skirt, platform boots — crouching in front of Glyph holding one jeans leg open and pointing at it with firm instruction while Glyph looks down with scientific concentration. Glyph — unnervingly tall, iridescent-silver skin, dreadlock-like tentacles tied back, iridescent bodysuit beneath — lifts one extra-jointed foot toward the indicated leg hole. Misses. Corrects. Gets the foot in. Zara cheers quietly. Glyph lifts the other foot. She ends up sitting on the floor again. Zara sits down next to her. They both look at the jeans.
+
+Style: photorealistic bunker bunk area, practical cold fluorescent overhead lighting, locked camera, clean presentation.
+
+Audio: denim rustle, floor sit-down sound, quiet exhale from Zara, clear voices. ZARA (thick Australian accent, sitting on the floor beside Glyph, very reasonable): "Okay. We try again tomorrow." GLYPH (posh British accent, from the floor, composed): "I do not understand jeans. They are a conspiracy." ZARA (Australian accent): "Yeah. Pretty much."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up on Colt, locked-off with 1% slow push-in. Photoreal live-action with raw 35mm grain, single cold lamp overhead, deep shadow. Bunker corridor, late. Colt — future Marcus, large frame, silver-streaked blonde buzzed hair, same tattoo sleeves worn by time, same tactical uniform — stands in the corridor counting something under his breath, eyes fixed on a middle distance. He counts on his fingers. Gets to ten. Starts again. His voice is calm and even and this is clearly something he does to stay grounded. It is not reassuring to witness. Forty-seven, forty-eight. He stops. Presses his palm flat against the wall. Looks at his own hand.
+
+Style: photorealistic bunker corridor late-night, single practical cold lamp overhead, locked camera with slow push-in, clean presentation.
+
+Audio: deep bunker silence, distant ventilation, clear voice. COLT (thick Boston accent, very quiet, counting): "Forty-seven. Forty-eight." Pause. His hand on the wall. "I remember every one. That's the thing nobody tells you about the loops. You don't forget. Any of them. Every heartbeat. Consecutive." A very long pause. "Forty-nine."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight medium shot, locked-off with slow push-in. Photoreal live-action with raw Fujifilm aesthetic, single amber emergency light, deep shadow. Bunker corridor junction, night. Marcus stands at the junction — large, muscular, mid-30s, short blonde buzzed hair, tattoo sleeves, tight black tactical uniform — very still, listening. From behind the wall in front of him comes a voice. His own voice. It says his name. Then, quieter: "Let me in. It's cold." His hand is on his sidearm. His jaw tightens. He doesn't move for a long moment. Then he speaks to the wall.
+
+Style: photorealistic bunker corridor at night, single practical amber emergency lighting, locked camera with slow push-in, clean presentation.
+
+Audio: deep bunker silence, ventilation, and behind the wall — Marcus's own voice, slightly wrong pitch, too close: "Marcus. Let me in. It's cold." Then silence. MARCUS (thick Boston accent, to the wall, flat and controlled): "I don't open walls for things that sound like me. Move along."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up on Zara's workstation, then pulling back to include Zara, locked-off. Photoreal live-action with raw 35mm grain, violet CRT glow, cold fluorescent overhead. Bunker lab. Zara's workstation has a jar of craft glitter on it — open, vivid purple, the kind she uses for projects. The RIFT's hairline tear nearby pulses violet. Then: a suction pop. The glitter rises out of the jar as though sucked backward in time — every glittery flake lifting, reversing its fall, spiraling back into the jar. The jar lid pops back on by itself. The RIFT's tear closes with a satisfied soft pop. Zara watches this from her chair. She watched the whole thing. She looks at the closed jar. She looks at the RIFT space. She looks back.
+
+Style: photorealistic bunker lab, practical violet CRT and cold fluorescent lighting, locked camera, clean presentation.
+
+Audio: glitter reverse swirl sound, RIFT suction pop, lid pop, clear voice. ZARA (thick Australian accent, to the RIFT, measured): "Okay. You've got opinions about craft supplies now. That's where we are. Use your words." Beat. "...Rift."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight medium shot, locked-off. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent overhead. Bunker corridor. Marcus walks down a corridor — large, muscular, mid-30s, short blonde buzzed hair, tattoo sleeves, tight black tactical uniform with rolled sleeves — and nearly steps over one of Zara's salt circles on the floor. He stops. Steps carefully around it. Continues. Pauses. Looks back at it. Looks at the ceiling. Looks at his boots. Steps over another one a few feet further. He says nothing for a moment. Then speaks to the corridor.
+
+Style: photorealistic bunker corridor, practical cold fluorescent overhead lighting, locked camera, clean presentation.
+
+Audio: boots on concrete, fluorescent hum, clear voice. MARCUS (thick Boston accent, to the corridor, quiet and resigned): "I used to kick in doors. Now I'm stepping around witch circles like I'm visiting my nan. This is my career now. This is where my career went."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium shot, locked-off with 1% slow push-in. Photoreal live-action with raw 35mm grain, near-total dark with only RIFT violet as primary light source. Bunker corridor — the RIFT's hairline tear pulsing violet and present. Glyph stands in the dark some distance from the tear — unnervingly tall strikingly beautiful sharp-featured alien woman, iridescent-silver skin catching the violet like armor, dreadlock-like tentacles loose around her shoulders, large pupil-less black almond-shaped eyes fixed on the RIFT tear, small lipless mouth. She extends one extra-jointed finger toward the tear — not touching it, just pointing. The RIFT flinches. The violet light dims, the tear narrows slightly — a real, physical reaction, as though something behind it moved back from her finger. Glyph holds her position. The RIFT stays narrow. She slowly lowers her finger.
+
+Style: photorealistic bunker corridor at night, practical violet RIFT light as only source, near total dark, locked camera with slow push-in, clean presentation.
+
+Audio: RIFT violet pulse and the small sound of it dimming — a wet withdrawal sound, like breath held. Deep silence. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium two-shot — Zara at whiteboard, Marcus leaning in doorway — locked-off with 1% slow push-in. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent and violet CRT lighting. Bunker lab. Zara writes on a whiteboard covered in dense quantum physics equations — adorably petite East Asian teen (17), gorgeous, jet-black hair with vivid purple streaks, black rectangular glasses, black lab coat, chain necklace, plaid mini skirt, platform boots — and explains what she's doing. Marcus stands in the doorway — large, muscular, mid-30s, short blonde buzzed hair, tattoo sleeves, tight black tactical uniform — watching the board. He's been quiet. He speaks. What he says is not what Zara expects.
+
+Style: photorealistic bunker lab, practical cold fluorescent and CRT violet lighting, locked camera with slow push-in, clean presentation.
+
+Audio: chalk on board, marker squeak, fluorescent hum, clear voices. ZARA (thick Australian accent, pointing at equations): "The issue is the RIFT is behaving like a closed system, but the energy output doesn't balance—" MARCUS (thick Boston accent, looking at the board, quiet): "Because it's not closed. It's exchanging with something external — it's open thermodynamically. Your boundary condition's wrong." Long silence. ZARA (Australian accent, turning slowly to look at him): "Marcus." MARCUS (Boston accent, looking at his coffee mug): "What." ZARA (Australian accent): "Did you just — did you read topology?" MARCUS (Boston accent, flat, already leaving): "I read lots of things, Chen. Don't make it weird."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight medium shot, locked-off. Photoreal live-action with raw 35mm grain, amber emergency sidelighting, cold fluorescent overhead. Bunker corridor. Marcus walks and his shadow is cast on the wall by the amber light — large, solid, directionally correct. Then for exactly two seconds, his shadow points in a different direction — toward the RIFT's hairline tear at the far end of the corridor — while he keeps walking. Then the shadow snaps back. He stops. Looks at his shadow. Looks at the RIFT. Looks at his shadow again. It is behaving now. He speaks.
+
+Style: photorealistic bunker corridor, practical amber emergency sidelighting with cold fluorescent overhead, locked camera, clean presentation.
+
+Audio: boots on concrete, fluorescent hum, RIFT faint violet pulse, clear voice. MARCUS (thick Boston accent, to his own shadow, completely flat): "My shadow tried to leave without me." Pause. He looks at the RIFT. "You're both in trouble."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up on Glyph, locked-off. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent sidelighting, realistic aerosol can detail. Bunker bathroom doorway. Glyph holds a can of ocean breeze deodorant — unnervingly tall strikingly beautiful sharp-featured alien woman, iridescent-silver skin, dreadlock-like tentacles tied back, large pupil-less black almond-shaped eyes reading the label with intense scientific scrutiny, small lipless mouth, extra-jointed fingers. She reads. She looks at the label again. She reads the back. She spritzes it once. Sniffs the air. Studies the information the smell provides.
+
+Style: photorealistic bunker bathroom doorway, practical cold fluorescent sidelighting, locked camera, clean presentation.
+
+Audio: aerosol spray hiss, ventilation hum, clear voice. GLYPH (posh British accent, to herself, dry and precise): "'Ocean breeze.' There is no ocean in this bunker. There is no breeze." She spritzes again. "It smells of chemical longing and ambient sadness. I find this very human." She applies it. "I still find it offensive."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight medium shot on Marcus, locked-off. Photoreal live-action with raw 35mm grain, cold fluorescent overhead, amber emergency backup. Bunker corridor. Marcus stands alone — large, muscular, mid-30s, short blonde buzzed hair, piercing blue eyes, tattoo sleeves, tight black tactical uniform. He looks directly at the camera and speaks with the authority of a man who has learned this through extensive personal experience. His expression is completely neutral.
+
+Style: photorealistic bunker corridor, practical cold fluorescent and amber emergency lighting, locked camera, clean presentation.
+
+Audio: ventilation hum, bunker ambient, clear voice. MARCUS (thick Boston accent, level and absolutely serious): "Two rules in the bunker. If it whispers your name, don't answer. Anything could be whispering names — RIFT, entity, the walls, doesn't matter, don't answer." Beat. "Second rule: if it offers you closure, don't answer that either. That's the bait. Closure is the bait. Everyone falls for closure." He looks at the camera. "Don't fall for closure."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up on Glyph's upper body, locked-off. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent overhead, realistic fabric and lint detail. Bunker lab. Glyph holds a lint roller — unnervingly tall strikingly beautiful sharp-featured alien woman, iridescent-silver skin, dreadlock-like tentacles tied back, large pupil-less black almond-shaped eyes examining the lint roller with profound analytical attention, small lipless mouth, extra-jointed fingers. She rolls it across her iridescent bodysuit once. Peels the sheet. Studies the lint and debris that came off. Peels it back further. Studies the contents — dust, fiber, something microscopic from the bunker floor. She looks at it for a long time.
+
+Style: photorealistic bunker lab, practical cold fluorescent overhead lighting, locked camera, clean presentation.
+
+Audio: lint roller adhesive peel, fluorescent hum, clear voice. GLYPH (posh British accent, examining the sheet gravely): "A lint roller is a confession machine. Everything you have touched. Every place you have been. Every material. All of it comes off eventually." She rolls it again. "Fascinating. Damning."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium shot — RIFT active at back wall, Marcus near the corridor door — locked-off. Photoreal live-action with raw 35mm grain, cold fluorescent and violet RIFT as primary source. Bunker lab. The RIFT's tear widens — wet paper-tear sound, violet brightening — and a human hand reaches through. Just the hand and forearm. The sleeve is generic — could belong to anyone. The hand extends into the room, index finger pointing directly at the lens. It holds this pose for three full seconds. Then Marcus speaks. The hand pauses.
+
+Style: photorealistic bunker lab, practical cold fluorescent and violet RIFT practical lighting, locked camera, clean presentation.
+
+Audio: RIFT wet paper-tear sound, violet pulse, suction, then silence, clear voice. MARCUS (thick Boston accent, to the RIFT, flat and authoritative): "Put your hand back." The hand retracts. The RIFT closes with a soft pop. Marcus picks up his coffee. "Thank you."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight medium shot on Glyph, locked-off with 1% slow push-in. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent sidelighting. Bunker lab near the RIFT. Glyph faces camera — unnervingly tall strikingly beautiful sharp-featured alien woman, iridescent-silver skin, dreadlock-like tentacles tied back, large pupil-less black almond-shaped eyes looking into camera with the directness of something that doesn't understand why you'd look away, small lipless mouth. The RIFT's hairline tear pulses at the wall behind her. She speaks quietly. She means every word of it.
+
+Style: photorealistic bunker lab with RIFT hairline tear at wall, practical cold fluorescent sidelighting, locked camera with slow push-in, clean presentation.
+
+Audio: RIFT faint violet pulse, fluorescent hum, clear voice. GLYPH (posh British accent, soft, warning): "It knows me. I want to be clear about this. It did not always know me. Something changed and now it does. It pretends to be random, but it has preferences." Pause. "I genuinely hope you are not one of them."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium three-shot aftermath — team in the lab — locked-off. Photoreal live-action with raw 35mm grain, cold fluorescent overhead, warm practical lamp on the table, amber emergency backup. Bunker lab after what appears to have been a very long event. Marcus sits in a chair — large, muscular, tactical uniform now slightly dusty, short blonde buzzed hair, tattoo sleeves. Zara is at her workstation with papers scattered, jet-black hair with vivid purple streaks escaped from its clip, black rectangular glasses slightly askew, black lab coat, chain necklace. Glyph stands near the wall — iridescent-silver skin, dreadlock-like tentacles still, wearing one of Marcus's oversized hoodies. Nobody is talking. Then Glyph speaks without turning her head.
+
+Style: photorealistic bunker lab aftermath, practical cold fluorescent, warm lamp, and amber emergency lighting, locked camera, clean presentation.
+
+Audio: ventilation, coffee mug clink, distant RIFT quiet pulse, clear voices. GLYPH (posh British accent, to no one in particular, from the wall, quiet): "Thank you for the coffee." Pause. MARCUS (thick Boston accent, to his mug, from the chair, not moving): "Still tastes like a divorce." ZARA (thick Australian accent, from her workstation, not looking up): "Yeah." Long silence. Nobody moves.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---

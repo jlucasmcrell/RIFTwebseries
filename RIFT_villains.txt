@@ -1,0 +1,120 @@
+positive: Vertical 9:16. Wide medium shot, locked-off. Photoreal live-action with raw 35mm grain, single amber emergency light at corridor end, deep practical shadow consuming 80% of the frame. Bunker corridor. [15 SECONDS] The Shroud stands at the far end — a tall figure wrapped entirely in layered dark material that absorbs rather than reflects the amber light, no visible face, no visible hands, silhouette only. The amber at its end seems genuinely dimmer, the darkness thicker around it, as though it is making the dark rather than simply standing in it. No movement. No breath. No sound from it. The corridor ventilation drone continues. Nothing else happens.
+
+Style: photorealistic bunker corridor, practical single amber emergency lamp with deep practical shadow, locked camera, clean presentation.
+
+Audio: low ventilation hum, distant pipe drip, single fluorescent flicker and tick, sub-bass presence below hearing threshold. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium tight shot — Marcus at the corridor junction — locked-off with 1% slow push-in. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent overhead, single amber emergency at the end. Bunker corridor, late. [30 SECONDS] Marcus stands at the junction — large, muscular, mid-30s, short blonde buzzed hair, tattoo sleeves, tight black tactical uniform — alert and still. From the darkness at the far end of the corridor, which is empty, comes a voice. His name. Once. Barely above silence. Then again, slightly differently pitched — not quite a human voice, as though The Shroud is practicing the shape of the word. Marcus does not answer. Does not move. His jaw sets. He waits. The amber light at the far end dims. A third whisper. He speaks to the dark.
+
+Style: photorealistic bunker corridor at night, practical cold fluorescent and amber emergency lighting, locked camera with slow push-in, clean presentation.
+
+Audio: total bunker silence, then The Shroud whispering his name — "Marcus" — twice, wrong pitch, then near silence again. MARCUS (thick Boston accent, to the dark, absolutely flat, not raising his voice): "Don't. Whatever you're building to — don't. I've been in this corridor six times tonight and you've done it every time and the answer was no every time. The answer is still no." Silence. The amber light stays dim. He doesn't leave.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium shot, locked-off. Photoreal live-action with raw 35mm grain, cold fluorescent flickering, practical deep shadow. Bunker corridor junction. [30 SECONDS] Three Wax Women stand in formation at the junction — identical in appearance, tall, unnaturally pale waxy skin, hair and clothes immaculate and slightly wrong in proportion, no visible eye movement, no breath, arms at sides. They face the camera. A fluorescent tube above them flickers. They do not react. The light steadies. A second light dims at the corridor end. They do not react. Then, in perfect unison, all three open their mouths. What emerges is a single voice, not three: perfectly flat, perfectly synchronized, perfectly inhuman.
+
+Style: photorealistic bunker corridor junction, practical flickering cold fluorescent lighting with deep practical shadow, locked camera, clean presentation.
+
+Audio: fluorescent flicker and hum, dying tube tick, then one voice from three mouths — flat, synchronized, wrong. THE WAX WOMEN (unison, perfectly flat, no affect): "We are here to remind you. You made an appointment. You don't remember making it. That's part of the appointment." Silence. They close their mouths. Simultaneously.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Extreme tight close-up on a single Wax Woman's face, locked-off. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent sidelighting, realistic waxy skin texture. [15 SECONDS] Bunker corridor. A single Wax Woman fills the frame — unnaturally pale waxy skin catching the cold fluorescent from the side, hair impeccable, eyes fully open and aimed at the lens, no blink. She holds completely still. No movement. No breath visible. She stares. The fluorescent light is the only thing happening. She stares. The lens is close enough to see the texture of the waxy skin. The irises do not move. The light flickers once. She does not react.
+
+Style: photorealistic bunker corridor, practical cold fluorescent sidelighting, extreme close-up locked camera, clean presentation.
+
+Audio: fluorescent hum and single tick-flicker, absolute silence from the Wax Woman. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium shot, locked-off. Photoreal live-action with raw 35mm grain, fluorescent lighting that dims progressively during the scene, deep practical shadow. Bunker corridor. [15 SECONDS] The Static Man stands at the corridor center — a tall featureless figure with the surface texture of analog television static, neither fully solid nor not, edges shifting frame to frame in a way that isn't movement so much as instability. The fluorescent tube directly above it dims as it stands there. Another one further down dims in sympathy. A wall-mounted intercom crackles. A fire alarm panel display on the wall shows a brief error code then goes dark. An emergency light flickers to life — its backup power kicking in to compensate. The Static Man has not moved.
+
+Style: photorealistic bunker corridor, practical dimming fluorescent lighting and emergency backup lamp, locked camera, clean presentation.
+
+Audio: fluorescent hum becoming crackle and failing, intercom static burst, fire alarm panel error beep, emergency light click, electronic interference. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium two-shot — Zara at her workstation, The Static Man in the corridor visible through the open doorway — locked-off with 1% slow push-in. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent overhead — which dims — and CRT violet from Zara's station. Bunker lab. [30 SECONDS] Zara works at her laptop — adorably petite East Asian teen (17), gorgeous with jet-black hair with vivid purple streaks, black rectangular glasses, black lab coat, chunky chain necklace, plaid mini skirt, platform boots. Her laptop screen begins to glitch — lines of static, display tearing, then a rapid cycling of random outputs. She sits up. Looks at the screen. Looks at the open doorway. The Static Man is visible in the corridor, moving toward the doorway. It walks through the doorway wall — not through the door, through the solid wall — and stands inside the lab. Her laptop screen goes completely dark.
+
+Style: photorealistic bunker lab with corridor visible through doorway, practical cold fluorescent and CRT violet lighting, locked camera with slow push-in, clean presentation.
+
+Audio: laptop static and glitch sounds, screen cycling, fluorescent crackle and dim, The Static Man's interference hiss growing as it enters, screen going dark with a pop, bunker silence, clear voice. ZARA (thick Australian accent, standing slowly, looking at The Static Man in her lab, very measured): "You walked through the wall. That was the wall. You walked through it." She picks up a pen. "Okay. Okay. I'm adapting."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium shot, locked-off. Photoreal live-action with raw 35mm grain, single cold white lamp above The Collector, deep shadow consuming all else. Bunker server room. [30 SECONDS] The Collector stands at the center of the server room in a pool of cold white light — a figure that appears almost human but isn't: one shoulder marginally higher, one eye fractionally lower, limb proportions off by exactly enough to register as deeply wrong. Hands clasped. It is surrounded by several objects floating at waist height — small things, mundane things: a button, a key, a folded note, a tooth, a photograph face-down — all suspended in the cold white light, slowly rotating. It collects. The pool of light does not come from any source in the ceiling. The ceiling above it is dark.
+
+Style: photorealistic bunker server room, single sourceless cold white practical pool of light, deep shadow surrounding, locked camera, clean presentation.
+
+Audio: server rack hum, faint high harmonic from the floating objects, near-total silence from The Collector. THE COLLECTOR (voice: almost human, calm, the symmetry of its speech wrong in the same way as its face): "Specimen retrieval is ongoing. You've left impressions everywhere you've been. In the air. In the concrete. In the light." It tilts its wrong head. "We collect impressions. You have very vivid ones."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Extreme medium tight shot, locked-off. Photoreal live-action with raw Fujifilm aesthetic, cold white pool of light, deep shadow. Bunker corridor. [15 SECONDS] The Collector stands in the corridor partially in shadow — the proportion of its limbs wrong, bilateral symmetry subtly off, face structured like a human face translated by someone working from a description. It is standing still. From certain angles it looks almost like a person someone might recognize. From others it doesn't look like a person at all. The cold white light that seems to follow it catches the wrong points of its face. It clasps its hands. It is looking at you.
+
+Style: photorealistic bunker corridor, practical cold white sourceless light and deep surrounding shadow, locked camera, clean presentation.
+
+Audio: high harmonic hum from The Collector's presence, server room hum distant, near-total silence. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium two-shot — The Clerk at the corridor junction, Marcus in the doorway — locked-off. Photoreal live-action with raw 35mm grain, cold fluorescent overhead, one amber emergency at wall. Bunker corridor. [30 SECONDS] The Clerk stands at the junction with a clipboard — appearing as an almost entirely nondescript bureaucrat in a beige suit, except for the pen in its hand, which clicks with a bone sound, and the fact that it is difficult to count how many of it there are in any given glance. It clicks the pen. Bone sound. It extends a form toward Marcus. Marcus — large, muscular, mid-30s, short blonde buzzed hair, tattoo sleeves, tight black tactical uniform — takes the form. Reads it. Looks up.
+
+Style: photorealistic bunker corridor, practical cold fluorescent and amber emergency lighting, locked camera, clean presentation.
+
+Audio: bone pen-click, clipboard paper rustle, form paper rustle, clear voices. THE CLERK (flat, no affect, pleasant in the way an automated system is pleasant): "Form 77-B. Breach incident. Multidimensional access, unauthorized probability event, failure to file within forty-eight hours of occurrence." Pen-click. "There is a late fee." MARCUS (thick Boston accent, reading the form, entirely flat): "The late fee is my left shoe." Pen-click. "Correct." MARCUS (Boston accent): "I need that shoe." Pen-click. "I understand. Please complete Section C."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium shot, locked-off. Photoreal live-action with raw Fujifilm aesthetic, cold fluorescent overhead. Bunker corridor. [15 SECONDS] The Clerk stands at the junction. Then another identical Clerk is standing six feet to its left. Neither of them reacted to the other's appearance. Another appears at the corridor end. Another near the doorway. Four identical Clerks in beige suits with clipboards. One clicks its pen. They all click their pens simultaneously. Bone sound from four pens. They all look at the camera. They are all waiting for Section C.
+
+Style: photorealistic bunker corridor, practical cold fluorescent overhead lighting, locked camera, clean presentation.
+
+Audio: four simultaneous bone pen-clicks, clipboard rustle, ventilation hum. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium tight shot — Vex at the breach — locked-off with 1% slow push-in. Photoreal live-action with raw 35mm grain, sickly jagged green tear light and cold fluorescent. Bunker lab. [30 SECONDS] Vex stands near the jagged green RIFT variant tear — too-long limbs, suit jacket wrong at elbows and shoulders, polished shoes with one extra toe, skin the color of overcast sky, eyes like processed documents, smile designed by committee. Behind him the green tear hisses with a corporate-adjacent sound. He opens his arms wide. His intro is a pitch. He has done this before. To very many things.
+
+Style: photorealistic bunker lab, practical sickly green jagged tear light and cold fluorescent, locked camera with slow push-in, clean presentation.
+
+Audio: jagged green tear hiss, corporate ambient muzak beneath, clear voice. VEX (pleasant, corporate, wrong resonance on syllables): "Vex. Dimensional Acquisitions. Congratulations on being noticed — not everyone qualifies. Your facility sits on what we call a soft spot: prime real estate in the membrane between causal realities. We represent stakeholders with legitimate interest in that space. We're here to have a conversation." He tilts his too-long head. "Everyone says the same thing. 'What do you want?' What we want is very simple. Everything. In stages. Beginning with your permission."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Three-shot — Vex, Glyph, Marcus — locked-off with 1% slow push-in. Photoreal live-action with raw Fujifilm aesthetic, sickly green on Vex, cold fluorescent on Marcus and Glyph. Bunker lab. [30 SECONDS] Vex delivers the factory reset assessment with the tone of a performance review. Glyph receives it without moving. Marcus is behind Glyph with his hand at his sidearm, reading the situation with flat professional calm.
+
+Style: photorealistic bunker lab, practical sickly green tear light and cold fluorescent, locked camera with slow push-in, clean presentation.
+
+Audio: green tear hiss, corporate muzak beneath, clear voices. VEX (pleasant, wrong resonance): "As for the Glyph unit — that's what we call you, I hope that's fine — you're scheduled for a factory reset at the end of fiscal quarter. Legacy firmware running in a growth environment. Nothing personal. It's optimization." MARCUS (thick Boston accent, from behind Glyph, controlled and cold): "Nobody here is getting reset." Glyph puts one extra-jointed hand back, stopping Marcus without looking at him. She faces Vex. Her pupil-less black eyes are absolutely still. VEX (still smiling, to Glyph, pleasantly): "She's not stopping you for your sake, Alcott." He looks at Marcus. "She's stopping you for yours."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium tight two-shot — Vex at the corridor junction, Marcus across from him — locked-off with 1% slow push-in. Photoreal live-action with raw Fujifilm aesthetic, sickly green tear light on Vex, cold fluorescent on Marcus. Bunker corridor. [30 SECONDS] Vex consults a small clipboard — too-long limbs, suit jacket wrong at elbows, eyes like processed documents, smile designed by committee. He reads from it. His tone is that of a quarterly review delivered by something that has invented human resources from first principles and gotten several things wrong.
+
+Style: photorealistic bunker corridor, practical sickly green Vex-adjacent light and cold fluorescent, locked camera with slow push-in, clean presentation.
+
+Audio: green tear hiss, corporate ambient muzak beneath, clipboard rustle, clear voices. VEX (pleasant, measured, wrong resonance): "Your output metrics are acceptable — physical threat neutralization, entity containment, coffee consumption. However—" he flips a page "—your sarcasm-to-output ratio is suboptimal. You spend seventeen percent of active engagement time on observations that don't advance the mission. The rubber duck comment, for instance. Documented." MARCUS (thick Boston accent, arms crossed, flat): "You documented the rubber duck." VEX (nodding pleasantly): "We document everything, Captain. Performance review is quarterly. You're trending yellow." He clicks the pen. Bone sound. "Just something to be aware of." Beat. MARCUS (Boston accent, looking at the clipboard): "Your organizational structure is a consensus-based distributed entity operating on memetic substrate — you don't have a hierarchy, you're the aggregate behavior of the system. Which means there's no one above you to appeal this to, because you're also that." Very long silence. Vex's smile stays precisely in place. His pen clicks. Bone sound. "…That is a more accurate description than most of your colleagues provide, Captain." MARCUS (Boston accent, moving to leave): "Review dismissed."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium tight three-shot — Vex at table, Zara watching, Marcus in doorway — locked-off. Photoreal live-action with raw 35mm grain, cold fluorescent, sickly green from Vex's presence, realistic sandwich detail. Bunker kitchenette. [30 SECONDS] Vex sits at the table with a sandwich he has produced from somewhere. He eats it with the corporate pleasure of a lunch meeting. The sandwich makes no audible sound. That's the problem. It should. Zara stands at the counter watching — adorably petite, jet-black hair with vivid purple streaks, black rectangular glasses, black lab coat — with the expression of a scientist who has just witnessed something that breaks multiple rules. Marcus is in the doorway. Neither of them speak immediately. Vex takes another pleasant bite.
+
+Style: photorealistic bunker kitchenette, practical cold fluorescent and sickly green Vex-adjacent light, locked camera, clean presentation.
+
+Audio: Vex's sandwich makes no sound — only his chewing is audible, very faintly wrong — clear voices. ZARA (thick Australian accent, very quietly, to Marcus in the doorway, measured): "The sandwich is screaming." MARCUS (thick Boston accent, equally quiet, in the doorway): "I know." ZARA (Australian accent): "At a frequency we can't hear." MARCUS (Boston accent): "I know." VEX (pleasant, not looking up): "It's a very good sandwich. Would you like some?" MARCUS and ZARA (simultaneously): "No."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Rapid-cut atmospheric showcase — each villain gets a tight isolated beat, locked-off for each cut. Photoreal live-action with raw 35mm grain, each villain in their practical lighting. Bunker locations. [30 SECONDS] Cut sequence: The Shroud in amber corridor darkness — two seconds. The Wax Women in fluorescent formation, mouths opening — two seconds. The Static Man walking through a wall, lights dying — two seconds. The Collector in its cold white pool, floating specimens — two seconds. Four identical Clerks clicking bone pens in unison — two seconds. Vex smiling his designed smile, green tear behind him — two seconds. Then black. Then a slow return to: the RIFT's own hairline tear, violet and quiet, pulsing alone in the empty bunker — steady and present, the original, the one that started all of this.
+
+Style: photorealistic bunker locations cut-sequence, each villain in their practical signature lighting — amber, fluorescent, static-interference, cold white, bone-pen fluorescent, sickly green — locked camera per cut, clean presentation.
+
+Audio: rapid ambient cuts — corridor ventilation / fluorescent hum / electronic static / high harmonic / bone pen-clicks / corporate muzak — then silence, then the RIFT's violet pulse hum alone. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
