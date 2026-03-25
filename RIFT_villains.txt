@@ -1,0 +1,93 @@
+RIFT Web Series — Villain Showcase Prompts (Mixed Length: 15-30 Seconds)
+LTX 2.3 | 544x960 | Vertical 9:16 | 15 Prompts
+================================================================================
+
+positive: Photorealistic vertical 9:16 underground facility corridor. The Shroud stands at the far end — unnaturally tall, tattered black funeral cloth hanging from an impossible frame, where a face should be is pure void interrupted by two white orbs of light. It fills the corridor from wall to wall without touching either wall. The overhead fluorescent above it flickers and holds at half-power. The Shroud is not moving. Its cloth shifts though there is no wind in this corridor. The camera is locked off at the opposite end of the hallway, maximum distance, letting the full length of the hall frame the impossibility of it. No sound from it. No movement toward camera. Pure atmospheric dread. Fujifilm grain.
+Style: photorealistic underground corridor, flickering half-power fluorescent and deep corridor shadow, 35mm locked-off wide Fujifilm grain, clean presentation.
+Audio: fluorescent buzz flicker, no footsteps, cloth shift in airless corridor. No dialogue.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker junction. Two Wax Women — identical figures with translucent wax-ceramic skin, void black eyes, perfectly rigid posture — stand at the junction. They face opposite directions. Their mouths open simultaneously. They speak in absolute unison, perfectly timed, no echo, no variation: one voice, two mouths. Their eyes do not track the camera. Their mouths barely move. They are utterly, completely still except for the micro-movement of speech. ECU on one face, then both in wide. Fluorescent light above them flickers — not dramatically, just slightly, continuously. No other characters. No movement except their lips.
+Style: photorealistic corridor junction, flat overhead fluorescent, 35mm wide to ECU alternating, clean presentation.
+Audio: synchronized dual voices, fluorescent flicker hum, no other sound. WAX WOMEN (unison, flat, utterly calm): "Everyone who comes here stays in some form. You will recognize yourself in us eventually. This is not a threat. It is a courtesy."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker corridor. The Static Man — a humanoid figure made entirely of crackling black static, too tall, limbs proportionally wrong, head tilted at an anatomically impossible angle — stands in the corridor. It crackles softly and constantly. Its head tilts slightly more as someone approaches. The tilt continues past human range. The static intensifies near the Rift at the corridor end. The fluorescent above it dims to near-zero. In the darkness, the Static Man's form is the only light source — crackling blue-black electricity making everything near it visible in the wrong way. It looks directly at the camera without eyes. Slow push in. Fujifilm grain.
+Style: photorealistic bunker corridor, near-total darkness broken only by static figure's crackle light, 35mm slow push Fujifilm grain, clean presentation.
+Audio: constant soft static crackle, fluorescent near-failure buzz, sub-bass hum building as camera approaches. No dialogue.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 underground facility. Vex — humanoid corporate villain, limbs exactly 10% too long, smile too wide with too many molars showing, business-casual suit that fits wrong, elbows bending backward, height wrong in ways that compound — walks through the facility corridor as if he owns it. His footsteps are normal. His pace is pleasantly brisk. He greets a wall panel like it's a colleague. He reads a posted notice with interest. Everything Vex does is calibrated to be absolutely normal. The wrongness is only in the accumulation: the elbows, the smile that never dims, the too-long fingers brushing the corridor wall. He rounds a corner and is gone. His footsteps continue after he vanishes.
+Style: photorealistic underground facility corridor, overly bright flat fluorescent, 35mm naturalistic follow-shot, clean presentation.
+Audio: normal brisk footsteps, slight creak of elbows bending wrong. VEX (smooth, warm, to no one visible): "Great facility. Really. The bones of this place — exceptional." Footsteps continue from around the corner. "We'll take good care of it."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. The Collector — almost human, expensive black suit tailored to a body slightly too wide and too tall, fingers too long, face perfectly symmetrical and completely expressionless — is sitting in a chair in the lab. It has not been asked to sit. It has not been let in. It has simply appeared in the chair. It sits with its hands folded on the table, fingers interlaced, slightly too many knuckles. Its face is aimed at the door. Its expression is exactly neutral. Exactly. Marcus Alcott — large muscular man, tactical uniform — appears in the doorway. He looks at The Collector. He looks at the room. He takes a controlled breath. ECU on The Collector's hands. ECU on its symmetrical face.
+Style: photorealistic bunker lab, overhead flat LED, 35mm slow entrance ECU sequence, clean presentation.
+Audio: fluorescent hum, slow breath. THE COLLECTOR (measured, pleasant): "Captain Alcott. I let myself in. I hope that's all right." MARCUS (Boston, flat): "It isn't." THE COLLECTOR (pleasantly): "I know. I came anyway."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 underground stairwell. A Clerk — middle-aged woman in a perfectly pressed grey pantsuit, robotically correct posture, fluorescent name tag that flickers between two different names, pen clicking once every four seconds — descends the stairwell at an exactly steady pace. The camera watches from below. She does not hurry. She does not look around. She clicks her pen. She arrives at the bottom, pauses, and makes a note on her clipboard without looking at what she's writing. She clicks her pen. She looks directly at the camera. Her expression is professionally neutral. Her posture is wrong enough to notice now that she's still. She clicks her pen.
+Style: photorealistic concrete stairwell, overhead cold fluorescent with name tag flicker, 35mm slow below-angle approach, clean presentation.
+Audio: descending footsteps at metered pace, pen clicks every four seconds, clipboard notation sound. CLERK (flat, without affect): "I'm looking for Captain Alcott. It's regarding the forms. There are more forms."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker corridor. The Shroud has moved closer since last we saw it. It was at the end of the hall. Now it is ten feet closer. Nobody moved it. The camera perspective implies this happened without being seen. The fluorescent above it still flickers. Its cloth shifts. Its two white orbs remain. At this range, the wrongness of its scale is more apparent — it is much, much taller than the corridor should accommodate. The ceiling seems to accommodate it anyway. Long locked-off shot, letting the viewer calculate how close it is now. The Rift shimmers faintly far behind the camera, as if watching.
+Style: photorealistic corridor, flickering overhead and white orb light from the Shroud, 35mm locked-off Fujifilm grain, clean presentation.
+Audio: fluorescent flicker, very subtle cloth movement, deep sub-bass not quite audible but felt. No dialogue.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 underground facility main corridor. Vex and Marcus Alcott — large muscular man, tactical uniform, tattoo sleeves — face each other. Vex's too-wide smile is present. Marcus has his arms crossed. Vex extends a hand to shake. Marcus looks at the hand — fingers too long, the handshake would feel wrong. He doesn't take it. Vex does not lower the hand. The hand stays extended. The smile stays. Marcus holds his position. ECU on the extended hand. ECU on Marcus's face. ECU on Vex's smile — the too many molars visible in the light. The hand stays out.
+Style: photorealistic facility corridor, flat corporate overhead, 35mm tight alternating ECU, clean presentation.
+Audio: flat ambient hum. VEX (smooth, patient, hand still out): "There's no reason this has to be adversarial." MARCUS (Boston): "You're not shaking the Rift's hand either." VEX (pleasantly, still smiling, still extended): "The Rift and I have an understanding." MARCUS (Boston): "It hasn't told me that." VEX (warm): "It has its own methods."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. Zara Chen — petite East Asian teen, purple-streaked hair, glasses, black lab coat, fishnets, platform boots — encounters The Collector alone in the lab. She is not afraid of it. She is studying it, the same way she studies the Rift — with professional scientific interest. She makes notes. She asks questions. The Collector answers them — pleasantly, precisely, giving just enough information to be technically truthful and completely unhelpful. Zara realizes this. She adjusts her questions. The Collector adjusts its answers. They are both playing a very precise game and both know it. Wide two-shot, then tight alternating.
+Style: photorealistic bunker lab, overhead LED, 35mm alternating tight two-shot, clean presentation.
+Audio: clinical lab ambient. ZARA (Australian, pen ready): "What do you collect?" THE COLLECTOR (measured): "Possibilities. The ones people don't use." ZARA (Australian, writing): "That's not specific." THE COLLECTOR (pleasant): "No." ZARA (Australian): "Do you take them without consent?" THE COLLECTOR (precisely): "I take what isn't being used." ZARA (Australian, flat): "That's also not an answer." THE COLLECTOR (pleasantly): "No."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 underground facility. Glyph — unnervingly tall alien, iridescent-silver skin, dreadlock tentacles tied back, black bodysuit — encounters the Static Man in a corridor alone. She stops. She examines it. It examines her. Its head tilts — to a degree that is deeply wrong for any anatomy. She tilts her head in response, perfectly matching the wrong angle. The Static Man goes still. It does not tilt further. She straightens slowly. She looks at it. It looks at her. A long moment of two deeply wrong things perceiving each other. Then she steps to the side, walks past it. It turns to track her. She does not look back.
+Style: photorealistic underground corridor, static crackle light and corridor strip, 35mm tight alternating, clean presentation.
+Audio: static crackle, corridor hum. GLYPH (posh British, passing it without stopping): "You are from somewhere else. Obviously." The static crackle rises. "So am I." She is past it now. "Mind the Rift. It does not like dissonance."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker break room. A Clerk — grey pantsuit, robotically correct posture, flickering name tag, pen clicking — has found the coffee machine. She is standing in front of it. She has read its instructions. She is now making coffee with precise, mechanical movements. Her posture never softens. She pours a cup. She stands holding it. She does not drink it. Marcus Alcott — large muscular man, tactical uniform — enters the break room, sees her. He pours himself coffee. They stand side by side at the counter in total silence. He drinks his. She holds hers. He glances at her cup. She clicks her pen.
+Style: photorealistic bunker break room, overhead kitchen practical light, 35mm two-shot deadpan, clean presentation.
+Audio: coffee machine, pen clicks, one person drinking. Long silence. MARCUS (Boston): "You going to drink that?" CLERK (flat, precise): "No. I am building rapport." Click. MARCUS (Boston, drinking): "How's that going." CLERK (flat): "Measurably." Click.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. The Rift pulses wide and violent. Through it, briefly, something is visible at the threshold — not entering, not quite in the room — The Collector, standing on the other side of the tear, looking in. Its too-long fingers grip the edge of the Rift from the other side. It looks at Zara Chen — petite teen, glasses, lab coat — who is closest to the Rift. She holds her ground. Its fingers tighten slightly on the Rift edge. Then they release. The Rift seals. The room is quiet. Zara breathes out once, slow and controlled. ECU on her face after. Then ECU on where The Collector's fingers were.
+Style: photorealistic bunker lab, Rift violent glow then sealing, 35mm ECU on hands and face, Fujifilm grain, clean presentation.
+Audio: Rift violent pulse, fabric against Rift edge, slow seal. ZARA (Australian, after the Rift seals, quiet and controlled): "Okay. That was new." She picks up her scanner. "Recording."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker main room. Post-encounter. Marcus Alcott — large muscular man, buzzed blonde hair, tactical uniform, tattoo sleeves — sits at the table after a close encounter with two villains. He is physically fine. He holds a coffee. He stares at the table. Glyph — unnervingly tall alien, iridescent-silver skin, dreadlock tentacles loose, black bodysuit — stands at the wall nearby. Neither speaks for a long moment. Marcus takes a sip. Long silence. Then he says something that is both exhausted and correct. Glyph's response is precise and surprisingly warm for her.
+Style: photorealistic bunker main room, dim warm overhead, 35mm quiet two-shot, clean presentation.
+Audio: room hum, coffee mug sounds. Long silence. MARCUS (Boston, to the table): "If Vex and the Clerk are working together, we have a paper problem and a philosophical one." GLYPH (posh British): "The paperwork is more immediately dangerous." MARCUS (Boston): "I know." GLYPH (posh British, after a pause, almost gentle): "We have handled worse." MARCUS (Boston, sipping): "Tell that to the forms."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 underground facility corridor. All named villains are visible in a single disturbing composite shot — each at a different position along the corridor's length: The Shroud at the far end, the two Wax Women in the mid-corridor, the Static Man near a side junction, Vex at the near end with his too-wide smile, The Collector barely visible in a doorway, one Clerk at the intersection. Nobody moves. The Rift shimmers at the corridor's ceiling — not on the walls or floor — pulsing gold and purple, watching from above. The camera holds the full corridor. No characters visible except the villains and the Rift. Maximum atmosphere. 35mm Fujifilm grain, locked-off.
+Style: photorealistic facility corridor, mixed villain ambient glow, Rift ceiling light, 35mm wide locked-off Fujifilm grain, clean presentation.
+Audio: layered: cloth movement, static crackle, pen click, too-normal footstep from Vex, Rift ceiling pulse. No dialogue.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker corridor. The Static Man stands against the wall, crackling softly. The Rift is nearby, pulsing. They are the only two things in the corridor. The Static Man's crackling intensifies near the Rift. The Rift shifts its pulse rhythm in response — like a counter-rhythm. The Static Man's head tilts toward the Rift. The Rift brightens slightly. The Static Man's crackling grows agitated. The Rift pulses once, hard — gold — and the Static Man staggers back. Just slightly. Just once. The Rift returns to its normal pulse. The Static Man stills. Long locked-off shot, letting this play out slowly. No characters. Just two inhuman forces in a room together.
+Style: photorealistic bunker corridor, static crackle light and Rift gold pulse as only light sources, 35mm locked-off Fujifilm grain, clean presentation.
+Audio: static crackle, Rift counter-pulse, stagger impact sound, return to normal rhythms. No dialogue.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---

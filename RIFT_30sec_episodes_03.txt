@@ -1,0 +1,123 @@
+RIFT Web Series — Episode Pack 03: Character Depth, Villain Encounters & Rift Comedy (30-Second / ~720 Frames @ 24fps)
+LTX 2.3 | 544x960 | Vertical 9:16 | 20 Prompts
+================================================================================
+
+positive: Photorealistic vertical 9:16 bunker corridor. The Rift sits open at normal size, pulsing slow and gold. Then — without warning — it hiccups. A brief violent flicker. A single rubber duck appears in mid-air and drops to the floor with a squeak. The Rift returns to its normal pulse, slow and unperturbed, as if nothing happened. ECU on the rubber duck, sitting alone on the floor, completely unremarkable. ECU on the Rift, pulsing. Back to the duck. The camera holds on the duck for a long beat. Somewhere down the corridor, Marcus Alcott's voice without his person visible.
+Style: photorealistic bunker corridor, Rift glow ambient, 35mm observational with long hold, clean presentation.
+Audio: Rift hiccup sound, rubber duck squeak on impact, resuming Rift pulse. MARCUS (Boston, from off-frame, not approaching): "Yeah. I'm not touching it. We've been through this."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. Glyph — unnervingly tall alien, iridescent-silver skin, dreadlock tentacles loose, Marcus's oversized hoodie — has found a mirror, propped against the wall. She stands before it studying her own reflection at close range, slightly tilting her head at different angles. Her tentacles drift and settle. She brings one hand up slowly and observes how the reflection copies it. She leans closer to the glass. The reflection is her, completely, but she studies it with the intense curiosity of someone for whom mirrors are novel. Marcus appears in the doorway. He watches this for a moment, then quietly leaves. She never knew he was there.
+Style: photorealistic bunker lab, warm single overhead and soft reflection light, 35mm quiet observational, clean presentation.
+Audio: room ambient hum, Marcus's quiet retreat footsteps. GLYPH (posh British, to her own reflection, privately, barely audible): "You look remarkably like me." Long pause. "Peculiar."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker corridor. Colt — Future Alcott, deep facial scars, bloodshot eyes, torn tactical jacket — finds Glyph — unnervingly tall alien, iridescent-silver skin, dreadlock tentacles down, black bodysuit — standing in the corridor alone, facing the wall, motionless. He stops. He looks at the wall. There's nothing there. He looks at her. She is simply standing facing the wall. He waits for an explanation. None comes. He adjusts his jacket. He stands against the opposite wall and waits, because he is a man who has survived forty-seven loops and he knows better than to escalate weird moments.
+Style: photorealistic corridor, dim overhead strip light, 35mm wide then alternating, clean presentation.
+Audio: ventilation hum, room ambient. Silence for a long beat. COLT (Boston, against the wall): "What are we doing?" GLYPH (posh British, facing the wall): "The wall is thinking about something. I am being polite." COLT (Boston, also facing the wall now): "...Okay." Long silence. GLYPH (posh British): "It resolved." She walks away. COLT (Boston, to the wall): "Good for you."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. Marcus Alcott — large muscular late-30s man, tactical uniform, tattoo sleeves — is watching Zara Chen work in silence, leaning in the doorframe with his coffee. She is deep in calculation. He watches the precision of it. He does not interrupt. When she makes an error on the board and stares at it frustrated, he says something quiet without moving from the doorframe. She looks at the board. She corrects it. She looks at him. He takes a sip of coffee. Something warm and unspoken passes between them — the fatherly competence of a man who shows up without fanfare. Wide shot, then warm close-ups in sequence.
+Style: photorealistic bunker lab, warm overhead fluorescent, 35mm warm naturalistic handheld, clean presentation.
+Audio: marker on board, coffee, quiet room. MARCUS (Boston, quietly, from doorframe): "Line four. Second term." She looks. She fixes it. She looks at him. ZARA (Australian, softly): "You've been there a while." MARCUS (Boston, not moving): "I'll go when you're done." She goes back to work. He stays.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker corridor. The Collector — almost human, expensive black suit, too tall, too wide, fingers too long, face perfectly symmetrical and waxy — is examining the Rift at close range. It stands very close to the tear, head tilted at a precise angle, studying it. Its fingers hover near the tear's edge, too long and perfectly still. The Rift does not react to it the way it reacts to the others — no warmth, no color shift, just a flatness. The Collector's face is completely motionless. ECU on its too-long fingers near the Rift. ECU on its symmetrical face. Then wide shot. Then the Rift flickers violently once and the Collector steps back. Pure atmospheric horror.
+Style: photorealistic bunker corridor, Rift glow as only light, 35mm slow ECU to wide, Fujifilm grain, clean presentation.
+Audio: Rift hum changing pitch near The Collector, near-silence, single violent Rift flicker, boot step back. THE COLLECTOR (measured, precise, to the Rift): "Not yet. But eventually."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker common room. Glyph — unnervingly tall alien, iridescent-silver skin, dreadlock tentacles loose, black bodysuit — sits at the table with Marcus Alcott's tactical jacket over her shoulders and Zara's textbook open in front of her. She holds it. She reads it. She turns a page with one long finger. She says nothing for a long time. Marcus Alcott — large muscular man, tactical uniform (jacketless, in undershirt, tattoo sleeves fully visible) — comes in, sees his jacket on her, says nothing, gets coffee, sits at the other end of the table. They sit. She reads. He drinks coffee. She eventually puts down the book.
+Style: photorealistic common room, overhead warm lamp, 35mm quiet comfortable two-shot, clean presentation.
+Audio: room ambient, coffee sounds, page turn. GLYPH (posh British, without preamble): "Your physics are correct but your tactical decisions are occasionally irrational." MARCUS (Boston): "Thanks." GLYPH (posh British): "You make them anyway because you care more about the outcome than the math." Pause. "That is also correct." She goes back to reading. He stares at his coffee.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. The Rift — pulsing gold and purple — manifests something new: it begins to project images on the wall beside it, like a cinema. Fragments, brief: another version of the bunker, snow, a different door, someone's hands that might be Marcus's but older, a room they don't recognize. The images flash and cycle and vanish. The Rift dims back to normal. The wall is blank. Zara Chen — petite teen, purple-streaked hair, glasses, lab coat — stands with her scanner, frozen, having watched all of it. She looks at her scanner. She looks at the blank wall. She opens her notebook and writes very fast.
+Style: photorealistic bunker lab, Rift wall-projection light cycling then dimming, 35mm wide then ECU on Zara's face, clean presentation.
+Audio: Rift projection sound — half dimensional hum, half film projector — then silence, then rapid pen on notebook. ZARA (Australian, writing fast, barely breathing): "Okay. Okay. The Rift is a projector. The Rift is showing us — it's showing us options."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker corridor. Night patrol. Marcus Alcott — large muscular man, buzzed blonde hair, tactical uniform, tattoo sleeves — walks the corridor alone, slow and methodical, checking each door and junction. He is alone and has been alone for hours and he doesn't mind. He is good at alone. He checks his watch. He pauses at a junction, listening. Nothing. He continues. He passes the Rift's location and the Rift pulses once, acknowledging him. He pauses, looks at it. He nods once, barely. Continues walking. Just a man and a sentient tear in reality, both keeping watch. Slow observational follow-shot.
+Style: photorealistic bunker corridors night patrol, single distant strip light and faint Rift ambient, 35mm slow follow, clean presentation.
+Audio: boot steps, door check sounds, Rift single pulse. MARCUS (Boston, low, to the Rift, not stopping): "Yeah. I see it too." He keeps walking.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. Zara Chen — petite teen, purple-streaked hair, glasses, black lab coat, fishnets, platform boots — is recording a lab-update TikTok-style video but keeps failing because the Rift keeps pulsing dramatically in the background at bad moments. First take: she's mid-sentence, Rift goes bright purple. She sighs. Second take: she adjusts frame to cut out the Rift, Rift immediately appears where the cut is. She adjusts again. Third take: she's almost done, the Rift brightens, shifts gold, does something that looks almost like showing off. She looks directly at it.
+Style: photorealistic bunker lab, phone ring light and Rift competing light, 35mm front-facing naturalistic, clean presentation.
+Audio: recording start tones, Rift dramatic pulses, exasperated breath. ZARA (Australian, lowering her phone, to the Rift): "Are you doing that on purpose." The Rift pulses smugly. ZARA (Australian, picking up phone): "Three PhDs. Upstaged by a dimensional anomaly." She presses record again.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 underground facility hallway. Two present-day Marcus and Colt together in the facility hallway, moving in the same direction for a practical reason — both checking the perimeter. They walk side by side. Same gait. Same posture. Same read on the environment. Colt is thirty seconds ahead in every assessment, which Marcus notices. Colt notices Marcus notice. Side-by-side two-shot from the front as they walk toward camera, the hall behind them, their different-but-identical faces both scanning. The scars on Colt's jaw in hard shadow. Marcus's unbroken face in the same light.
+Style: photorealistic underground facility corridor, overhead strip at medium power, 35mm front-facing follow-shot, clean presentation.
+Audio: boots in sync, tactical ambient. MARCUS (Boston, eyes on corridor): "Do I get taller?" COLT (Boston, eyes on corridor): "No." MARCUS (Boston): "Bigger?" COLT (Boston): "You get tired in a way that sits in your shoulders." Pause. MARCUS (Boston): "Do I fix it?" COLT (Boston, beat): "You learn to walk with it." Both men continue. Their footsteps stay in sync.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. Glyph — unnervingly tall alien, iridescent-silver skin, dreadlock tentacles loose, black bodysuit — is attempting to explain something to Marcus Alcott — large muscular man, tactical uniform — using a hand gesture that involves three of her fingers moving in a geometry that has too many dimensions. He watches her hand. He watches it more. She speaks. He is following her very carefully with his eyes. He asks a question. She makes the gesture again more slowly. He makes the gesture back with his own hand — imprecisely, humanly, but in the right direction. She looks at his gesture. She tilts her head. She nods once.
+Style: photorealistic bunker lab, overhead LED, 35mm naturalistic tight on hands then faces, clean presentation.
+Audio: room hum, conversation. GLYPH (posh British, hand gesture): "The Rift exists in the overlap between two states that cannot simultaneously be true." She gestures. MARCUS (Boston, watching): "Like... probability superposition." GLYPH (posh British, pausing): "That is a remarkably accurate approximation from someone who allegedly guessed." MARCUS (Boston, looking at his own hand): "I have a podcast."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker main room. The Wax Women — two identical translucent ceramic-skinned figures, void black eyes, perfectly still — stand in the center of the room. They are not moving. They are not threatening — not right now. They simply stand. Glyph — unnervingly tall alien, iridescent-silver skin, tentacles loose — enters the room and sees them. She stops. She looks at them. She tilts her head. The Wax Women tilt their heads — an exact mirror of her tilt, in perfect synchronized unison. She tilts her head the other way. They match her perfectly, simultaneously, without delay. She tilts forward. They tilt forward. She straightens. They straighten. She turns to look at the camera, utterly at a loss.
+Style: photorealistic bunker main room, flat cold overhead fluorescent, 35mm wide steady shot, clean presentation.
+Audio: absolute silence, tiny body-tilt sounds. GLYPH (posh British, to no one, turning away from them): "I find this profoundly rude."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. Marcus Alcott — large muscular man, buzzed blonde hair, blue eyes, tactical uniform with tattoo sleeves visible — is alone, late at night, sitting at the table with a very old paperback book. He is reading. His expression is relaxed and fully engaged — a face he doesn't wear in front of others. He turns a page. He goes back and re-reads a passage, index finger tracing. He puts the book down and stares at the wall for a moment — not dissociating, just thinking. He picks up the book again. ECU on the cover: a philosophy text, well-worn. ECU on his face, reading. This is the real Marcus, no audience, no armor. Slow quiet observational.
+Style: photorealistic bunker lab late night, single desk lamp, 35mm slow quiet observational, clean presentation.
+Audio: very quiet room, page turns, distant Rift hum. No dialogue. Just Marcus reading.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. The Rift does something unprecedented: it goes completely dark. Total cessation — no pulse, no glow, no sound. The room is suddenly much emptier and colder without it. All three characters notice immediately. Zara Chen runs to her instruments. Glyph goes very still. Marcus puts his hand on a weapon by reflex. The absence of the Rift is worse than its presence. They stand in the dark, waiting. Five seconds of total Rift-silence. Then it returns — slow, warm, gold — and all three of them exhale at almost exactly the same time, which they immediately try to pretend didn't happen.
+Style: photorealistic bunker lab, total darkness for Rift absence then returning warm gold, 35mm wide group shot, clean presentation.
+Audio: sudden Rift silence (a distinct absence), five seconds of just room sound, then Rift returns. ZARA (Australian, after the exhale): "We're not talking about that." MARCUS (Boston, hand off weapon): "Nope." GLYPH (posh British): "Agreed. It was simply a tactical assessment pause."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker corridor. Post-conflict. Colt — Future Alcott, deep scars, bloodshot haunted eyes, torn tactical jacket — has a fresh injury, nothing serious, and is leaning against the wall in the corridor. Zara Chen — petite teen, purple-streaked hair, glasses, lab coat — crouches in front of him with a field medical kit, focused and efficient. Glyph — unnervingly tall alien, silver skin, black bodysuit — stands at the corridor junction acting as lookout, back to both of them. The three of them in post-adrenaline quiet. Colt watches Zara work. Something old in his expression.
+Style: photorealistic corridor post-conflict, single emergency strip light, 35mm intimate handheld, clean presentation.
+Audio: medical kit sounds, distant alert sounds fading. COLT (Boston, watching Zara work): "In loop thirty-one you weren't here for this part." ZARA (Australian, focused): "Loop thirty-one me made a different call?" COLT (Boston, quiet): "Yeah." ZARA (Australian): "Was it the right one?" COLT (Boston, beat): "I'm here, aren't I." She ties the bandage. Says nothing.
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. Marcus Alcott — large muscular late-30s man, buzzed blonde hair, tactical uniform, tattoo sleeves — is mid-debrief when Zara mentions the Rift's Hamiltonian. Without breaking stride, he correctly identifies the error in her application of it and names the specific theorem she should use instead. He keeps walking. He is pouring coffee. He takes a sip. He does not look at her. Zara has stopped mid-sentence and is staring at the wall where his words just happened. Glyph is in the corner, watching them both with interest. Marcus turns back around and asks if anyone wants toast. Wide three-shot.
+Style: photorealistic bunker lab, overhead fluorescent, 35mm naturalistic wide to tight, clean presentation.
+Audio: debrief ambient, coffee machine, toast popping. ZARA (Australian, at the wall): "That's... that's Penrose-Hawking process application." MARCUS (Boston, at the toaster): "Toast?" GLYPH (posh British, from the corner, to Zara): "The podcast is fictional." MARCUS (Boston, not turning): "It's a very good podcast."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker common room. Glyph — unnervingly tall alien, iridescent-silver skin, tentacles down, Marcus's army-green hoodie — sits on the couch with her long legs folded beneath her, looking at a physical photograph. She holds it carefully in both hands. It is a photo of the three of them — Marcus, Zara, Glyph — from something mundane, probably accidental. She looks at it for a long time. Her expression does not change. She puts it down carefully on the cushion beside her. She looks out at the room. She picks it up again. ECU on the photo. ECU on her face. ECU on her hands holding it. Something she has no word for.
+Style: photorealistic common room, warm floor lamp, 35mm slow intimate, clean presentation.
+Audio: quiet room ambient, very soft. GLYPH (posh British, to the photograph, barely audible): "I will remember this one. Whatever happens."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker corridor. Quick comedic horror. The Rift opens suddenly, depositing a single office chair in perfect condition into the middle of the corridor. The chair spins once, gently. The Rift seals. Marcus Alcott — large muscular man, tactical uniform — stops in front of the chair. He looks at it. He looks at where the Rift was. He looks at the chair again. He pulls out his radio. He keys it. Long pause.
+Style: photorealistic bunker corridor, overhead strip light and faint Rift glow residue, 35mm deadpan handheld, clean presentation.
+Audio: Rift opening, chair arriving, chair spinning once on its caster, Rift sealing, chair stopping. MARCUS (Boston, into radio, completely flat): "The Rift dropped off an office chair. Beige. Good condition. Adjustable height. I'm going to sit in it." Pause. He sits in it. He rolls a few inches. "Threat level unchanged. Alcott out."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker lab. Long scene, naturalistic. Zara Chen — petite teen, purple-streaked hair, glasses, black lab coat, fishnets, platform boots — is eating instant noodles at her desk while doing three things at once: reading, looking at her scanner, and answering a text. Glyph enters. Sees the noodles. Examines them. Zara hands her one forkful. Glyph tastes it. She stands motionless for a full three seconds, processing. She looks at Zara. She looks at the noodles. She sits on the adjacent stool. Zara, without looking up, passes the container. Glyph eats in silence. Zara works in silence. This is friendship. Wide shot, observational, warm.
+Style: photorealistic bunker lab late night, desk lamp, 35mm warm observational, clean presentation.
+Audio: typing, scanner, instant noodle sounds. Long silence between them. GLYPH (posh British, after a very long pause): "These are also a weapon." ZARA (Australian, not looking up): "I know." GLYPH (posh British): "A kinder one than the Cheetos." ZARA (Australian): "That's the highest compliment you've given human food." GLYPH (posh British, taking another bite): "Yes."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Photorealistic vertical 9:16 bunker main room. All three characters and Colt — the full ensemble — aftermath of something hard. The room is quieter than usual. Marcus is standing, staring at the floor, processing. Colt sits in the corner with a coffee he's not drinking. Zara is at her board but not writing — just standing in front of it. Glyph is against the wall, watching all three with her enormous dark eyes, quiet. The Rift pulses slow and gold behind them all, patient, present, part of the group. A long moment of four people (and one sentient Rift) just being in the same room together. No one performs anything. Pure ensemble stillness.
+Style: photorealistic bunker main room, warm overhead and Rift ambient gold, 35mm wide slow ensemble hold, clean presentation.
+Audio: room ambient, Rift slow pulse, quiet breathing. GLYPH (posh British, eventually, softly): "We are still here." No one responds immediately. MARCUS (Boston, after a beat): "Yeah." ZARA (Australian, not turning from the board): "Yeah." COLT (Boston, to his coffee): "This loop." GLYPH (posh British): "This loop."
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
