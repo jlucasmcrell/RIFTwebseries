@@ -1,0 +1,179 @@
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold blue corridor light, fine grain. Bunker corridor. Colt — identical in face and build to Marcus, but with deeper facial scars, bloodshot human eyes, visible exhaustion, torn tactical jacket, shaking hands — stands at the end of the hallway. He stares at Marcus who approaches from the opposite end. Neither moves. Colt's jaw tightens. His hands curl and open. He has seen this exact moment before.
+
+Style: photorealistic bunker corridor, cold blue ambient light, locked two-shot medium, clean presentation.
+
+Audio: boots on concrete, ventilation hum, RIFT soft pulse in distance, clear voice. COLT (same voice as Marcus, thick Boston, hollow): "Don't walk toward me right now." MARCUS (Boston, slowing): "Why?" COLT (exhaling): "Because the last seven times I did, you died about fifteen seconds later."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, slow push. Photoreal live-action on raw 35mm film, dim flickering light, high grain. Interrogation room or small windowless office. Marcus sits alone at a table. Opposite him — his own reflection in a large mirror. Except the reflection is wrong. It blinks twice when Marcus doesn't blink. It tilts its head when he doesn't. Marcus stares at it, jaw tight. He raises his hand. The reflection raises the opposite hand. Delayed by two full seconds.
+
+Style: photorealistic small windowless room, dim flickering fluorescent, slow push toward mirror, clean presentation.
+
+Audio: fluorescent flicker, deep ventilation, clock tick, clear voice. MARCUS (thick Boston, to his reflection, very quiet): "Knock it off." — reflection smiles. Marcus doesn't.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold fluorescent office light, fine grain. A grey-carpeted office. One Clerk — middle-aged woman, grey pantsuit, perfect robotically-correct posture, empty eyes, flickering unreadable name tag — sits across a desk from Marcus. She has a clipboard. She clicks her pen. The sound is wrong. Like a bone snapping. Click. Click. She smiles warmly. Marcus watches her pen with visible discomfort.
+
+Style: photorealistic corporate office interior, cold fluorescent light, locked medium shot, clean presentation.
+
+Audio: fluorescent hum, pen click-snap, clear voices. CLERK (pleasant corporate HR voice): "Mr. Alcott. Your form 7-7-Omicron has not been filed. We'll need to revisit your compliance status." MARCUS (Boston, controlled): "My form — what." CLERK (same smile, clicking pen again): "Your compliance status. Also your soul's warranty has lapsed. This is standard."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, slow creep in. Photoreal live-action on raw 35mm film, warm amber light collapsing to cool shadow, fine grain. Hallway. Glyph — iridescent-silver skin, dreadlock tentacles loose and falling — walks slowly toward the camera. Midway through, she stops. Her head tilts at a severe wrong angle. Her eyes — large, black, pupil-less — go very still. She tilts slowly upright. Then her lips part slightly. Her voice comes out differently than usual — deeper, layered, as if harmonized.
+
+Style: photorealistic hallway, amber to shadow light transition, slow creep-in camera, clean presentation.
+
+Audio: footsteps stopping, deep layered vocal resonance, tape-wobble RIFT ambient, clear voice. GLYPH (posh British layered with something deeper, soft): "It spoke through me just now. I'm not sure what it said. But it was for you." — head tilts back to normal — "Sorry. That happens sometimes."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium-wide, locked-off. Photoreal live-action on raw 35mm film, grey overcast outdoor light, fine grain. City street. Vex — a humanoid with proportions approximately ten percent wrong, limbs slightly too long, a smile that stretches too far with too many molars visible, wearing a business-casual suit that doesn't quite fit, elbows bending backward slightly — stands at a crossing, briefcase in hand. He talks to Marcus beside him at the light as if making pleasant small talk.
+
+Style: photorealistic city street crossing, flat overcast daylight, locked medium-wide shot, clean presentation.
+
+Audio: city ambient noise, crossing signal, clear voices. VEX (pleasant corporate voice, smile audible): "The acquisition timeline has moved up. Very exciting. Your reality specifically has metrics that our investors find — compelling." MARCUS (Boston, flat, not looking at him): "Not interested." VEX (warmly): "That's such a pre-merger thing to say. Don't worry — the transition is mostly painless."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold blue low light, fine grain. Bunker. Colt — scarred, hollow-eyed, trembling slightly — sits on the floor with his back to the wall. He taps the floor beside him rhythmically. One two three. Pause. One two three. Zara approaches and sits nearby without touching him. She just sits. He keeps tapping.
+
+Style: photorealistic bunker floor, cold blue low ambient light, locked medium shot, clean presentation.
+
+Audio: floor tap rhythm, ventilation hum, quiet ambience, clear voice. COLT (Boston, hollow, not looking up): "Counting heartbeats. Eleven loops. If I lose count it's like — like nothing was real." ZARA (Australian, quiet): "It was real. All of it." — pause — COLT (flat): "How do you know?" ZARA: "Because you're still here counting."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold grey lab light, fine grain. Lab interior. Zara sets up a new experiment — copper rings, chalk, UV spray paint drying on a containment circle she's painted in reactive violet lines, plus a printed quantum model beside it. She lights a candle in the center. The room simultaneously smells like ozone and burnt herbs. She stands back. The RIFT pulses gold from the corner.
+
+Style: photorealistic lab interior, cold overhead lab light with UV-reactive violet glow from paint, locked medium shot, clean presentation.
+
+Audio: match strike, chalk dust, UV paint ambient dry-crackle, RIFT warm resonance, clear voice. ZARA (Australian, to herself): "If the field collapses inward and the ward holds, I prove the Casimir coupling model. If the ward fails and the candle goes out — I've proved the grimoire instead. I'm fine either way."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, slow push. Photoreal live-action on raw 35mm film, dim amber corridor light, fine grain. Hallway outside the main lab. Marcus confronts Colt directly — stands in front of him. Colt is bigger in exhaustion than Marcus is in composure. Marcus is looking at his own older, more broken face. Beat.
+
+Style: photorealistic corridor, dim amber overhead light, slow push toward two-shot, clean presentation.
+
+Audio: ventilation, RIFT distant pulse, clear voices. MARCUS (Boston, looking Colt in the face, honest): "How many times." COLT (Boston, after pause): "Fourteen now." MARCUS (quiet): "Do we ever — " COLT (flat, no comfort in it): "Sometimes. Not like you'd want."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, sickly green tinted ambient light, high grain. Office corridor. Multiple Clerks — five identical women in grey pantsuits, empty eyes, flickering name tags — walk in perfect synchronized formation toward camera. Their posture is robotically perfect. Their pace is identical. Their pens click in unison. Snap. Snap. Snap. The sound of each click lands wrong. Like small bones.
+
+Style: photorealistic office corridor, sickly green ambient light, locked wide approaching shot, clean presentation.
+
+Audio: synchronized footstep formation, pen click-snap in unison, elevator ding, clear voices in unison. CLERKS (in perfect sync, pleasant HR voice): "Your paperwork is seventeen iterations overdue. We are here to help you achieve compliance. This is a courtesy visit."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, warm side amber light, fine grain. Common room. Zara sits across from Colt — a juice box in her hand, tarot spread between them. He stares at the cards. She watches him carefully. She turns the top card: The Tower. He breathes in slowly. She puts it face-down again immediately.
+
+Style: photorealistic common room, warm amber side light, locked medium two-shot, clean presentation.
+
+Audio: card flip, juice box squeeze, quiet ambient, clear voice. ZARA (Australian, gentle): "Okay, new rule. The Tower goes at the bottom of the deck when you're in the room." COLT (Boston, dry laugh): "Smart." ZARA (serious): "Don't tell Marcus I did that. He'd say I was cheating the oracle." COLT (quiet, small smile): "He said that in loop seven too."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, slow creep. Photoreal live-action on raw 35mm film, cool flat light, fine grain. A bathroom with a large mirror. Glyph stands in front of it. Her reflection is slightly wrong — shows her without the tentacles, with something older and stranger in the eyes. She leans toward the mirror. Reaches up and presses one fingertip to the glass. The reflection does the same — but presses back with more force. She pulls her hand away. The reflection doesn't.
+
+Style: photorealistic bathroom, cool flat overhead light, slow creep toward mirror, clean presentation.
+
+Audio: quiet bathroom ventilation, faint resonance from mirror contact, clear voice. GLYPH (posh British, very quiet): "You're not from the RIFT. You're from somewhere older." — the reflection's mouth moves with no sound — GLYPH: "Yes. I thought so."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, warm kitchen light, fine grain. Kitchen. Vex has materialized in the kitchen — standing perfectly still near the refrigerator with his briefcase, too-long fingers, smile too wide. Marcus stands on the opposite side of the island counter with a mug of coffee. They look at each other. Vex gestures warmly at the room.
+
+Style: photorealistic kitchen, warm overhead light, locked medium two-shot, clean presentation.
+
+Audio: refrigerator hum, coffee mug set down, clear voices. VEX (pleasant, leaning on counter casually — elbows bending the wrong way): "We did a focus group on your reality, actually. Your quantum entanglement density is above the median. Very attractive for portfolio diversification." MARCUS (Boston, staring at Vex's elbow): "Your arm does that." VEX (following his gaze, cheerful): "All of our arms do that. Don't let it distract from the acquisition offer."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, slow push. Photoreal live-action on raw 35mm film, dim bunker light, fine grain. Bunker bunk room. Colt sits on the edge of a cot — jacket off, scars and exhaustion visible — speaking quietly into a small recording device. Eyes to middle distance.
+
+Style: photorealistic bunker bunk room, dim warm bulb light, slow push to close-up on face, clean presentation.
+
+Audio: bunk room ambient, recording device hiss, clear voice. COLT (Boston, low, tired): "Loop fourteen. Team intact. RIFT stable. Glyph's powers are — further along in this iteration. Zara's figured out the salt thing already by week two. And Marcus. Marcus hasn't — " pause, long — "he still laughs at the cereal box thing. I keep expecting him not to. He always does." — long breath.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold green-blue ambient light, fine grain. A government-style corridor. Marcus walks through. Five Clerks stand at intervals along the wall — perfectly still, perfect posture, eyes tracking him in unison as he passes. He maintains his pace. He keeps his hands visible. He does not run. The pen clicks follow his footsteps: snap, snap, snap.
+
+Style: photorealistic government corridor, cold green-blue fluorescent light, locked following shot, clean presentation.
+
+Audio: Marcus's footsteps, synchronized pen-snap sequence, fluorescent flicker, clear voice. MARCUS (Boston, quiet, controlled, under his breath): "Eyes forward. Hands visible. Don't run. They like it when you run."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, overcast blue daylight, fine grain. Exterior — empty rooftop. Glyph stands at the ledge, looking out at the city. Wind moves through her tentacles. Her eyes are still. The city sounds reach her but she doesn't react to them. The RIFT pulses behind her near the rooftop access door — violet, steady, like breathing. She lifts her hand and holds it out, palm up. A small arc of something phosphorescent traces across her palm and vanishes.
+
+Style: photorealistic rooftop exterior, cool overcast daylight, locked medium shot, clean presentation.
+
+Audio: wind, city below, RIFT distant tape-wobble, phosphorescent arc — near-silent — clear voice. GLYPH (posh British, almost to herself): "I know you're listening. I'm not hiding it from them on purpose. I just haven't — found the right word in any language they've shown me."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold flat lab light, fine grain. Lab. Zara faces a second version of the RIFT — green this time, appearing alongside the primary violet tear. Her instrumentation goes haywire. She holds her ground, looks between them, opens her notebook. She makes a scientific note. Then she pulls out a tiny vial of something, opens it, holds it out.
+
+Style: photorealistic lab interior, cold overhead light, locked medium shot on Zara between two rifts, clean presentation.
+
+Audio: instrument alarm, double RIFT tape-wobble at two different pitches, vial uncap, clear voice. ZARA (Australian, rapid scientific calm): "Two simultaneous apertures at separate frequency signatures — one Casimir, one unknown. Containment is — " pause, glancing at the vial — " — going with plan B." — she pours the vial on the floor and draws a chalk barrier with her other hand.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, warm amber light, fine grain. Common room. Colt sits with Marcus — two men with the same face — eating from the same bag of chips. Uncomfortable parallel. Marcus eats normally. Colt eats identically. They both reach in at the same time. Both stop. Look at each other.
+
+Style: photorealistic common room, warm amber side light, locked medium two-shot, clean presentation.
+
+Audio: chip bag rustle, ambient room, clear voices. COLT (Boston, dry): "I was gonna warn you about the chips. I didn't." MARCUS (Boston): "You hate chips." COLT (beat): "I forgot I did." — pause — MARCUS: "What else did you forget?" COLT (long pause): "Not enough."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold dim light, fine grain. Night-lit corridor. Marcus hears something behind him. He turns. Nothing there. He turns back. The corridor ahead is different — the wrong length. Slightly wrong. The lights at the far end are too far away. He doesn't run. He stands still and breathes deliberately. The RIFT pulses in the wall beside him — inside the wall, like it's behind a screen, trying to get his attention.
+
+Style: photorealistic corridor, cold dim night light, locked medium shot, clean presentation.
+
+Audio: footstep stop, silence, RIFT inside-wall pulse — muffled tape-wobble, clear voice. MARCUS (Boston, to the wall, with enormous calm): "I see you. And I see the problem. Give me a second." — he reaches into his tactical jacket and pulls out a small compass. Watches it orient. Nods. Turns left instead. Walks.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold flat corridor light, fine grain. Corridor. Vex stands calmly, briefcase in hand. Glyph approaches and stops at a considered distance. She studies him the way she studies all humans — but her head doesn't tilt here. She's reading something else. Vex's too-wide smile doesn't move. Neither does the air shimmer around the Collector in the far background, barely visible.
+
+Style: photorealistic corridor, cold flat light, locked medium shot — Vex close, Collector barely visible in background, clean presentation.
+
+Audio: corridor ambient, Vex's mild footstep stillness, clear voices. VEX (pleasant corporate): "You're familiar with us. That's wonderful." GLYPH (posh British, still): "You're from the space between frames. Where nothing is calculated and nothing is allowed." VEX (brightly): "We prefer the term 'non-indexed territories.' But yes."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cool grey ambient, fine grain. Lab. Zara reads back through a notebook dense with equations and drawings — a hybrid of physics notation and sigils, freely mixed across the same pages. She pauses on one page. Studies a diagram. The left side is a Ward diagram. The right side is a Feynman diagram. They connect at the center. She circles the connection point. Sits back.
+
+Style: photorealistic lab interior, cool ambient overhead light, locked close-up on notebook then pull to medium, clean presentation.
+
+Audio: pencil circle, notebook paper, quiet lab ambience, clear voice. ZARA (Australian, quiet and certain): "Same mathematics. Different vocabulary. Every time." — she closes the notebook — "The universe has been telling us this for centuries and we gave it two different departments."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---

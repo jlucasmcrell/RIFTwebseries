@@ -1,0 +1,53 @@
+positive: Vertical 9:16. Wide then slow push to medium. Photoreal live-action on raw 35mm film, cold blue industrial emergency lighting, amber fill from the RIFT, heavy grain. Bunker interior. All three stand together: Captain Marcus Alcott — large, muscular, mid-40s, short blonde buzz cut, piercing blue eyes, stubble, tattoo sleeves on rolled forearms, tight black tactical uniform, holster — weapon drawn and aimed at the RIFT; Zara Chen — adorably petite East Asian teen, long silky jet-black hair with vivid purple streaks, black rectangular glasses, silver nose ring, black lab coat over a vintage band tee, chunky chain necklaces, pleated plaid skirt, platform boots — drawing a rapid chalk circle around the perimeter; Glyph — unnervingly tall, strikingly beautiful, iridescent-silver skin, dreadlock-like tentacles tied back, large pupil-less black almond-shaped eyes, small lipless mouth, wearing Marcus's oversized hoodie — standing closest to the RIFT, hands at her sides. The RIFT — deep aggressive violet, pulsing hard. Something stirs in it.
+
+Style: photorealistic bunker interior, cold blue emergency lighting with amber RIFT glow, wide establishing to medium push, clean presentation.
+
+Audio: alarm blare cutting to ventilation hum, chalk on concrete, RIFT intensified tape-wobble pulse, weapon ready-click, three clear voices overlapping. MARCUS (Boston, weapon level, to Glyph): "Back up." GLYPH (posh British, not moving): "It won't hurt me." ZARA (Australian, chalk going fast): "Can we argue about this after I close the circle?"
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, harsh industrial overhead light, visible grain. Outdoor loading dock. Captain Marcus Alcott alone — large, muscular, mid-40s, short blonde buzz cut, piercing blue eyes, perpetual stubble, tattoo sleeves fully visible on rolled forearms, tight black tactical uniform with holster and multiple vest pouches. He walks into frame with deliberate authority. Stops. Surveys the space, then surveys the camera with the same flat evaluation. Hands on his kit.
+
+Style: photorealistic outdoor loading dock, harsh overhead practical light, locked medium shot, clean presentation.
+
+Audio: city ambience, distant traffic, industrial ambient, light wind, clear voice. MARCUS (thick Boston accent, flat gravelly delivery, direct to camera): "Marcus Alcott. I used to run a SWAT unit. Now I run a team that handles things SWAT units don't believe exist." — beat — "The pay is worse. The coffee is also worse." — he looks off camera briefly at where the RIFT presumably is — "Don't poke it."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, slow push. Photoreal live-action on raw 35mm film, warm room light shifting to UV-violet candle glow, fine grain. Lab bedroom hybrid space. Zara Chen — adorably petite East Asian teen, long jet-black hair with vivid purple streaks, porcelain skin, small silver nose ring, stylish black rectangular glasses, black lab coat open over a vintage band tee, chunky silver chain necklaces, pleated plaid mini skirt, designer fishnets, platform boots — stands in the center of an elaborate ritual circle she's drawn in chalk and UV-reactive spray paint. A quantum simulation runs on one screen. A tarot spread is laid across the desk. A juice box is within reach. She looks up.
+
+Style: photorealistic lab-bedroom, warm room light plus UV-reactive violet from painted circle, slow push toward Zara, clean presentation.
+
+Audio: candle flame, UV spray residue ambient, laptop fan, clear voice. ZARA (Australian accent, teenage vocal fry, to camera, rapid-confident): "Zara Chen. Quantum physicist, practicing witch, occasional influencer. The physics and the witchcraft are the same thing — I've published on this. Nobody's cited it. That's their problem." — she adjusts her glasses — "Also I have a phenomenal skincare routine and I will teach you if you subscribe."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, very slow push from wide to close. Photoreal live-action on raw 35mm film, dim corridor light, fine grain. A dark corridor. At the far end, completely still: Glyph — unnervingly tall, strikingly beautiful, sharp-featured alien woman, iridescent-silver skin, dreadlock-like tentacles tied back, large pupil-less black almond-shaped eyes, small lipless mouth, wearing a skin-tight iridescent bodysuit. She stands motionless. Too still. The camera pushes slowly toward her. She does not react. Her head tilts at a wrong angle. She sniffs the air. Her eyes track the camera — not the person holding it.
+
+Style: photorealistic dark corridor, dim warm ambient light barely reaching the end, very slow push toward Glyph, clean presentation.
+
+Audio: corridor ventilation, absolute absence of footstep or breath from Glyph, camera movement ambient, then as we get close — her quiet inhale, clear voice. GLYPH (posh British, melodic, soft — almost pleased): "You smell like adrenaline. Recent. You're afraid of me." — her head tilts the other way — "Good. That means your biology is functioning correctly."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold dim bunker light, fine grain. A bare bunker bunk room. Colt — identical in face and body to Marcus but with deeper facial scars across the jaw and brow, bloodshot human eyes, visible exhaustion ground into his skin, torn tactical jacket, hands that tremble just slightly at rest — sits on the edge of a cot. He looks directly at the camera for a long time before speaking.
+
+Style: photorealistic bunker bunk room, cold dim warm-bulb light, locked medium shot, clean presentation.
+
+Audio: ventilation hum, faint distant RIFT pulse, clear voice. COLT (thick Boston, hollow and deliberate): "Fourteen loops. Different outcome every time. Same mistakes, different order. I've watched everyone on this team die — including myself — enough times that I — " — pause, he looks at his hands — "I count heartbeats now. Helps me remember I'm in one. This one. The one where maybe —" — he looks back at camera — "This is the one where we do better."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Close-up, locked-off. Photoreal live-action on raw 35mm film, cold ambient light, fine grain. Close on a hairline tear in the air — the RIFT — in what appears to be an ordinary empty room. It warps light at its edges like looking through a bruise. It pulses — slow — deep violet, like a heartbeat. The camera holds on it. It pulses again. A single rubber duck slides out of the tear and drops onto the floor. The RIFT pulses gold for four seconds — warm, luminous, strange. Then violet again. Then it contracts slightly, as if watching. A second heartbeat. It expands.
+
+Style: photorealistic empty room, cool ambient flat light, locked extreme close-up on RIFT tear, clean presentation.
+
+Audio: soft wet pop on RIFT open, tape-wobble ambient glitch, rubber duck floor drop, RIFT warm gold resonance tone — bell-like, brief — then returning to tape-wobble violet hum. No voice. Just the RIFT. Just breathing.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
