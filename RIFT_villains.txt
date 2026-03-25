@@ -1,0 +1,135 @@
+positive: Vertical 9:16. Medium shot, slow push. Photoreal live-action on raw 35mm film, dim amber streetlight with deep pools of shadow, heavy grain. An empty cemetery at dusk. The Shroud — unnaturally tall, tattered black funeral cloth hanging from its frame, face a void with two white orbs like distant dying stars, arms too long at its sides — stands motionless between two headstones. It does not approach. It simply exists in the space. Mist low along the ground. Shadows gather around it. The void-orbs scan slowly left.
+
+Style: photorealistic cemetery exterior, amber dusk streetlight, deep shadow, slow push toward Shroud, clean presentation.
+
+Audio: distant traffic, wind through tree branches, low-frequency drone building from nothing, layered whisper — simultaneously forwards and backwards — unresolvable into words.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium-wide, locked-off. Photoreal live-action on raw 35mm film, cold fluorescent hospital or institution corridor, fine grain. The Wax Women — three of them in perfect formation, translucent wax-smooth skin, completely black void eyes, grey dresses, hair pulled back with impossible tightness, perfect posture — stand at the end of the corridor facing the camera. They do not blink. They do not breathe. Their mouths open simultaneously, perfectly in sync.
+
+Style: photorealistic institutional corridor, cold fluorescent overhead light, locked medium-wide shot, clean presentation.
+
+Audio: fluorescent hum and flicker, absolute human silence from the three figures — no breath, no movement — then three voices in exact unison, flat and pleasant: "You have entered a non-compliant zone. Please wait for instruction. Your comfort is our priority."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, slow creep. Photoreal live-action on raw 35mm film, blue-grey low ambient light, heavy grain. A dim office building at night, seen through floor-to-ceiling windows from outside. Interior: the Static Man — a humanoid assembled from crackling black interference and electromagnetic distortion, too tall, wrong proportions, head tilted at an impossible angle, body flickering like a corrupted broadcast signal with edges fuzzed by scan lines — walks slowly through an office. Every monitor it passes corrupts to static. Overhead lights die.
+
+Style: photorealistic office interior seen through exterior window at night, blue-grey ambient, slow exterior creep-in shot, clean presentation.
+
+Audio: deep outside city ambient, all electronics corrupting to white noise as Static Man passes, electrical crackle, no voice — only electromagnetic interference in place of sound.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold fluorescent office light, fine grain. A corporate office. One Clerk — middle-aged woman, grey pantsuit, perfect posture, empty eyes, name tag flickering with unreadable text — sits at a desk. She has placed a single sheet of paper in front of an empty chair across from her. She clicks her pen. It snaps like a small bone. She smiles pleasantly at the empty chair. She speaks.
+
+Style: photorealistic corporate office interior, cold fluorescent light, locked medium shot on Clerk, clean presentation.
+
+Audio: fluorescent hum, pen snap-click, empty room ambient, clear voice. CLERK (pleasant corporate HR voice, speaking to the empty chair as though it's occupied): "Thank you for your time. We just need your signature on the compliance form. It's quite brief. Only the first three pages require your soul. The remainder is standard."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, warm amber evening lobby light, heavy grain. Hotel lobby — quiet, late evening. The Collector — tall figure in an impeccable expensive black suit, shoulders too wide, fingers grotesquely long, face unnervingly symmetrical with waxy complexion, hands clasped in front — stands near the center of the lobby. Still. Head tilted very slightly. The air shimmers around it in faint heat distortion. Two hotel staff walk past and do not see it at all. A third stops. Stares directly at it. Then seems to forget and walks on.
+
+Style: photorealistic hotel lobby, warm amber evening ambient, locked medium shot, clean presentation.
+
+Audio: hotel ambient piano, elevator ding, murmured conversations, then near-silence in the Collector's immediate space — a thin compression of ambient sound, like the air is slightly wrong.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, harsh overcast daylight, fine grain. Exterior — empty plaza. Vex — humanoid with limbs roughly ten percent too long, smile too wide with too many molars showing, business-casual suit that doesn't quite fit, elbows bending backward — stands at the center of the plaza with his briefcase. He speaks pleasantly to the open space around him, as if addressing an audience that isn't visible.
+
+Style: photorealistic outdoor plaza, harsh overcast daylight, locked medium shot, clean presentation.
+
+Audio: city ambient, wind across the plaza, clear voice. VEX (pleasant corporate, smooth): "We understand change is difficult. That's why we've developed a full onboarding experience for absorbed realities. Orientation is four sessions. You'll receive a lanyard. Most find the lanyard very comforting." — he adjusts his briefcase — "The lanyard does not come off. That's also standard."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, slow vertical tilt from floor to ceiling. Photoreal live-action on raw 35mm film, cold blue ambient, heavy grain. Empty church interior at night. The Shroud stands at the altar — very tall, tattered funeral cloth hanging, arms too long, face a void with the two white orb eyes — facing the pews. It is not moving. It is waiting. Or presiding. The silence around it is total. Even the ambient hum of the building is absent.
+
+Style: photorealistic church interior at night, cold blue ambient through high windows, slow tilt from altar floor to ceiling and back, clean presentation.
+
+Audio: absolute silence — no breath, no hum, no traffic — then a single layered whisper from the Shroud playing simultaneously in forward and reverse, unresolvable.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, sickly amber subway light, high grain. Subway platform — late night, empty. A single Wax Woman stands on the far end of the platform. Translucent skin, black void eyes, grey dress, perfect posture. She does not blink. She does not breathe. The train arrives. Its doors open. She does not board. The train sits for its full scheduled time. Doors close. Train leaves. She has not moved.
+
+Style: photorealistic subway platform, sickly amber fluorescent, locked medium-wide shot, clean presentation.
+
+Audio: train approach, station announcement tone, train doors open and close, train departure — then silence. And her voice in the empty station: "The next scheduled compliance assessment is in six minutes. Please remain on the platform."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold blue office corridor, fine grain. Late night office. The Static Man moves through a cubicle farm. Corrupted broadcast flickering across its form. Every monitor it passes corrupts — first distorts to wrong colors, then full snow static. Fluorescent lights pop overhead in sequence behind it. A coffee machine across the room activates and dies. It reaches the window. Turns. Faces the camera. Its tilted head shifts further. The frame itself flickers like a corrupted broadcast at the moment it looks directly at us.
+
+Style: photorealistic office interior at night, cold blue ambient with dead fluorescents, locked shot with frame flicker effect when Static Man faces camera, clean presentation.
+
+Audio: electrical crackle, monitor pop and static, light pop sequence, coffee machine malfunction, frame-flicker audio dropout then electrical interference filling the silence.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold fluorescent corridor, fine grain. An identical corridor to one seen before. Two Clerks now — both in grey pantsuits, both with flickering name tags, both with empty eyes. They walk in perfect sync toward camera, then stop in perfect sync. They tilt their heads — perfectly in sync — the same angle. They speak, perfectly in sync.
+
+Style: photorealistic institutional corridor, cold flat fluorescent, locked medium approaching shot, clean presentation.
+
+Audio: synchronized footsteps, synchronized stop, pen click-snap in unison, clear voices — perfectly synchronized: "The appeal window has closed. However, we have a new offer for your consideration. The new offer involves fewer of your organs. Relatively."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, slow push. Photoreal live-action on raw 35mm film, warm amber hotel corridor, fine grain. Hotel corridor — narrow, carpeted, doors on both sides. The Collector stands at the far end. Still. Hands clasped. Head tilted. Air shimmering faintly. A hotel guest rounds the corner from behind the camera and walks toward their room. They pass The Collector without seeing it. The Collector's long fingers unclasp and reclaps once. Its head tilts to follow the guest.
+
+Style: photorealistic hotel corridor, warm amber overhead light, slow push toward Collector, clean presentation.
+
+Audio: carpet footstep of guest, door click and close, then — silence. The Collector's presence creates a compression of ambient sound. No voice. Only the faint shimmer of disturbed air.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, harsh overcast daylight, fine grain. Exterior — empty park path. Vex walks slowly, briefcase in hand, speaking to the open air as if leaving a cheerful voicemail for reality itself.
+
+Style: photorealistic park path exterior, harsh overcast daylight, locked medium shot, clean presentation.
+
+Audio: outdoor ambient, light footsteps, clear voice. VEX (pleasant corporate, bright): "The thing about dimensional acquisition is — everyone thinks they're going to be the exception. That's the beautiful part. You had a lovely run. Genuinely. The quantum entanglement density here is a top decile metric. We're going to keep that." — brief pause, still walking — "Most of the rest of it, we'll revisit. That's change management. That's just good business."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, slow creep. Photoreal live-action on raw 35mm film, cold grey overcast exterior daylight, fine grain. Empty crossroads — two suburban streets. The Shroud stands at the intersection. Not in the center — just past it, off-axis, where it shouldn't be. Arms too long at its sides. Face void with two distant white orbs. It faces a specific direction. Following something invisible with its orb-eyes. One long arm rises slowly — not pointing. Just rising. Stops at shoulder height. Stays.
+
+Style: photorealistic suburban crossroads exterior, cold grey overcast daylight, slow creep toward Shroud from behind, clean presentation.
+
+Audio: suburban ambient, distant lawnmower, wind — then the layered dual-direction whisper of the Shroud underneath it all, just audible, just unresolvable.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold fluorescent corridor, fine grain. Office corridor. Five Wax Women in perfect formation walking toward camera. A sixth one joins from a side corridor, seamlessly integrating into the formation without any acknowledgment. They walk in absolute synchrony. Their pace is metronome-perfect. They stop.
+
+Style: photorealistic office corridor, cold fluorescent overhead, locked medium shot on six-person formation, clean presentation.
+
+Audio: formation footstep — six pairs perfectly synced — stop. Then six voices in perfect unison, pleasant: "Your non-compliance has been escalated to review. A committee has been assembled. The committee is us." — six-beat pause — "All of us."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, warm amber indoor light, fine grain. A small, ordinary sitting room. The Collector stands by the window — waxy symmetrical face, too-tall frame, too-wide shoulders, long fingers clasped — looking out. The room is someone's home. Books on shelves. A kettle on the counter. Everything ordinary. The Collector is wrong in the space the way a piece of furniture in the wrong room is wrong. Its head tilts as it watches something through the glass.
+
+Style: photorealistic ordinary sitting room, warm amber lamp light, locked medium shot, clean presentation.
+
+Audio: ordinary house sounds — kettle cooling, clock tick, traffic outside — and within it, the soft compression of ambient sound around the Collector. Then, almost too quiet to hear: a single long exhale from it. Not breath. Something older.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+
