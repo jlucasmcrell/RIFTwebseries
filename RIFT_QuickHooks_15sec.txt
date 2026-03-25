@@ -1,0 +1,244 @@
+# RIFT Web Series — Quick Hook Prompts (~15 seconds / ~400 frames @ 24fps)
+# Format: LTX 2.3 video generation prompts | Vertical 9:16 | Photoreal live-action
+# 30 prompts | Mix of all characters | Heavy RIFT presence | Gen-Z content, influencer fails, villain atmospherics
+
+positive: Vertical 9:16. Tight close-up, locked-off. Photoreal live-action with raw Fujifilm aesthetic, pink LED strips and violet CRT glow, realistic skin with visible pores. Bunker bathroom mirror. Zara films her skincare routine—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks pulled back with a velvet headband, porcelain skin, delicate facial features, expressive dark eyes, small silver nose ring, no glasses, wearing an oversized vintage Bauhaus band tee. She applies a charcoal clay mask methodically, studying her reflection with scientific precision. In the mirror behind her left shoulder, a hairline tear in reality silently blooms—pulsing purple light, warped edges. She notices it in her peripheral vision, glances at it, then back at camera. Unimpressed.
+
+Style: photorealistic bunker bathroom, mixed pink LED and violet CRT practical lighting, locked camera, clean mirror presentation.
+
+Audio: face mask tube squeezing, water dripping from tap, the Rift's soft wet-paper-tearing sound, clear voice. ZARA (thick Australian accent, dry): "Skincare routine. Dimensional anomaly behind me. Self-care hits different when reality is optional."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium shot, locked-off with slow push-in. Photoreal live-action on raw 35mm film with amber emergency lighting and deep shadow pools, fine grain. Bunker corridor, long and empty. Glyph walks toward camera with deliberate predatory grace—unnervingly tall strikingly beautiful alien woman, iridescent-silver skin that shifts through color as she moves, dreadlock-like silver-black tentacles tied back, large pupil-less black almond-shaped eyes, small lipless mouth curved barely, long thin fingers with extra joint swinging at her sides, wearing one of Marcus's oversized black hoodies like stolen camouflage, hem hitting mid-thigh. She stops close to lens. Leans in slightly. Head tilts wrong. Eyes never blink.
+
+Style: photorealistic bunker corridor, amber practical emergency lighting, slow push-in, clean presentation.
+
+Audio: Glyph's deliberate footsteps on concrete, bunker ventilation hum, Glyph's slow controlled inhale, clear voice. GLYPH (posh British accent, very soft): "You're still watching. Interesting. Most of them run."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium close-up, locked-off. Photoreal live-action on raw 35mm film with harsh overhead fluorescent strips and cold shadows, fine grain. Bunker break room. Marcus stands at the coffee machine—large muscular broad-shouldered man, early 40s, sharp jawline, short blonde hair buzzed on sides, piercing blue eyes, perpetual stubble, tattoo sleeves on both forearms, tight black tactical uniform with rolled sleeves and holster. He presses the button. Machine dispenses. He lifts his mug. The handle is missing. He stares at the mug. Looks at the floor. The handle is there, spinning slowly of its own accord on the tile. He sighs. Behind him, a hairline tear in reality pulses with faint smug purple light.
+
+Style: photorealistic bunker break room, harsh overhead fluorescent practical lighting, locked camera, clean presentation.
+
+Audio: coffee machine gurgling, ceramic mug scraping counter, the Rift's soft polite "ding," Marcus's slow exhale, clear voice. MARCUS (thick Boston accent, dead-flat): "Yeah. That's funny. Real funny."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up, locked-off with very slow push-in. Photoreal live-action with raw Fujifilm aesthetic, mixed pink LED strips and violet CRT glow, realistic skin texture with visible pores. Bunker bathroom mirror. Zara is mid-GRWM applying eyeliner—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks freshly styled, porcelain skin, delicate features, expressive dark eyes now sharp with perfect winged eyeliner, small silver nose ring, stylish black rectangular glasses, wearing a new fit: oversized black band hoodie, pleated plaid mini skirt, designer fishnets, chunky platform boots, layered chunky silver chain necklaces. She tilts her head, assessing her look with the precision of a scientist. Looks directly into camera lens.
+
+Style: photorealistic bunker bathroom, warm LED and cold CRT mixed lighting, slow push-in, clean mirror presentation.
+
+Audio: eyeliner pencil scraping, lip gloss cap popping, CRT static hum, clear voice. ZARA (thick Australian accent, deadpan confident): "Dark academia meets post-apocalyptic goth-witch. Certified. You're welcome."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium close-up, locked-off. Photoreal live-action on raw 35mm film with cool fluorescent overhead and violet CRT glow spill, fine grain. Bunker break room. Glyph sits cross-legged on a metal folding chair examining a bag of Cheetos with the intensity of a scientist handling an alien artifact—unnervingly tall strikingly beautiful alien woman, iridescent-silver skin shimmering subtly under fluorescent light, dreadlock-like tentacles tied back, large pupil-less black almond eyes up close to the bag, small lipless mouth slightly parted. She pinches one Cheeto between her extra-jointed fingers, holds it to the light, rotates it slowly. Places it carefully on her tongue. Her expression is unreadable. Then her eyes close. Something like involuntary reverence crosses her face.
+
+Style: photorealistic bunker break room, fluorescent and violet CRT mixed lighting, locked camera, clean presentation.
+
+Audio: Cheeto bag crinkling, the faint almost-soundless hum of Glyph processing the flavor, clear voice. GLYPH (posh British accent, slightly awed): "This is structurally unsound. Chemically indefensible. Absolutely magnificent."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Two-shot medium close-up, locked-off. Photoreal live-action on raw 35mm film with cold fluorescent overhead and blue-white monitor glow, fine grain. Bunker lab. Zara stands at the whiteboard, marker in hand, having just filled it with dense quantum physics equations, looking at Marcus with barely concealed condescension—adorably petite East Asian teen, 17, porcelain skin, expressive dark eyes sharp behind stylish black rectangular glasses, small silver nose ring, black lab coat over vintage band tee, pleated plaid mini skirt, platform boots. Marcus stands across from her—large muscular broad-shouldered man, early 40s, squinting at the board. He tilts his head. Scratches his jaw stubble. Quietly says something. Zara's marker stops mid-gesture. Her eyes go wide.
+
+Style: photorealistic bunker lab, cold fluorescent and monitor glow lighting, locked two-shot, clean presentation.
+
+Audio: marker squeaking on whiteboard, ventilation hum, clear voices. ZARA (thick Australian accent, cocky): "The wave function collapse is too complex to explain." MARCUS (thick Boston accent, utterly casual): "Decoherence from environmental entanglement. You're missing the pointer states." Pause. ZARA (thick Australian accent, stunned): "...What?"
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action with raw Fujifilm aesthetic, violet CRT glow and scattered ring-light reflection, realistic skin texture. Bunker lab. Zara stands before her phone mounted on a ring-light tripod, mid-recording—adorably petite East Asian teen, 17, gorgeous in full influencer mode: long silky jet-black hair with vivid purple streaks flawlessly styled, porcelain skin with precise makeup, small silver nose ring, stylish black rectangular glasses, black lab coat over a cropped vintage band tee, pleated plaid mini skirt, designer fishnets, combat boots. She takes a breath. Points to camera. Behind her, the Rift silently yawns open—a vast pulsing purple tear—then a rubber chicken from an unknown dimension falls through and lands on the desk with a squeak. Zara closes her eyes.
+
+Style: photorealistic bunker lab, violet CRT and ring-light glow, locked medium shot, clean presentation.
+
+Audio: ring-light hum, rubber chicken squeak, Rift's wet tearing sound, Zara's controlled breath, clear voice. ZARA (thick Australian accent, eyes closed, patient): "Great. Perfect. That's the third take."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, cold green emergency lights and deep shadow, fine grain. Empty bunker storage corridor. The camera holds on nothing—bare concrete walls, steel shelving. Then, at the far end, something is there. Vex stands motionless—humanoid figure with proportions subtly wrong: limbs slightly too long, business-casual suit that doesn't fit right, too-wide smile revealing too many molars, elbows bent backward at rest. It watches the camera. It has been watching for a while. It doesn't approach. It doesn't leave. It blinks wrong.
+
+Style: photorealistic bunker storage corridor, cold green emergency lighting, locked camera, clean presentation.
+
+Audio: refrigeration hum, distant ventilation thud, corridor air pressure, Vex's breathing that doesn't quite match its frame. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium close-up, locked-off with very slow push-in. Photoreal live-action with raw Fujifilm aesthetic, violet CRT glow and cold overhead fluorescents, realistic texture. Bunker common area. Zara crouches beside the wall thermostat, drawing tiny symbols around it in chalk with a small brush, murmuring quietly under her breath—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks falling over one shoulder, porcelain skin, small silver nose ring, stylish black rectangular glasses, black lab coat over vintage band tee, plaid mini skirt. Her fingers trace the last symbol. She stands back. The thermostat clicks on. Perfect temperature immediately. She makes a note in a tiny leather journal. Satisfied.
+
+Style: photorealistic bunker common area, CRT and overhead fluorescent mixed lighting, slow push-in, clean presentation.
+
+Audio: chalk on concrete, thermostat click, Zara's murmured low incantation, ventilation kicking on, clear voice. ZARA (thick Australian accent, matter-of-fact): "Science doesn't want to work down here. Doesn't mean warmth isn't achievable."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Low-angle medium shot, locked-off. Photoreal live-action on raw 35mm film, harsh overhead lighting, deep shadows below, fine grain. Bunker corridor, concrete floor. Marcus walks in full tactical stride—large muscular broad-shouldered man, early 40s, short blonde hair buzzed on sides, piercing blue eyes, perpetual stubble, tattoo sleeves, tight black tactical uniform with rolled sleeves and holster. His right boot makes contact with something that should not be there: a large rubber duck. It squeaks. He stops. Looks down. Looks up. The Rift pulses purple once behind the far wall and goes completely still. Marcus's jaw tightens. He steps over the duck. Continues walking.
+
+Style: photorealistic bunker corridor, harsh overhead practical lighting, locked low-angle camera, clean presentation.
+
+Audio: heavy tactical boot footsteps, jarring rubber duck squeak, Rift's single soft "ding," Marcus's measured breathing, clear voice. MARCUS (thick Boston accent, lethal calm): "We're done, you and me."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium close-up, locked-off with slow push-in. Photoreal live-action with raw Fujifilm aesthetic, violet CRT glow and cool fluorescents, realistic skin detail. Bunker server room. Zara crouches in the narrow space between server racks, focused—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks tied in a high ponytail, porcelain skin, small silver nose ring, stylish black rectangular glasses, black lab coat over cropped vintage band tee, chunky platform boots. She carefully pours a perfect circle of salt around the base of the largest rack, muttering a low steady incantation. The servers stop overheating. The red warning lights click off one by one. She makes a satisfied sound.
+
+Style: photorealistic bunker server room, cool fluorescent and indicator light glow, slow push-in, clean presentation.
+
+Audio: server fans whirring down, salt pouring on grated floor, Zara's low incantation, red warning lights clicking off, clear voice. ZARA (thick Australian accent, clinical): "Quantum cooling failed. The hex held. Logging both under 'experimental.' Standard."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Two-shot over-shoulder close-up, locked-off. Photoreal live-action with raw Fujifilm aesthetic, violet CRT glow and cold fluorescents, realistic skin texture. Bunker lab. Zara sits at her desk scrolling her phone—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks, porcelain skin, expressive dark eyes, small silver nose ring, stylish black rectangular glasses, oversized white button-up over black sports bra, plaid pajama pants, hair in a high messy bun. Glyph looms directly behind her shoulder reading the screen—unnervingly tall strikingly beautiful alien woman, iridescent-silver skin, dreadlock-like tentacles tied back, large pupil-less black almond eyes scanning every word, borrowed hoodie. Glyph's extra-jointed finger hovers just over the screen without touching. Zara is completely unaware.
+
+Style: photorealistic bunker lab, mixed CRT and fluorescent lighting, locked over-shoulder camera, clean presentation.
+
+Audio: phone notification sounds, CRT static hum, Glyph's slow deliberate breath, clear voices. GLYPH (posh British accent, reading aloud): "'Would you date someone who lived underground?' One hundred and twelve people said yes." ZARA (thick Australian accent, startled, jerking away): "GLYPH! How long have you been there?!" GLYPH (posh British accent, unbothered): "Long enough to be concerned about your algorithm."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Wide medium shot, locked-off. Photoreal live-action on raw 35mm film, cold fluorescent overhead and blue monitor glow, fine grain. Bunker tactical operations room. Marcus stands before a floor-to-ceiling whiteboard covered in his dense handwriting—large muscular broad-shouldered man, early 40s, sharp jawline, short blonde hair buzzed on sides, piercing blue eyes, perpetual stubble, tattoo sleeves, tight black tactical uniform. He has mapped a complex predictive probability network across the entire board. He finishes a line, caps the marker, turns to Zara. She's staring at the board. Then at him. Then back at the board. He picks up his coffee like nothing happened.
+
+Style: photorealistic bunker operations room, cold fluorescent and monitor glow, locked wide shot, clean presentation.
+
+Audio: marker on board, coffee mug clinking, ventilation hum, clear voices. ZARA (thick Australian accent, incredulous): "That's a multi-variable probability cascade. You drew that from memory." MARCUS (thick Boston accent, completely blank): "Nah. Just doodling." ZARA (thick Australian accent, very quietly): "That is not doodling."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Long shot, locked-off. Photoreal live-action on raw 35mm film, cool blue-grey darkness broken only by a single emergency strip light at the ceiling, fine grain. Bunker maintenance hallway, long and empty. The shot is completely still. At the far end, something not quite right occupies the space where a door should be—The Shroud: a mass of darkness that doesn't move with the light, that has a shape but refuses to define it, that makes the hallway feel narrower than it is. It doesn't move toward camera. It doesn't need to.
+
+Style: photorealistic bunker maintenance hallway, single emergency strip light, locked long shot, clean presentation.
+
+Audio: building settling, air circulation with a slightly wrong pitch, faint sound like paper being slowly torn somewhere very far away, nothing else. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action with raw Fujifilm aesthetic, violet CRT glow and ring-light wash, realistic skin texture. Bunker lab. Zara stands before her phone on a tripod, mid-recording a vlog—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks, porcelain skin, expressive dark eyes with winged eyeliner, small silver nose ring, black rectangular glasses, black lab coat over vintage band tee, plaid skirt, platform boots. She begins speaking. Over her left shoulder the Rift opens—purple-gold tear, growing slowly. She talks through it. It closes. Opens again, larger. It deposits a snow globe from an unknown timeline on her desk. She reaches over, sets it aside without breaking eye contact with camera.
+
+Style: photorealistic bunker lab, CRT and ring-light glow, locked camera, clean presentation.
+
+Audio: ring-light electrical hum, Rift's wet tearing sound and polite "ding," snow globe landing on desk, clear voice. ZARA (thick Australian accent, pressing forward): "—and that's why the crystal growth rate matters for the containment lattice. Anyway. Like and subscribe."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium close-up, locked-off. Photoreal live-action on raw 35mm film, warm amber practical light and cool shadows, fine grain. Bunker common area. Glyph holds a pair of over-ear headphones she has just found—unnervingly tall strikingly beautiful alien woman, iridescent-silver skin catching warm light beautifully, dreadlock-like tentacles shifting slightly as she tilts her head, large pupil-less black almond eyes examining the device, small lipless mouth slightly open, extra-jointed fingers turning the headphones carefully. She places one ear cup against the side of her head. Music plays. Her tentacles unknowingly move. Her expression shifts from analytical to something private and unguarded. She says nothing for a beat.
+
+Style: photorealistic bunker common area, warm amber practical lighting, locked camera, clean presentation.
+
+Audio: faint music leaking from the headphone driver—classical, melancholic—Glyph's tentacles rustling against fabric, bunker ventilation, clear voice. GLYPH (posh British accent, very quiet): "It's vibration. Just organized vibration." Pause. "How did you make it feel like that."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Two-shot medium close-up, locked-off. Photoreal live-action on raw 35mm film, cold blue monitor glow and sharp fluorescent overhead, fine grain. Bunker lab. Zara works at her desk, head down in a paper—adorably petite East Asian teen, 17, black rectangular glasses, black lab coat, plaid mini skirt, platform boots. Marcus drops into the chair across from her with a mug—large muscular broad-shouldered man, early 40s, tattoo sleeves, tight black tactical uniform. He watches her work for a moment. Says something quietly. She freezes. Looks up at him very slowly. Her pen stops. Her mouth opens slightly. Marcus takes a sip of coffee and looks away, acting like he said nothing notable.
+
+Style: photorealistic bunker lab, cold monitor and fluorescent lighting, locked two-shot, clean presentation.
+
+Audio: page turning, coffee mug clinking, ventilation hum, clear voices. MARCUS (thick Boston accent, casual): "The decay rate's off because you're not accounting for the Casimir effect between the plates at those scales." ZARA (thick Australian accent, very slowly): "...How do you know what the Casimir effect is." MARCUS (thick Boston accent, into his coffee): "I read."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Two-shot medium, locked-off. Photoreal live-action on raw 35mm film, cold fluorescent and emergency amber, fine grain. Bunker corridor entrance. Emma and Mia—two normal teenagers, wide-eyed, suburban, completely unprepared—stand at the bunker entrance as Zara leads them inside—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks, porcelain skin, black lab coat, plaid skirt, platform boots. Emma and Mia relax slightly. Then Glyph appears from a doorway behind them—unnervingly tall strikingly beautiful alien woman, iridescent-silver skin, dreadlock-like tentacles loose around her shoulders, large pupil-less black almond eyes regarding them without blinking. Mia makes a small sound. Emma grabs Mia's arm.
+
+Style: photorealistic bunker entrance corridor, cold fluorescent and amber lighting, locked two-shot, clean presentation.
+
+Audio: footsteps, fluorescent lights buzzing, air pressure shift as Glyph appears, Emma and Mia's sharp inhale, Mia's quick step backward, clear voices. ZARA (thick Australian accent, resigned): "She's harmless. Mostly." GLYPH (posh British accent, genuinely curious): "Your pupils have dilated quite severely. Are you well?" MIA (scared whisper): "It's talking—" GLYPH (posh British accent, slight offense): "It? Interesting. I don't like your shoes."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Long shot, locked-off with imperceptibly slow push-in. Photoreal live-action on raw 35mm film, cool grey-white institutional light from overhead, fine grain. Bunker lower access stairwell, concrete steps and steel handrail. Two figures stand very still halfway up the stairs, facing the wrong direction—The Wax Women: identical in proportion and posture, identical office clothes from decades ago, hair set identically, faces too smooth, eyes slightly too far apart and fixed on a point that isn't the camera. They don't move. They aren't going anywhere. The stairwell feels smaller now.
+
+Style: photorealistic bunker stairwell, institutional overhead lighting, locked long shot with imperceptible push-in, clean presentation.
+
+Audio: building air pressure, fluorescent lights faintly buzzing, no footsteps, no breath from the figures, distant water dripping. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium close-up, locked-off with very slow push-in. Photoreal live-action on raw 35mm film, cold fluorescent and Rift light, fine grain. Bunker corridor. Marcus has been halted mid-stride by the Rift—a horizontal purple tear across the corridor at chest height, wider than usual, pulsing slowly. He crosses his arms. Looks at it. It pulses gold—warm, almost apologetic. He holds his gaze—large muscular broad-shouldered man, early 40s, sharp jawline, perpetual stubble, piercing blue eyes, tattoo sleeves, tight black tactical uniform. The Rift emits a soft suction pop and deposits a single playing card—the joker—on the floor, sliding it toward Marcus with impossible precision.
+
+Style: photorealistic bunker corridor, cold fluorescent and Rift-glow mixed lighting, locked camera with slow push-in, clean presentation.
+
+Audio: Rift's slow pulse, suction pop, playing card sliding on concrete, Marcus's steady exhale, clear voice. MARCUS (thick Boston accent, measured): "I'm not playing cards with a rip in space. That's a hard no."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up, locked-off. Photoreal live-action with raw Fujifilm aesthetic, pink LED strips and cold overhead fluorescents, realistic skin texture. Bunker bathroom counter. Zara films herself—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks loose around her shoulders, porcelain skin, expressive dark eyes behind stylish black rectangular glasses, small silver nose ring, oversized vintage band tee. She speaks directly to camera. Behind her in the mirror, Madison—blonde, perfect, contemptuous—appears in the background of the hallway reflection. Zara's eyes narrow. One hand drifts casually to the small charm bracelet on her wrist.
+
+Style: photorealistic bunker bathroom, pink LED and fluorescent lighting, locked camera, clean mirror presentation.
+
+Audio: Zara's even voice, fluorescent buzz, Madison's distant voice, the faint chime of Zara's charm bracelet, clear voices. MADISON (off, patronizing): "Oh, you're still doing the video thing." ZARA (thick Australian accent, quiet, absolutely not backing down): "And you're still doing that, whatever that is. Wild." Beat. ZARA (thick Australian accent, lower): "I wouldn't touch the water down here if I were you, Mads."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Two-shot medium close-up, locked-off. Photoreal live-action on raw 35mm film, warm amber kitchen light and cold shadow, fine grain. Bunker break room. Marcus and Zara eat breakfast side by side—large muscular broad-shouldered man, early 40s, tattoo sleeves, tight black tactical uniform, eating toast with focused indifference; adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks, porcelain skin, black rectangular glasses, black lab coat over band tee, plaid skirt, bare feet. The silence is comfortable. Zara swings her feet. Marcus pours her more coffee without looking. She accepts without looking. The Rift pulses purple once in the corner. Both of them ignore it in perfect unison.
+
+Style: photorealistic bunker break room, warm amber and cold shadow practical lighting, locked two-shot, clean presentation.
+
+Audio: toast crunching, coffee pouring, fluorescent hum, Rift's soft "ding," clear voices. ZARA (thick Australian accent, musing): "Normal fathers don't run dimensional anomaly containment units." MARCUS (thick Boston accent, reaching for jam): "Normal daughters don't have three PhDs at seventeen." Silence. ZARA (thick Australian accent): "Touché."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up, locked-off. Photoreal live-action on raw 35mm film, single dim red emergency light, deep shadow, fine grain. Bunker sub-level corridor junction where four hallways meet. Nothing is there. The corridor junction sits empty, four hallways branching into darkness. Then at the junction's exact center a vertical presence appears—The Static Man: standing in the intersection, not approaching any hallway, broadcasting white noise at a frequency the eye catches before the ear does, dressed in something that was once a suit, edges flickering like bad reception, broadcasting something that might be a face.
+
+Style: photorealistic bunker corridor junction, single red emergency light, locked tight frame, clean presentation.
+
+Audio: deep white noise building, electrical interference, a pitch just below hearing. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Two-shot medium, locked-off. Photoreal live-action on raw 35mm film, cold blue CRT-violet glow and ambient emergency lighting, fine grain. Bunker operations room. Marcus stands at a tactical display—large muscular broad-shouldered man, early 40s, tight black tactical uniform, tattoo sleeves, piercing blue eyes scanning the screen. Zara stands beside him pointing at something—adorably petite East Asian teen, 17, black rectangular glasses, black lab coat, plaid skirt, platform boots. Marcus takes one look at the problem she's pointing at. Says something quiet. He's already turning to leave. On the display behind them, the Rift flickers—mapping coordinates it shouldn't know.
+
+Style: photorealistic bunker operations room, cold CRT and blue ambient lighting, locked two-shot, clean presentation.
+
+Audio: tactical display hum, ventilation, Rift flickering in the display like interference, clear voices. ZARA (thick Australian accent, exasperated): "The dimensional collapse window is eleven minutes. I can't solve this in—" MARCUS (thick Boston accent, already leaving): "Morse the secondary emitters in a Fibonacci sequence. Start at two. Buys you four more hours." ZARA (thick Australian accent, very quietly, after he's gone): "...How."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up, locked-off. Photoreal live-action with raw Fujifilm aesthetic, violet CRT glow and ring-light wash, realistic skin texture. Bunker lab. Zara holds up her phone to show the camera the analytics screen—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks, porcelain skin, expressive dark eyes with perfect winged eyeliner, small silver nose ring, black rectangular glasses, black lab coat, plaid skirt. The screen reads: 27 followers. She looks at camera. She looks at the screen. She looks at camera again.
+
+Style: photorealistic bunker lab, CRT and ring-light glow, locked tight close-up, clean presentation.
+
+Audio: CRT static, phone notification sound, clear voice. ZARA (thick Australian accent, flat): "Twenty-seven followers. Three PhDs. One active dimensional anomaly on the premises. I genuinely cannot tell which of those is supposed to make me feel better."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium shot, locked-off. Photoreal live-action on raw 35mm film, soft amber corridor light, fine grain. Bunker storage corridor. The Rift sits open in the middle of the corridor—a wide pulsing purple tear, three feet tall, hovering in air. It shivers. Then slowly, with a sound like wet paper being pulled through itself, it ejects a single Victorian gentleman's top hat. The hat tumbles through, spins once, and lands perfectly upright on the corridor floor. The Rift closes immediately. The hat remains. No one is there to see this.
+
+Style: photorealistic bunker storage corridor, ambient amber light, locked medium shot, clean presentation.
+
+Audio: Rift's wet tearing sound and suction pop, Victorian top hat landing on concrete with a soft thud, then complete silence. No dialogue.
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up, locked-off. Photoreal live-action on raw 35mm film, warm amber glow against cold corridor shadow, fine grain. Bunker corridor. Glyph is wrapped in an enormous black tactical hoodie—clearly Marcus's, three sizes too large—unnervingly tall strikingly beautiful alien woman, iridescent-silver skin peeking from the collar, dreadlock-like tentacles loose around her shoulders, large pupil-less black almond eyes, small lipless mouth slightly curved. She has the hood up. She looks directly into camera. Pulls the hood lower. A beat. She's cold and she has decided this is acceptable.
+
+Style: photorealistic bunker corridor, warm amber mixed with cold shadow, locked tight close-up, clean presentation.
+
+Audio: fabric rustle, corridor ventilation hum, Glyph's deliberate measured breath, clear voice. GLYPH (posh British accent, quiet dignity): "I am not cold. This is tactical layering." Pause. "He won't notice it's gone. He has six."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up, locked-off with slow push-in. Photoreal live-action with raw Fujifilm aesthetic, violet CRT glow and ring-light wash, realistic skin texture with visible pores. Bunker lab. Zara faces camera in influencer mode—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks, porcelain skin, expressive dark eyes with perfect winged eyeliner, small silver nose ring, stylish black rectangular glasses, oversized black band hoodie, pleated plaid mini skirt, platform boots. She spreads her hands. An honest smile. Then she accidentally says something she clearly did not mean to. Her smile freezes.
+
+Style: photorealistic bunker lab, CRT and ring-light glow, locked tight close-up with slow push-in, clean presentation.
+
+Audio: ring-light hum, CRT static, clear voice. ZARA (thick Australian accent, warm, pitching): "Follow for bunker-chic inspo, quantum physics breakdowns, and—" She stops. Looks at camera. Looks away. Back. "—I have three PhDs. I just said that out loud. To twenty-seven people. Brilliant."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Medium close-up, locked-off with very slow push-in. Photoreal live-action on raw 35mm film, fluorescent overhead and cool shadow, fine grain. Bunker corridor by vending machine. Glyph stands studying the vending machine's options grid with intense forensic focus—unnervingly tall strikingly beautiful alien woman, iridescent-silver skin shimmering under fluorescent light, dreadlock-like tentacles shifted to one side, large pupil-less black almond eyes moving across each item methodically. Her extra-jointed finger traces across the glass. She presses a button. The machine whirs. Dispenses something. She picks it up, reads the label with extreme care. Cocks her head.
+
+Style: photorealistic bunker corridor by vending machine, overhead fluorescent practical lighting, locked camera with very slow push-in, clean presentation.
+
+Audio: vending machine hum, mechanism dispensing, wrapper crinkling as Glyph examines it, clear voice. GLYPH (posh British accent, reading the label carefully): "Artificially flavored. Artificially colored. Artificially—" She pauses. "This is all artificial." Beat. "Somehow it is the most honest thing on this level."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
+positive: Vertical 9:16. Tight close-up, locked-off. Photoreal live-action with raw Fujifilm aesthetic, violet CRT glow and LED strip wash, realistic skin texture with visible pores. Bunker lab. Zara films herself in GRWM format, speaking directly to camera—adorably petite East Asian teen, 17, gorgeous with long silky jet-black hair with vivid purple streaks, porcelain skin, stylish black rectangular glasses, small silver nose ring, black lab coat over vintage band tee, plaid skirt. Behind her the Rift opens—gold this time, warm and curious, not threatening. It leans toward her like it's listening. A tendril of golden light drifts close to her hair. She doesn't notice. The Rift seems content.
+
+Style: photorealistic bunker lab, CRT and LED glow with warm gold Rift light, locked camera, clean presentation.
+
+Audio: ring-light hum, CRT static, warm Rift resonance like a deep tuning fork, clear voice. ZARA (thick Australian accent, earnest): "Today I'm talking quantum superposition—basically being in two places at once. Very useful. The Rift does it constantly. Still working out whether that counts as research or a personal attack."
+
+negative: cartoon, still image, bad quality, subtitles, text, watermark, overlay effects, unrealistic, CGI, 3D, cartoon, art, sketch, fake, unreal, anime
+---
