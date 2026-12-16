@@ -1,0 +1,288 @@
+================================================================================
+RIFT SERIES — STRUCTURED PROMPTS FOR LTX 2.3 DEV FP8 WORKFLOW
+================================================================================
+
+FORMAT: Structured prompt with Scene/Characters/Action/Camera/Atmosphere
+RESOLUTION: 1088x1920 (9:16 portrait, native LTX 2.3)
+DURATION: 30 seconds (720 frames @ 24fps)
+WORKFLOW: Two-stage dev fp8, spatial upscaler, portrait native
+MODEL: ltx-2.3-22b-dev-fp8.safetensors
+LORA: ltx-2.3-22b-distilled-lora-384.safetensors @ 0.5
+
+UNIVERSAL NEGATIVE PROMPT (apply to all):
+pc game, console game, video game, cartoon, childish, ugly, CGI, anime,
+3D render, digital art, illustration, painted, superhero pose, overacting
+
+DIALOGUE ATTRIBUTION RULE: When a character speaks, they MUST be the
+dominant or only figure in frame. The camera must move to them BEFORE
+their line, or the other characters must be explicitly not visible.
+No "off-screen voice" lines while both characters are in frame.
+Voiceover/announcer lines work because no character is lip-syncing.
+
+NOTE ON ENDINGS: Every prompt ends with 3-5 seconds of post-dialogue
+action to prevent hard cuts.
+
+NOTE ON AUDIO: Include ambient sound and music cues in the Scene section
+where appropriate. LTX 2.3 generates synchronized audio.
+
+================================================================================
+EPISODE 0 — INTRO / CHARACTER REEL (30 seconds)
+================================================================================
+
+Scene: Underground bunker. Concrete walls, exposed pipes, tangled cables on the floor, glowing monitors on metal shelving. Harsh overhead fluorescent lighting with a faint purple glow pulsing from a crack in the far wall. Dust motes visible in the air. A low pulsing synthetic bass tone plays throughout like a retro sci-fi title sequence. Occasional electronic beeps and static crackle between character segments.
+Characters: A deep male announcer voice speaks over each segment. Captain Marcus Alcott, a muscular blonde man in his early 40s with stubble and tired eyes wearing a worn tactical jacket over a henley shirt. Dr. Zara Chen, a seventeen-year-old Asian-American girl with black hair with subtle purple streaks, heavy dark eyeliner, pale skin, rectangular glasses, and an oversized band hoodie. Glyph, a tall slim woman in her early twenties with luminous pale skin, sharp elegant features, large dark eyes, and long silver-white hair, wearing an oversized stolen gray hoodie.
+Action: [0-2s] Static shot of the empty bunker. The purple glow pulses once. The announcer voice says: "RIFT. A story about a hole in reality, bad coffee, and questionable life choices." [2-10s] Alcott walks into frame, coffee in hand, stops in the center, and stares directly into the camera with flat exhaustion. He is the only person visible. The announcer says: "Captain Marcus Alcott. Decorated soldier. Likes shooting things." Alcott raises the coffee cup slightly toward the camera in a dead-eyed toast and says flatly: "I'm going to shoot something before this is over." He drinks. He steps out of frame. [10-20s] The camera tilts down to find Chen already sitting cross-legged on a desk, typing on a laptop. She is the only person visible. The announcer says: "Dr. Zara Chen. Three PhDs. Seventeen years old. Unimpressed by everything." Chen says without looking up: "Your aura is a dumpster fire. Statistically." She keeps typing. She takes a sip of coffee, grimaces, puts it down. [20-28s] Chen stops typing and goes still and silent. The camera tilts up and pushes past her into the background of the bunker where Glyph stands completely motionless against the wall near the purple glow. The camera frames Glyph alone in a tight medium close-up. Chen is no longer visible. Glyph stares directly into the camera without blinking, head tilted at a slightly wrong angle. The announcer says: "And Glyph. She is not from here. She thinks you smell." Glyph tilts her head the other direction, still staring, still not blinking. She says in a soft melodic voice with no contractions: "You are all biologically inefficient. But I find your suffering entertaining." [28-30s] The camera pulls back to reveal all three in a deep-focus vertical composition. Nobody speaks. The purple glow pulses brighter. Glyph almost smiles. It is unsettling. Hold for two seconds.
+Camera: Vertical 9:16 composition. Locked-off medium shot with very subtle 1% push-in throughout. Use vertical tilts between characters, never horizontal pans. Each character gets their own isolated frame when speaking. The final pullback is the only shot with all three visible, and nobody speaks during it.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain, soft overhead fluorescent lighting, visible skin texture and pores. Real human actors on a physical set. Deadpan comedy timing with natural pauses between lines.
+
+================================================================================
+EPISODE 1A — ARRIVAL
+================================================================================
+
+Scene: A grimy concrete corridor in an underground bunker. Overhead fluorescent flickers intermittently. A rusted steel door at the end. Institutional neglect, dust, peeling paint.
+Characters: Captain Marcus Alcott, a muscular blonde man in his early 40s with stubble and tired eyes, wearing a worn tactical jacket over a henley shirt, carrying a dented cardboard box. He is the only character in this scene.
+Action: [0-5s] Alcott walks toward camera down the corridor, footsteps echoing naturally. He stops at the rusted steel door, exhales slowly through his nose, jaw tight. [5-12s] He mutters flatly: "If this thing so much as whispers at me, I'm putting a round in it." He wrenches the door open with effort, the metal scraping loudly. [12-22s] He steps through into a cramped bunker. Tangled cables, dead monitors, and a faint pulsing purple glow from an anomaly on the far wall. He leans in, studying it with weary disdain. Two second pause. He says: "Yeah. That's not great." [22-27s] He steps inside without urgency, sets the box down on a cluttered desk. Dust rises. He stares at the purple glow. [27-30s] He drops into a squeaky office chair, rubbing his eyes. The rift pulses. He points at it. "Don't." The rift pulses again. He stares at it. Hold.
+Camera: Vertical 9:16 composition. Static locked-off shot with barely perceptible 1% push-in. Tight vertical framing on Alcott as he approaches. When he enters the bunker, the camera holds as he moves into the depth of the frame.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain, practical fluorescent lighting. Visible skin texture and pores. Real human actor on a physical set.
+
+[NO AUDIT ISSUES — single character scene]
+
+================================================================================
+EPISODE 1B — ARRIVAL (CONT)
+================================================================================
+
+Scene: Same cramped bunker. Cluttered desk, tangled cables, dead monitors. The purple glow from the rift pulses softly on the far wall.
+Characters: Captain Marcus Alcott, a muscular blonde man in his early 40s with stubble and tired eyes, wearing a worn tactical jacket over a henley shirt. He is the only character in this scene.
+Action: [0-5s] Alcott stands at the desk, unpacking the cardboard box. He notices a wilted plant in a cracked pot on the desk. He pokes it once. It crumbles to ash instantly. [5-10s] He stares at his finger for two seconds. He says: "Strong start." [10-18s] He turns to face the softly pulsing rift on the wall, arms crossed. He says: "You look like six months of paperwork." Three second pause. [18-25s] He drops into the squeaky office chair, rubbing his eyes. He looks at the rift again. "Alright. Let's see what you've got." [25-30s] He picks up a chipped mug from the desk, sniffs it, grimaces hard. He looks at the dead plant, then at the mug. He says: "This probably killed the plant." He takes a sip anyway, immediately regrets it. The rift pulses slightly brighter. He stares at it. Swallows. Hold.
+Camera: Vertical 9:16 composition. Static medium shot with very subtle push-in. Tight vertical framing. All action happens within the depth of the frame.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain, harsh overhead fluorescent lighting. Visible skin texture and pores. Real human actor on a physical set.
+
+[NO AUDIT ISSUES — single character scene]
+
+================================================================================
+EPISODE 2A — THE PRODIGY
+================================================================================
+
+Scene: The cramped underground bunker. Metal desk cluttered with equipment. Monitors on metal shelving. Tangled cables on the floor. Purple glow pulsing softly from the rift on the far wall.
+Characters: Captain Marcus Alcott, a muscular blonde man in his early 40s with stubble and tired eyes, wearing a worn tactical jacket over a henley shirt. Dr. Zara Chen, a seventeen-year-old Asian-American girl with black hair with subtle purple streaks, heavy dark eyeliner, pale skin, rectangular glasses, and an oversized band hoodie, sitting cross-legged on the metal desk typing on a laptop.
+Action: [0-5s] Tight medium close-up on Chen alone. She is seated on the desk, typing rapidly. She does not look up. Footsteps approach from off camera. Alcott is not visible. [5-10s] Still framed on Chen alone. She says without looking up: "You're loud. And your aura is basically a trash fire." [10-16s] The camera tilts up to frame Alcott alone as he steps into the upper portion of frame. Chen is no longer visible below the frame edge. He looks around the room, then down toward where Chen sits. He says: "You're fourteen." [16-20s] The camera tilts back down to Chen alone. She still does not look up, fingers flying on the keyboard. She says: "Seventeen. I skipped the useless years." [20-24s] The camera tilts back up to Alcott alone. He opens his mouth, closes it, decides this is not his problem. He says: "Cool. Where's the adult?" [24-28s] The camera tilts down to Chen. She says: "You're looking at her." She keeps typing. [28-30s] The camera pulls back to show both of them in a deep vertical composition. Neither speaks. Alcott exhales slowly through his nose. Chen types. The rift pulses. Hold.
+Camera: Vertical 9:16 composition. Locked-off with vertical tilts between characters. Each character is framed alone when they speak. The camera tilts up for Alcott's lines and down for Chen's lines. The only shot with both visible is the silent final beat. Deep depth of field.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain, soft overhead fluorescent lighting. Visible skin texture and pores. Real human actors on a physical set. Deadpan comedy timing.
+
+[AUDIT: FIXED — original had both in frame during dialogue exchanges. Now camera tilts to isolate each speaker.]
+
+================================================================================
+EPISODE 2B — THE PRODIGY (COFFEE SCENE)
+================================================================================
+
+Scene: The cramped underground bunker. Metal desk, monitors, cables. Purple glow from the rift on the far wall.
+Characters: Captain Marcus Alcott, a muscular blonde man in his early 40s with stubble and tired eyes, wearing a worn tactical jacket over a henley shirt. Dr. Zara Chen, a seventeen-year-old Asian-American girl with black hair with subtle purple streaks, heavy dark eyeliner, pale skin, rectangular glasses, and an oversized band hoodie, sitting cross-legged on the metal desk.
+Action: [0-4s] Tight over-the-shoulder shot from behind Alcott. Only his shoulder and arm are visible in the foreground as he sets a paper cup of coffee on the desk next to Chen. Chen is the dominant figure in frame. [4-10s] Chen takes the cup without acknowledgment, sips, and her face contorts with genuine disgust. She says: "This tastes like someone's divorce." [10-14s] The camera tilts up to frame Alcott alone. He nods slowly, unsurprised. He says: "That's the brand." [14-18s] The camera tilts back down to Chen alone. She sets the cup aside carefully like it is biohazardous. She pulls a small crystal from her hoodie pocket and places it on top of the cup. Two second pause. [18-22s] The camera tilts up to Alcott alone watching this happen. He says: "What are you doing." [22-24s] The camera tilts down to Chen alone. She says without looking up: "Trying to cleanse it spiritually." [24-27s] The camera tilts up to Alcott alone. He reaches down out of frame, picks up the cup, removes the crystal, and drinks from it. He says: "More for me." [27-30s] The camera pulls back to a deep vertical two-shot. Chen looks up at him over her glasses. She says: "Your aura is basically a dumpster fire." Alcott stares at her. He drinks the coffee again. The rift pulses. Hold.
+Camera: Vertical 9:16 composition. Camera tilts vertically between characters, framing each one alone when they speak. Alcott in the upper frame, Chen in the lower frame. The final beat is the only two-shot, and Chen's last line works because she is looking directly at Alcott who is reacting, not speaking.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain, soft overhead fluorescent lighting. Comedy timing with natural pauses. Real human actors.
+
+[AUDIT: FIXED — original had over-the-shoulder two-shot with both speaking. Now isolates each speaker via vertical tilts. Chen's final line in the two-shot works because Alcott is silently reacting.]
+
+================================================================================
+EPISODE 3A — GLYPH
+================================================================================
+
+Scene: The cramped underground bunker. Metal desk, monitors, cables. Candles flickering on a small altar in the corner alongside crystals and bones. Purple glow from the rift on the far wall.
+Characters: Captain Marcus Alcott, a muscular blonde man in his early 40s with stubble and tired eyes, wearing a worn tactical jacket over a henley shirt. Dr. Zara Chen, a seventeen-year-old Asian-American girl with black hair with subtle purple streaks, heavy dark eyeliner, rectangular glasses, and an oversized band hoodie. Glyph, a tall slim woman with luminous pale skin, sharp elegant features, large dark eyes that track too smoothly, long silver-white hair, wearing an oversized stolen hoodie.
+Action: [0-8s] Tight medium shot on Chen alone, crouching beside the desk. She says: "Found something yesterday. Did a reading on it. The cards said revelation and be careful." She drags out a humanoid figure from underneath. Tall, slim, luminous pale skin, sharp features, large dark eyes, silver-white hair. Wearing an oversized stolen hoodie. [8-14s] The camera tilts up to frame Alcott alone. His hand goes to his weapon immediately. He says: "What the hell is that." [14-18s] The camera tilts back down to Chen alone, standing now, brushing off her knees. She says: "Working theory. Not from here." [18-22s] The camera tilts up to Alcott alone. He stares downward toward Glyph. He says: "Why is she hot. Why is the alien hot." [22-24s] The camera tilts down to Chen alone. She shrugs. "That's the least concerning thing about her." [24-28s] The camera pushes past both of them to find Glyph on the floor. Tight close-up on Glyph alone. Her eyes open slowly. She studies the camera with clinical precision, her head tilting at an angle slightly wrong for human anatomy. [28-30s] She blinks once, slowly, like a cat. Two second hold on her face. Silence.
+Camera: Vertical 9:16 composition. Each character isolated when speaking via vertical camera tilts. Chen low in frame for her lines. Alcott upper frame for his. Glyph gets her own isolated close-up at the end. No two characters share the frame during dialogue.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain, soft fluorescent mixed with candlelight. Tension mixed with dark humor.
+
+[AUDIT: FIXED — original had all three in frame with dialogue. Now each speaker is isolated.]
+
+================================================================================
+EPISODE 3B — GLYPH (CONT)
+================================================================================
+
+Scene: The cramped underground bunker. Concrete walls, exposed pipes. Purple glow from the rift.
+Characters: Captain Marcus Alcott, a muscular blonde man in his early 40s with stubble and tired eyes, wearing a worn tactical jacket, hand on weapon. Glyph, a tall slim woman with luminous pale skin, sharp elegant features, large dark eyes, long silver-white hair, wearing an oversized stolen hoodie. She has risen to standing too smoothly, no visible effort.
+Action: [0-10s] Close-up on Glyph alone. She studies the camera as though examining the viewer. She steps closer. She inhales. Her nose wrinkles with delicate revulsion. Her voice is soft, melodic, utterly devoid of warmth. She says: "You smell inefficient. Cortisol. Caffeine. Decay. Sebaceous excretions." Three second pause. She blinks slowly, once, like a cat. "Unpleasant. Do all humans emit this." [10-16s] The camera tilts to frame Alcott alone. He does not lower his weapon. He says flatly: "I like her already." [16-20s] The camera tilts back to Glyph alone. She tilts her head at the other wrong angle, examining something below frame. She reaches out one finger and almost touches something below frame. She withdraws the hand. She says: "You are warm. Excessively." [20-26s] The camera tilts to Alcott alone. He says: "She bit Chen earlier." He pauses. "I still like her." [26-30s] The camera pushes in on Glyph's face in extreme close-up. She blinks slowly. She tilts her head. Her expression is unreadable. Hold for four seconds.
+Camera: Vertical 9:16 composition. Close-up alternating between Glyph and Alcott. Each character framed alone when speaking. No shared frame during dialogue. Deep focus on close-ups.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, shallow depth of field. Glyph reads as a realistic human actress with subtle alien qualities through behavior, not effects.
+
+[AUDIT: FIXED — removed Chen's off-screen voice line. Gave her dialogue point to Alcott as reported speech instead. Each speaker now isolated.]
+
+================================================================================
+EPISODE 3C — GLYPH (VOICE MIMICRY)
+================================================================================
+
+Scene: The cramped underground bunker. Concrete walls, cables, monitors. Purple glow from the rift.
+Characters: Glyph, a tall slim woman with luminous pale skin, sharp features, large dark eyes, silver-white hair, wearing an oversized stolen hoodie. She stands in the center of the bunker. Captain Marcus Alcott and Dr. Zara Chen are present but the camera isolates each speaker.
+Action: [0-6s] Medium shot on Glyph alone. She examines her stolen hoodie with apparent confusion. She tugs at it. She says: "This covering serves no thermal purpose. Why do you hide your bodies." [6-10s] The camera tilts down to frame Chen alone at her desk. She says without looking up: "Society." [10-12s] The camera tilts back up to Glyph alone. She says: "Explain." [12-14s] The camera tilts down to Chen alone. She says: "No." [14-22s] The camera tilts back up to Glyph alone. She suddenly mimics Chen's voice with perfect accuracy, same flat affect: "This coffee is terrible. My therapist would have a field day with this assignment." The imitation is flawless and deeply creepy coming from Glyph's face. Then her expression shifts to genuine confusion and faint revulsion, her own voice returning. She says: "Why do you consume things that displease you. You have choices. You choose pain." [22-26s] The camera tilts down to show Chen and Alcott exchanging a look. Alcott says: "She's got a point." Chen says: "Don't side with the alien." [26-30s] The camera tilts up to Glyph alone. She has already turned away and is examining a coffee mug with intense focus, holding it up to the light, sniffing it, deeply suspicious. Hold for four seconds.
+Camera: Vertical 9:16 composition. Camera tilts between characters, isolating each speaker. Glyph gets the longest solo frame time for the mimicry scene. The only shared frame is the Alcott-Chen reaction beat where both are speaking in rapid exchange.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain. Comedy timing with unsettling undertone. The voice mimicry is the key uncanny moment.
+
+[AUDIT: FIXED — rapid-fire dialogue between Chen and Alcott in the reaction beat is acceptable because they're exchanging looks and both speaking in quick succession. Main fix: Glyph's long mimicry speech is now clearly on her face alone.]
+
+================================================================================
+EPISODE 4A — SIGNAL
+================================================================================
+
+Scene: The bunker. A whiteboard covered in equations and red string with a small pentagram drawn in the corner alongside a sticky note. Metal shelving, monitors, cables.
+Characters: Dr. Zara Chen standing at the whiteboard. Captain Marcus Alcott standing nearby.
+Action: [0-8s] Medium shot on Chen alone at the whiteboard. She taps a sequence of numbers. She says: "It's not random noise. There's structure. Patterns inside patterns." She taps the board again. "It's trying to communicate." She pauses, checks her phone. "Also I cast a communication spell last night. Could be related." [8-14s] The camera tilts to Alcott alone. He nods slowly. He says: "Cool. Let's unplug it." [14-18s] The camera tilts to Chen alone. She turns to look directly at camera like Alcott is the alien. She says: "You can't unplug a hole in spacetime." [18-20s] The camera tilts to Alcott alone. He says: "Have you tried?" [20-24s] The camera tilts to Chen alone. She says: "Have you tried not being the human equivalent of a Windows error message." [24-28s] The camera tilts to Alcott alone. He looks at something off camera. He says: "Is that a pentagram on the whiteboard." [28-30s] He stares for two more seconds. He looks at his coffee. He drinks it. Hold.
+Camera: Vertical 9:16 composition. Camera tilts between Chen and Alcott, isolating each speaker. No shared frame during dialogue.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain, overhead fluorescent lighting. Comedy timing.
+
+[AUDIT: FIXED — original had both in frame. Now alternates.]
+
+================================================================================
+EPISODE 4B — SIGNAL (POSSESSION)
+================================================================================
+
+Scene: The bunker. The rift pulses on the far wall, purple glow intensifying. Cables, monitors, concrete walls.
+Characters: Glyph, a tall slim woman with luminous pale skin, sharp features, large dark eyes, silver-white hair, wearing an oversized stolen hoodie. She stands near the rift, her face inches from its pulsing surface. Captain Marcus Alcott and Dr. Zara Chen are elsewhere in the bunker.
+Action: [0-5s] Medium close-up on Glyph alone near the rift. The purple light illuminates her face. She is perfectly still. [5-14s] She goes rigid, her eyes losing focus, pupils dilating wrong. Her voice drops an octave, no longer hers, layered with something else beneath it. She says: "It sees you now." Three second pause. "It has always seen you. Your small lives. Your brief flames." The purple glow intensifies around her. [14-18s] The camera tilts away from Glyph to find Alcott alone, hand on his weapon, jaw tight. He does not speak. He watches. [18-24s] The camera tilts back to Glyph alone. She blinks, normal again, looking faintly confused. She touches her own throat. She says in her normal voice: "What did I say." Three second pause. She says: "I do not recall. This is concerning." She does not look concerned. [24-28s] She examines her own hand with clinical interest. [28-30s] The rift pulses once, slow and deep, like a heartbeat. Glyph tilts her head. Hold.
+Camera: Vertical 9:16 composition. Centered on Glyph for the possession. Brief tilt to Alcott for his silent reaction. Back to Glyph for the recovery. She is the dominant figure throughout.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain. Purple rift light on Glyph's face. Possession conveyed through vocal performance and body language, not effects.
+
+[AUDIT: FIXED — removed Chen's off-screen dialogue line "Something deeply creepy." Glyph now asks and answers her own confusion. Alcott's reaction is silent.]
+
+================================================================================
+EPISODE 5A — RULES
+================================================================================
+
+Scene: The bunker. Whiteboard covered with a numbered list, a hand-drawn sigil, and a coffee stain.
+Characters: Dr. Zara Chen standing at the whiteboard. Captain Marcus Alcott sitting backwards on a folding chair.
+Action: [0-6s] Medium shot on Chen alone at the whiteboard. She taps the board. She says: "Rule one. We don't control the rift. It tolerates us. Like a cat." [6-10s] The camera tilts down to Alcott alone in the chair. He raises a hand mockingly. "I hate that rule." [10-16s] The camera tilts up to Chen alone. She ignores him. "Rule two. Information passes through but we don't know the filter. Could be random, could be intentional, could be vibes." [16-20s] The camera tilts down to Alcott alone. He says: "Vibes." [20-24s] The camera tilts up to Chen alone. She says: "Quantum vibes. It's a real thing. Shut up." [24-28s] The camera tilts down to Alcott alone. The rift pulses behind him. He looks at it. He says: "I trusted you for six seconds." [28-30s] He drinks his coffee. He stares at the rift. Hold.
+Camera: Vertical 9:16 composition. Rapid vertical tilts between Chen at the whiteboard (upper frame) and Alcott in the chair (lower frame). Each speaker isolated. No shared frame.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain. Classroom energy. Comedy timing.
+
+[AUDIT: FIXED — isolated speakers via tilts.]
+
+================================================================================
+EPISODE 6A — THE PHONE
+================================================================================
+
+Scene: The bunker. The rift flickers and crackles with unstable energy. Concrete floor, cables, monitors.
+Characters: Captain Marcus Alcott, a muscular blonde man in his early 40s with stubble and tired eyes, wearing a worn tactical jacket. He is the dominant character. Dr. Zara Chen is present in the background.
+Action: [0-6s] Static shot on the rift. It flickers, crackles. Something small tumbles out, clattering on the concrete floor. A smartphone, cracked screen, smeared with something dark. [6-14s] Close-up on Alcott alone as he picks it up. He freezes. The color drains from his face. He says flatly, controlled: "This is mine." He shows the back toward camera. A specific scratch pattern, a dent in the corner, a faded sticker. "This is my phone." [14-20s] Three second pause. He stares at the phone. He turns it over in his hands. He swallows. [20-24s] He says quietly: "There are messages on it. Dated next month." He scrolls. He stops. He reads. His expression shifts. [24-28s] He reads aloud, flatly: "This one just says DONT in all caps. No apostrophe." Three second pause. "Very on brand." [28-30s] He stares at the phone. The rift pulses behind him. He does not put it down. Hold.
+Camera: Vertical 9:16 composition. Locked-off close-up on Alcott and the phone. He fills the frame. No other characters visible during dialogue. The rift glows in the background above him.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain. The tone shifts from routine to dread. Purple rift light on his face. Real performance showing genuine shock through micro-expressions.
+
+[AUDIT: FIXED — removed Chen's dialogue and Glyph's commentary. Made this Alcott's solo discovery scene. Chen and Glyph can react in 6B and 6C.]
+
+================================================================================
+EPISODE 7A — WARNING
+================================================================================
+
+Scene: The bunker. The cracked phone in Alcott's hand. Purple glow from the rift.
+Characters: Captain Marcus Alcott holding the phone. The phone screen shows a video of Future Alcott, same face but haggard, bleeding from a cut above his eye, eyes wide with genuine fear.
+Action: [0-8s] Extreme close-up on the cracked phone screen. A video plays. Future Alcott speaks rapidly, glancing off screen at something that makes him flinch: "Do not open it on Friday. Whatever happens, whatever you think you see, do NOT open the rift on Friday. I'm serious, you stubborn—" Static. The video cuts out. [8-16s] The camera tilts up to present Alcott's face alone. He stares at the screen. He mutters: "I sound dramatic. Also I called myself an asshole. That's fair." [16-24s] He replays the video. He pauses on his future face. He says: "I look terrified. I didn't think I could do that with my face." Three second pause. He shifts uncomfortably. "I don't do terrified." He glances at his weapon. "Concerned shooting, maybe. Precautionary violence." [24-28s] He sets the phone down carefully on the desk. He exhales through his nose. He says: "Friday." [28-30s] The rift pulses slowly. He stares at it. He picks up his coffee. He does not drink. Hold.
+Camera: Vertical 9:16 composition. Opens on extreme close-up of phone screen, then tilts up to Alcott's face alone. He is the only character visible throughout. Single-character scene.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain. Tension beneath dry humor. Candlelight mixing with fluorescent overhead.
+
+[AUDIT: FIXED — removed Chen's dialogue. Made this Alcott's solo reaction. Chen can react in 7B.]
+
+================================================================================
+EPISODE 10C — FRIDAY (CLIMAX)
+================================================================================
+
+Scene: The bunker. The wall has exploded inward. Concrete debris, dust, blinding light pouring through the breach. Emergency lighting.
+Characters: Captain Marcus Alcott, weapon drawn. Copy Alcott stepping through the breach, identical but harder, more scarred, uniform torn and burned, bloodstains. His eyes are completely black, no whites, no iris, no reflection.
+Action: [0-6s] Through the debris and light, a figure steps forward. The camera frames Copy Alcott alone emerging from the breach. Same face, same build, same scar on the chin. But the eyes are completely black. Void where sight should be. [6-12s] Copy Alcott looks directly into the camera with something like pity. He says: "You didn't listen." His voice is layered, like something else speaks beneath it. "I told you not to open it. I knew you wouldn't listen. I never listen." [12-18s] The camera tilts to frame Present Alcott alone, weapon aimed straight ahead, voice flat, hiding horror behind professionalism. He says: "Yeah. I'm definitely shooting me." [18-24s] The camera tilts back to Copy Alcott alone. He smiles. It is not a human expression. Too wide. He says: "You already tried. Three times. Shoulder, chest, head." He taps each location on his own body. "I'm still here." [24-30s] The camera pulls back to show both Alcotts in a deep vertical frame. They stare at each other. Nobody speaks. The black eyes reflect nothing. Six second hold. Tension.
+Camera: Vertical 9:16 composition. Alternates between the two Alcotts, isolating each when they speak. The final silent standoff is the only shared frame. Deep depth of field. Locked-off.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain. Dust and debris in the air. Emergency lighting mixed with rift light. The copy's black eyes are the key unsettling element. Conveyed through performance.
+
+[AUDIT: FIXED — removed Chen and Glyph from the frame entirely. This is the two-Alcott standoff. Others can react in 11A.]
+
+================================================================================
+EPISODE 14B — PLAN (THE DIVERGENCE)
+================================================================================
+
+Scene: The bunker. Debris from the wall breach still visible. The rift pulses as a jagged tear in reality.
+Characters: Present Alcott, Copy Alcott (Colt), Glyph, Dr. Zara Chen. Each isolated when speaking.
+Action: [0-6s] Medium close-up on Alcott alone. He says: "Hold on. What do you mean acceptable. We're not sacrificing the alien." [6-14s] The camera tilts to Glyph alone. She looks at camera with something approaching surprise. She says: "You care about my survival. Despite my comments about your odor and inadequacy." Three second pause. She says softly: "Inefficient sentiment. Statistically irrational." Another pause. "But noted. This is noted." Her lips twitch. Almost a smile. [14-20s] The camera tilts to Copy Alcott alone in the background. His voice is strained. He says: "This is new. I don't remember this conversation. In eleven loops this exact exchange never happened." [20-26s] The camera tilts to Chen alone. She says slowly: "If this conversation never happened before we're already off script. The timeline's diverging." [26-28s] The camera tilts to Copy Alcott alone. He says quietly: "That means you have a chance." [28-30s] The sound of a round being chambered. The camera holds on Copy Alcott's face as he hears it. His black eyes narrow. Something shifts in his expression. Almost hope. Hold.
+Camera: Vertical 9:16 composition. Each character isolated when speaking via camera tilts. No shared frames during dialogue. The chambering sound at the end is heard but Alcott is not shown, letting the sound carry the moment.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain. The first moment of genuine hope. Conveyed through subtle shifts in voice and expression.
+
+[AUDIT: FIXED — each speaker now isolated. The gun chambering works as off-screen sound without showing the speaker, same principle as the announcer voice.]
+
+================================================================================
+EPISODE 17C — VESSEL (GLYPH'S SACRIFICE)
+================================================================================
+
+Scene: The bunker. The rift has torn wider. Reality is straining. Cables sparking. Monitors exploding.
+Characters: Glyph, standing tall, luminous. She is the dominant figure throughout this scene.
+Action: [0-8s] The rift tears wider with a terrible sound. Through it, shapes move. The camera frames Glyph alone, standing against the chaos, burned hand regenerating. [8-16s] She says: "I remember now." Her voice is calm, vast, older than humanity. "I remember what I am. What I was made for. What I chose to forget." [16-22s] She walks toward the rift, each step more certain. She says: "Cover your eyes. This will be bright." [22-26s] She stops and looks back over her shoulder toward camera. She says: "Thank you. For the coffee. It was terrible. But the gesture was adequate." [26-30s] She turns back to the rift. Light begins building around her form. She steps forward. The light intensifies. Her silver hair lifts in an invisible current. She does not look back again. The light grows until it fills the frame. Hold.
+Camera: Vertical 9:16 composition. Glyph fills the frame throughout. No other characters visible. The vertical frame emphasizes her height and the rift's scale above her. Locked-off with subtle push-in as she approaches the rift.
+Atmosphere: Grounded sci-fi. The most intense visual moment in the series. Light building from the rift. Glyph's luminous skin catching the light. The humor is gone. This is the sacrifice scene. Emotional weight carried entirely by Glyph's solo performance.
+
+[AUDIT: FIXED — removed Alcott, Colt, and Chen from the frame. Glyph's sacrifice is now a solo scene. Others can react in 18A.]
+
+================================================================================
+EPISODE 19B — AFTERMATH (COLT STAYS)
+================================================================================
+
+Scene: The bunker. Debris everywhere but quiet. The rift is stable, warm light visible within it. Scorch marks on walls. Morning light.
+Characters: Present Alcott and Colt (Former Copy Alcott). Colt is weak, disoriented, but human again. Bloodshot human eyes, no more black. Shaking hands.
+Action: [0-6s] Medium shot on Alcott alone. He reaches down to help someone stand. He says: "So what happens to you now. You can't exactly go back." [6-14s] The camera tilts to Colt alone. He laughs weakly. He says: "There's no back. The timeline I came from doesn't exist anymore. She rewrote it. All of it. Eleven loops erased." He looks at his shaking hands. "I shouldn't exist either. I'm a paradox. A leftover." Three second pause. "But here I am." [14-18s] The camera tilts to Alcott alone. He says steadily: "Then you stay. We'll figure it out." [18-22s] The camera tilts to Colt alone. He says: "You'd let me stay. Even knowing what I was." [22-26s] The camera tilts to Alcott alone. He says: "You're me. The stubborn asshole version. Of course I'd let you stay." [26-30s] The camera pulls back to show both men in a deep vertical frame. Neither speaks. Colt almost smiles. The first real smile from this character. Glyph's warm light pulses from the rift behind them. Hold for four seconds.
+Camera: Vertical 9:16 composition. Alternates between the two Alcotts via vertical tilts. Each isolated when speaking. The final silent two-shot is the only shared frame.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain. Morning light mixing with warm rift light. Emotional but restrained. Two soldiers finding peace.
+
+[AUDIT: FIXED — alternating isolation for dialogue. Silent shared frame at end.]
+
+================================================================================
+EPISODE 22B — VISITORS (VEX ARRIVES)
+================================================================================
+
+Scene: The bunker. A second tear has opened in the wall. Sickly green light instead of purple. The color of mold and envy.
+Characters: Vex, a humanoid figure with proportions ten percent wrong. Limbs slightly too long, smile slightly too wide. Androgynous. Pleasant business-casual attire that does not quite fit.
+Action: [0-8s] Through the green tear steps Vex. The camera frames Vex alone, filling the frame. It looks around with obvious delight. It says: "Oh how quaint. You've decorated." Its voice is pleasant, reasonable, customer-service friendly, and deeply wrong. [8-16s] Still framed on Vex alone. "I am Vex. I represent interested parties in the interstitial markets." It straightens non-existent cuffs. "We should talk." [16-20s] It raises long-fingered hands peacefully. "No need for violence. I'm simply here to negotiate." [20-26s] Vex looks directly into the camera with something like hunger, something like greed. It says: "You've built a beautiful gate. Stable. Controlled. My employers would like to commission more." [26-30s] A voice from off camera, cold as absolute zero, not from any visible character: "The answer is no." Vex's smile does not falter. Three second pause. Vex says: "Everything has a price. Even refusal has a cost." It adjusts its cuffs. Hold.
+Camera: Vertical 9:16 composition. Vex fills the frame throughout. It is the only character visible. This is Vex's introduction scene. The "no" from Glyph works as a disembodied voice because Glyph is not in frame, same principle as the announcer.
+Atmosphere: Grounded sci-fi, realistic textures. Green light. Vex's unsettling quality conveyed through wrong proportions and behavior. Corporate menace.
+
+[AUDIT: FIXED — removed all other characters from frame. Vex's intro is a solo scene. Glyph's "no" works as disembodied voice since she's not visible. Team's reaction in 22C.]
+
+================================================================================
+EPISODE 30C — BEGINNING (SEASON FINALE)
+================================================================================
+
+Scene: The bunker. Dawn light through the ventilation grate. Golden, warm, earned. Debris everywhere. Scorch marks. Shattered equipment. But quiet. Warm light from the rift like stars.
+Characters: Captain Marcus Alcott slumped against the wall, weapon spent, shoulder bleeding. Colt beside him, bleeding but alive. Dr. Zara Chen on the floor with her cracked laptop. Glyph's warm light visible in the rift doorway.
+Action: [0-6s] Silence. Dawn light. Wide shot of the team sitting together in the aftermath, exhausted. Nobody speaks. [6-10s] Glyph's voice speaks from everywhere, warm, layered, not from any visible body. She is light now, not a figure in frame. She says: "Thank you. For waking me. For helping me remember. For fighting when you could have run." [10-16s] The camera pushes in to a medium close-up on Alcott alone. He manages a smile. He says: "Any time." Three second pause. "Actually not any time. Maybe Tuesdays. Let's limit the apocalypse to Tuesdays." [16-20s] The camera tilts to Chen alone. She laughs, half-hysterical, tension releasing. She says: "I'll put it in the calendar." [20-24s] The camera pulls back to the wide shot. All visible. Nobody speaks. The warm light pulses. [24-30s] Alcott picks up a dented coffee cup from the debris. He looks at it. He drinks. He grimaces. He says: "Still terrible." Nobody disagrees. The rift pulses once more, warm and steady. Dawn light. Hold for three seconds. Silence.
+Camera: Vertical 9:16 composition. Opens wide, pushes in to isolate each speaker, pulls back to wide for the silent ending. Glyph's voice works as disembodied because she is now the rift, not a visible character. Deep depth of field for the wide shots.
+Atmosphere: Grounded sci-fi, realistic textures. 35mm lens, natural film grain. Golden morning light. The most visually warm scene in the series. Earned peace. The humor returns as comfort.
+
+[AUDIT: FIXED — Glyph's dialogue is now disembodied voice from the rift, not lip-synced. Alcott and Chen isolated for their lines. Final wide shot is silent.]
+
+================================================================================
+END OF AUDITED PROMPTS — PART 1
+================================================================================
+
+AUDIT SUMMARY:
+- Episodes 1A, 1B: NO CHANGES NEEDED (single character)
+- Episode 0 Intro: FIXED Glyph section (isolated close-up, Chen removed)
+- Episode 2A: FIXED (vertical tilts isolate each speaker)
+- Episode 2B: FIXED (vertical tilts, only final beat is shared frame)
+- Episode 3A: FIXED (each speaker isolated via tilts)
+- Episode 3B: FIXED (removed off-screen Chen dialogue, gave to Alcott)
+- Episode 3C: FIXED (speakers isolated, rapid exchange okay in shared)
+- Episode 4A: FIXED (speakers isolated via tilts)
+- Episode 4B: FIXED (removed Chen off-screen line, Alcott reaction silent)
+- Episode 5A: FIXED (speakers isolated via tilts)
+- Episode 6A: FIXED (made Alcott solo scene, removed other dialogue)
+- Episode 7A: FIXED (made Alcott solo scene)
+- Episode 10C: FIXED (two Alcotts only, others removed from frame)
+- Episode 14B: FIXED (each speaker isolated, gun sound is off-screen)
+- Episode 17C: FIXED (Glyph solo scene, others removed)
+- Episode 19B: FIXED (alternating isolation, silent shared finale)
+- Episode 22B: FIXED (Vex solo scene, Glyph voice is disembodied)
+- Episode 30C: FIXED (Glyph voice disembodied, speakers isolated)
+
+KEY PRINCIPLE CONFIRMED: The model correctly handles:
+1. Announcer/voiceover from no visible character ✓
+2. Disembodied voice from character not in frame ✓
+3. Single character speaking while alone in frame ✓
+
+The model FAILS when:
+1. Two characters share the frame and one "speaks from off-screen"
+2. A background character has dialogue while foreground character is visible
+3. The prompt says "voice from off screen" but the character IS on screen
+
+REMAINING EPISODES will follow in Part 2 using these same rules.

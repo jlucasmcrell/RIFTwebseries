@@ -1,0 +1,59 @@
+positive: Documentary still photograph pulled from a vertical handheld 1999-era consumer camcorder paused on a frame, Hi8 sensor noise, 35mm film grain, shallow depth of field. The camera is shoved into a dark closet, catching Vex standing among hanging coats. His greyscale face is inches from the lens, unblinking, wide smile frozen. The operator's hand is visible in the corner, trembling. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Documentary still photograph pulled from a vertical handheld 1999-era consumer camcorder paused on a frame, Hi8 sensor noise, 35mm film grain, blurry motion-smear. Marcus is sprinting through a thick forest at night, his tactical flashlight beam cutting through heavy fog. The beam hits a section of a tree that has pixelated into green wireframe geometry, the wood texture "unzipping" to reveal a black void. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Documentary still photograph pulled from a vertical handheld 1999-era consumer camcorder paused on a frame, Hi8 sensor noise, 35mm film grain, extreme low-angle. Mira is hunched over a basement floor, her bone-white hair trailing in a puddle of liquid chrome. She is frantically drawing a circuit diagram on the concrete with a piece of chalk, but the chalk lines are glowing with neon blue light. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Documentary still photograph pulled from a vertical handheld 1999-era consumer camcorder paused on a frame, Hi8 sensor noise, 35mm film grain, harsh flashlight glare. A kitchen pantry door is open. Inside, instead of food, there is a miniature spinning galaxy the size of a dinner plate. The gravitational pull is visibly warping the wooden shelves, stretching them toward the center. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Documentary still photograph pulled from a vertical handheld 1999-era consumer camcorder paused on a frame, Hi8 sensor noise, 35mm film grain, tilted Dutch angle. Joe is looking into a bathroom mirror, but his reflection is the Clerk. She is holding a "RETRY" sign over her face. The bathroom tiles are beginning to float away into a white void. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Documentary still photograph, extreme wide angle, perfectly symmetrical composition. The Clerk stands in the center of a long, windowless hotel corridor with vibrant orange geometric carpet. The walls stretch into infinity. She is perfectly still, holding a silver tray with a single, pulsing human heart on it. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Documentary still photograph, low-angle symmetrical shot. Glyph stands in a pristine white marble lobby. She is seven feet tall, her liquid chrome body reflecting the sharp overhead fluorescent grids. Two identical Echo Children stand on either side of her, holding her metallic hands. Everything is perfectly centered. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Documentary still photograph, extreme long shot. A dining table stretches for a hundred yards through a dark, empty warehouse. Seated at the table are twenty identical versions of Joe, all wearing the same tortoiseshell glasses, all staring directly into the camera with neutral expressions. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Documentary still photograph, centered composition. A red elevator door is partially open. Instead of an elevator car, the interior is a vast, open desert under a purple sky. A single wooden chair sits in the middle of the sand, occupied by Vex. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Documentary still photograph, symmetrical eye-level shot. Clara is standing in a library where every book on the shelves is titled "THE SCRIPT." The shelves form a perfect U-shape around her. She is holding one book open, and the pages are blank white light. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Commercial studio photograph, perfect three-point lighting, high-key white background. The Clerk is posed like a high-fashion model, wearing a sharp tweed blazer and her green celluloid visor. She is holding a "Rift-Core" devicea glowing obsidian cubeas if endorsing a luxury product. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Commercial studio photograph, dramatic rim lighting, neon blue and pink backlights. Glyph is standing in a "hero" pose. Her chrome surface is flawless, catching the neon highlights like a liquid mirror. She looks like a high-end tech product launch asset. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Commercial studio photograph, softbox lighting, shallow depth of field. A close-up of Vex's face against a solid grey backdrop. The lighting is flattering and professional, making his terrifying wide smile look like a corporate headshot for an insurance company. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Commercial studio photograph, ring light reflection in eyes. Zara is sitting at a gaming desk with "perfect" influencer lighting. She is holding a piece of "Rift-Tech" that looks like a translucent glass brain. She is smiling for the camera, but her eyes are leaking black oil. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Commercial studio photograph, clean product lighting. A pedestal holds a standard 1999-era camcorder. The camcorder is melting into a puddle of liquid chrome, but the lens remains intact and is pointed upward, projecting a holographic "REBOOT" logo. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Security camera still, black and white, grainy 480p resolution. A gas station interior at 3:00 AM. Vex is standing at the counter, buying a single orange. The clerk behind the counter has a face that is just a flat, untextured grey polygon. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Dashcam still photograph, wide angle, windshield reflections visible. A car is stopped on a rural highway. In the sky ahead, the sun has a "File Not Found" error box floating over it. The road ahead is dissolving into a green wireframe grid. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Ring doorbell camera still, fisheye lens distortion, infrared night vision. Glyph is standing on a suburban porch, staring directly into the camera lens. Her chrome body is glowing white in the IR light. She is holding a clipboard. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Bodycam still photograph, chest-height perspective. Marcus's gloved hands are holding a tactical rifle. He is looking into a public restroom where the urinals are all floating three feet off the ground, and the water flowing from the taps is rising toward the ceiling. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used
+---
+positive: Cell phone camera still, vertical 9:16 aspect ratio, digital zoom noise. A group of people are standing in a park, pointing up at a cloud. The cloud is a perfect, anatomically correct human ear, miles long, hanging in the blue sky. Highly detailed skin texture, visible pores, individual hair strands, matte uneven human skin, authentic dust motes in the air, natural blemishes, damp forehead. Photographic style. No 3D render, no CGI, no smooth airbrushed skin, no studio lighting.
+negative: not used

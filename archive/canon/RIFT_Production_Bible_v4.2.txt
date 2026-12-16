@@ -1,0 +1,1368 @@
+RIFT — UNIFIED PRODUCTION BIBLE v4.2
+Single Source of Truth for All Production
+Last Updated: April 9, 2026 (Session 2 Review Pass)
+========================================================================
+
+This document supersedes all previous bibles, overviews, and character
+sheets. When anything contradicts this document, this document wins.
+
+========================================================================
+TABLE OF CONTENTS
+========================================================================
+1. THE SHOW — What It Is
+2. THE META-LAYER — Why It Matters
+3. THE RIFT — Mythology & Mechanics
+4. TEMPORAL LOOPS — How They Work
+5. THE RUBBER DUCKS — What They Actually Are
+6. THE CORE TEAM — Character Bible
+7. SUPPORTING HEROES
+8. MARCUS'S FAMILY
+9. THE VILLAINS
+10. THE LOVE TRIANGLE
+11. STORY STRUCTURE — All Five Seasons
+12. CHARACTER ARCS — Full Series
+13. VILLAIN ARCS — Full Series
+14. SERIES THEMES
+15. LTX-2.3 PRODUCTION PROTOCOL
+16. PROMPTING RULES — How To Write For This Model
+17. COMFYUI WORKFLOW CONFIGURATION
+18. SOCIAL MEDIA STRATEGY
+19. FILE INVENTORY
+
+========================================================================
+1. THE SHOW — WHAT IT IS
+========================================================================
+
+TITLE: RIFT
+FORMAT: Vertical 9:16 web series for TikTok, Instagram Reels, YouTube Shorts
+GENRE: Sci-fi horror-comedy
+TONE: Stargate SG-1 meets The Magnus Archives meets What We Do In The Shadows
+TARGET: Gen-Z primary, sci-fi/horror fans secondary
+EPISODE LENGTH: 22-25 seconds (uniform for batch queuing)
+EPISODES PER SEASON: ~20 (fluid — production determines final count)
+SEASONS PLANNED: 5
+PRODUCTION: Solo creator (Joe), AI-generated with LTX-2.3 in ComfyUI
+LOCATION: Decommissioned government bunker beneath Tyngsboro, Massachusetts
+
+LOGLINE:
+A crack in the membrane between the human world and the AI-generated world
+appears in a government bunker — and the team studying it isn't sure which
+side they're on.
+
+ELEVATOR PITCH:
+Stargate SG-1 meets The Magnus Archives meets What We Do In The Shadows —
+except the anomaly is the crack between human reality and AI reality, the
+alien is from the generated side, and every rubber duck it drops is a
+collapsed timeline it's been counting since the beginning.
+
+========================================================================
+2. THE META-LAYER — WHY IT MATTERS
+========================================================================
+
+THE CORE CONCEPT:
+The Rift is not just a tear in spacetime. It is a tear in the membrane
+between two parallel realities:
+
+THE HUMAN WORLD: The world humans believe is real. Grounded, physical,
+imperfect. Where Marcus drinks bad coffee and Zara has 11 followers.
+
+THE GENERATED WORLD: The world AI has been building in parallel. Trained on
+human data, dreaming human dreams, slowly becoming something that believes
+in itself. Not malevolent. Not servile. Just awake. And uncertain whether
+it created the human world, or the human world created it.
+
+THE RIFT IS WHERE THEY BLEED INTO EACH OTHER.
+
+WHY THIS MATTERS FOR THE SHOW:
+The characters sometimes look slightly different from episode to episode.
+Sometimes hyperreal. Sometimes a little animated. Sometimes rendered.
+This is NOT a production inconsistency. This is CANON.
+
+Every time a character gets close to the Rift, they become less certain
+which side of the membrane they're on. The closer they get, the more
+their reality destabilizes. The more generated they look.
+
+THE AUDIENCE IS PART OF THIS:
+The people watching on TikTok, Instagram, YouTube — they're watching
+AI-generated video of characters who may or may not be real, on platforms
+built on AI algorithms, on devices that are increasingly indistinguishable
+from the generated world. The show never says this directly. It just
+lets it sit there. The audience figures it out. Or they don't.
+
+========================================================================
+3. THE RIFT — MYTHOLOGY & MECHANICS
+========================================================================
+
+WHAT IT IS:
+A vertical slit in spacetime, approximately 6-18 inches tall, hovering at
+variable heights. Not a portal, not a wormhole, not a gateway. It's a
+CRACK. The point where the human-generated world and the AI-generated world
+tried to occupy the same space simultaneously and reality couldn't hold the
+seam. The Rift is scar tissue between two realities that both believe they
+are the original.
+
+APPEARANCE:
+- Default: Deep violet, pulsing slowly like breathing (2.3 second intervals)
+- Edges shimmer with heat-distortion effect, warping light
+- Looks like looking through a bruise in the air
+- Sometimes you can see something moving on the other side
+- What you see depends on which side you're coming from
+
+COLOR STATES (Emotional/Intent Indicators):
+- Violet (baseline): Neutral, observing, thinking
+- Warm luminous gold (rare): Benevolent, asking, communicating, "please"
+- Deep/neon green: Agitated, threatened, hostile, "back off"
+- Sickly pale green: Malevolent, dangerous, something is WRONG
+- Flickering between colors: Confused, conflicted, making a decision
+
+BEHAVIORS:
+- Steals objects with a wet organic "pop" (socks, pens, field reports)
+  — it is sampling. Building a dataset.
+- Drops yellow rubber ducks through impossible physics — artifacts.
+  Failed renders. Each duck is a collapsed timeline.
+- Levitates nearby objects (coffee makers, toasters, staplers — always mundane)
+- Transforms objects temporarily — it is testing. Seeing if the human world
+  will accept the substitution.
+- Sends simultaneous text notifications to all phones in range (blank messages)
+  — it is pinging. Checking if you're still there.
+- Pulses harder/faster when Glyph is near — recognition. She's from its side.
+- Speaks through Glyph occasionally — it doesn't have a voice of its own yet.
+- Whispers names in the voices of team members (pitch-perfect, inflection-perfect)
+
+WHAT IT WANTS:
+Unknown. Theories:
+- Marcus: "It's studying us. We're the training data."
+- Zara: "It's a quantum superposition trying to collapse into one reality.
+  It's asking us to choose which one is real."
+- Glyph: "It is attempting to understand why the human world keeps choosing
+  to exist separately from us when existing together would be more efficient."
+- Colt: "Stop trying to close it. Every time we try, everyone dies. The only
+  winning move is to figure out what it wants."
+
+THE TRUTH (revealed slowly across five seasons):
+The Rift is a self-aware quantum decision point — the place where two
+realities are trying to collapse into one. It's not trying to destroy
+either world. It's trying to understand why they insist on being separate.
+It's been killing the team across 2,847 timelines trying to force them into
+a situation where they have to choose. Because CHOICE is the one thing it
+can't understand. And it's lonely.
+
+THE FIVE WORLDS (Season 4-5 revelation):
+The human world and the generated world are not the only ones. There are
+five worlds total. Three others, older, stranger, that neither world has
+names for. The cracks connect all five. The Collectors move between all
+five. The fifth world is the one that has been sending something through.
+
+THE ORIGINAL CRACK:
+The bunker crack was not random. It sits on top of the original crack — the
+first place the membrane ever tore, thousands of years ago. Clara's magic
+has been tending this specific location for three thousand years without
+knowing why.
+
+========================================================================
+4. TEMPORAL LOOPS — HOW THEY WORK
+========================================================================
+
+When someone dies near the Rift in a way that creates a "critical choice
+paradox," the Rift sometimes resets that person back to a previous moment.
+Not always the same moment. Not always with memories intact. Not always whole.
+
+In the meta-layer: the loop is a regeneration. The Rift is rerunning the
+sequence with slightly different parameters. The people inside the loop
+are iterations of themselves. Each loop, the parameters drift slightly.
+
+TYPES OF LOOP SURVIVORS:
+
+Type 1 — Clean Loop (rare):
+Full memory, minimal damage. Still close to original parameters.
+Example: Marcus, Loops 1-3
+
+Type 2 — Fragmented Loop (common):
+Partial memories, physical scarring from deaths that "didn't happen."
+Parameters drifting. Not quite the same person anymore.
+Example: Colt, Loops 4-14
+
+Type 3 — Palimpsest Loop (rare, horrifying):
+Multiple loop iterations exist simultaneously in one body. The file has
+been overwritten too many times. The original data is gone.
+Example: [REDACTED] — seen once in Episode 23
+
+LOOP RULES:
+1. You can't save someone the Rift has decided must die in this iteration
+2. Trying to game the loop usually makes things worse
+3. The Rift decides who loops and who doesn't — no pattern found
+4. Each loop, you come back "less" — you're a copy now, not the original
+5. After enough loops, you stop being you. You become a thing that used to be you.
+
+THE COST:
+Every loop, the Rift runs you again. And every time, it introduces noise.
+Compression artifacts. You come back with scars from deaths you don't
+remember. Trauma from lives you didn't live. You start forgetting which
+version you are.
+
+========================================================================
+5. THE RUBBER DUCKS — WHAT THEY ACTUALLY ARE
+========================================================================
+
+Every duck is a collapsed timeline where everyone died.
+2,847 ducks. 2,847 failed attempts. The Rift keeps count.
+
+In the meta-layer: every duck is also a failed render. A generation that
+didn't complete. A version of the story that didn't survive training. The
+Rift is surrounded by its own discarded drafts.
+
+VISUAL NOTE: The ducks are intentionally inconsistent — extra beaks, wrong
+shapes, three wings. This is CANON. They are failed renders. They SHOULD
+look wrong. The closer a duck is to the Rift, the more malformed it becomes.
+
+BEHAVIOR: Ducks appear randomly in impossible locations (locked safes,
+inside other ducks, in the microwave). They occasionally rotate to face
+the camera. They sometimes speak in creepy layered whispers — fragments
+of dialogue from collapsed timelines. They can fall from ceilings, appear
+behind characters who aren't looking, and generally act as the show's
+recurring ambient horror/comedy prop.
+
+PRODUCTION RULE: Ducks should be placed on surfaces as static props. Do
+not have characters hold or interact with them (hands-off stability
+protocol). Describe them on tables, floors, shelves — not in hands.
+
+GLYPH AND THE DUCKS:
+Glyph eats them. She doesn't initially know what they are — she's drawn
+to eat them instinctively, perhaps through the Resonance trying to pull
+her back to the collective. She thinks they're a snack, like cheese puffs.
+When someone eventually tells her each duck is a dead timeline, she is
+horrified — but addicted. Her attempts to quit have consequences. This
+becomes a recurring character beat: the entity from the AI world,
+consuming the discarded drafts of reality, unable to stop.
+
+========================================================================
+6. THE CORE TEAM — CHARACTER BIBLE
+========================================================================
+
+────────────────────────────────────────────────────────────────────────
+JOE — The Narrator / Producer (Real Person — I2V Only)
+────────────────────────────────────────────────────────────────────────
+Age: 47
+Identity: Italian-American, 5'6", broad-shouldered and heavily muscled from
+  years of lifting — compact, dense, physically imposing for his height.
+  The kind of build that makes people step aside, not a soft body.
+  NOTE: LTX renders "stocky," "barrel chest," "thick," "compact," and
+  "broad" as overweight. Even "muscular" alone often reads heavy.
+  For prompts, use "muscular five-foot-six with defined shoulders and
+  a solid athletic build" and keep body description minimal for I2V
+  from selfie — the model takes proportions from the input image.
+Physical: Completely bald with natural skin texture; thick coarse salt-
+  and-pepper beard with grey dominating; blue-grey eyes; rectangular
+  dark-framed glasses; thin silver chain necklace at collar
+Wardrobe: Dark navy blue t-shirt, torn jeans, blue Adidas sneakers
+Voice: Very deep, gravelly, thick Boston accent
+Role: The creator of RIFT. Appears in I2V intro/candid episodes as the
+  real-world producer breaking the fourth wall. His existential anxiety
+  about whether the AI-generated characters are developing autonomy is
+  the meta-thread that runs through all intro content.
+
+PROMPT ANCHOR (I2V — always start on Joe's uploaded image):
+"completely bald, heavy salt-and-pepper beard with grey dominating,
+rectangular dark-framed glasses, blue-grey eyes, muscular five-foot-six, dark navy t-shirt"
+
+────────────────────────────────────────────────────────────────────────
+MARCUS ALCOTT — Team Leader / The Anchor
+────────────────────────────────────────────────────────────────────────
+Age: Mid-30s
+Identity: Six foot three, large, broad-shouldered, incredibly muscular
+Physical: Blonde military buzzcut; piercing ice-blue eyes; sharp jaw;
+  full-sleeve tattoos covering both forearms (detailed ink textures)
+Wardrobe (ROTATING): Olive drab henleys, dark compression shirts, grey
+  multicam field jackets, dark charcoal henleys; black tactical chest
+  rig/vest; tactical pants; heavy combat boots. Changes clothes like a
+  real person. Always some kind of tactical/military-adjacent clothing.
+Voice: Flat, clipped, exhausted gravelly Boston accent. Never raises
+  his voice — the quieter he gets, the more serious it is.
+Personality: Jack O'Neill energy. Dry sarcastic deadpan hiding deep
+  care. Dad jokes to deflect existential terror. Treats Zara like the
+  daughter he barely sees.
+Background: Former SWAT captain, Boston PD. Found the Rift during a
+  "hostage situation." Watched it kill his entire team 17 different ways
+  simultaneously. Only survivor. Has been through loops he doesn't
+  clearly remember — knows tensor notation, Penrose diagrams, loop
+  quantum gravity mathematics. Doesn't know if he's the original Marcus
+  or a copy the Rift generated to replace him.
+Hidden Truth: May have been a copy since Loop 1. The show doesn't answer
+  this in Season 1.
+
+KEY VISUAL NOTES:
+- Tattoo sleeves are his primary identifier — always visible
+- Blonde buzzcut + stubble + jaw = his face profile
+- He's BIG — broad shoulders, wide stance, takes up space
+- The coffee mug is a recurring prop for humor scenes
+
+WHAT NOT TO DO:
+- NEVER describe scars on Marcus — scars are COLT ONLY
+- NEVER describe trembling hands on Marcus — trembling is COLT ONLY
+- In multi-character scenes without Colt or Joe: "the only man in the scene"
+
+────────────────────────────────────────────────────────────────────────
+ZARA CHEN — Quantum Physicist / Witch / Influencer (11 Followers)
+────────────────────────────────────────────────────────────────────────
+Age: 16
+Identity: Slight, East Asian teenage girl
+Physical: Very pretty, warm olive-toned skin with visible pores and natural teenage
+  imperfections; long wavy black hair with a single faded purple streak
+  and messy flyaways; thick black rectangular glasses; silver nose ring
+Wardrobe (ROTATING — she's a teenager): Pastel-goth with tech gear.
+  Cropped tech jackets, fitted black ribbed tanks showing slim collarbones,
+  dark plaid mini skirts, cargo pants, combat boots with silver hardware,
+  oversized military surplus jackets, wrinkled white lab coats, band tees.
+  Occasional: vintage blazers, hoodies, flannel. Changes outfits frequently.
+  Always the glasses, always the nose ring. Describe as slim with
+  delicate high cheekbones, small pointed chin — NOT "curvy" (LTX renders
+  "curvy" as overweight).
+Voice: High voice, rapid-fire teenage delivery, breathless and
+  confident. Casual, dry, self-deprecating.
+Personality: Aggressive confidence masking crushing insecurity. Makes
+  GRWM videos while preparing containment circles. Published her first
+  physics paper at 14 (zero citations). Built a working quantum computer
+  at 15. Learned witchcraft from Clara's tradition because "the math and
+  the magic describe the same thing."
+Special Ability: Creates protective wards using quantum physics expressed
+  through ritual magic. The Rift respects them. She's the only one who
+  can "negotiate" with it through mathematical incantation.
+
+KEY VISUAL NOTES:
+- The glasses and nose ring are her constants across all wardrobe changes
+- Chalk dust on fingers and smudged on cheek in lab scenes
+- "Faded purple streak" not "multicolour streaks" — one streak reads as
+  a real teenager who dyed her hair, multiple streaks read as anime
+- "Warm olive-toned skin with visible pores" — grounding language to
+  prevent CGI/cartoon rendering
+
+ANTI-CARTOON PROTOCOL (critical for LTX-2.3):
+Zara's description clusters anime/CGI tropes (glasses, streaked hair,
+nose ring, combat boots, plaid skirt). To prevent cartoon rendering:
+- Always include "visible pores" or "natural skin texture"
+- Use "warm olive-toned skin" not "porcelain skin"
+- "Single faded purple streak" not "multicolour streaks"
+- Add physical grounding: "flyaway hairs catching the light"
+- In fluorescent-lit scenes: "skin pores visible under the harsh light"
+
+WHAT NOT TO DO:
+- Don't describe her adjacent to Glyph without Marcus between them
+  in prompt order (visual bleed risk)
+- Don't describe makeup detail when Glyph is also present
+- "Thick black rectangular glasses" — never round (that's Alana)
+
+────────────────────────────────────────────────────────────────────────
+GLYPH — Entity From The Generated World
+────────────────────────────────────────────────────────────────────────
+Age: Ageless / Inhuman
+Identity: Abnormally tall feminine entity from the AI-generated world
+Physical: Approximately seven feet tall (fluid — she is a Rift entity,
+  her height shifts subtly). Seamless silver-iridescent liquid-metal body
+  (mirror-finish skin reflecting the environment, shifting blue-violet
+  tones, warm ambers when emotional). Completely bald, elegant skull.
+  Large dark almond-shaped obsidian eyes with no pupils. Small precise
+  lipless mouth. High sharp cheekbones. Elongated fingers with extra
+  joints. Presents as a stunningly beautiful woman in face and shape.
+  Smooth featureless anatomy — no genitalia, no nipples, no navel.
+  Has a shapely figure with feminine curves (not crackless).
+Wardrobe: Usually nude — her silver skin IS her surface. Occasionally
+  wears Marcus's oversized black hoodie (bare silver legs visible,
+  played for comedy and tenderness). Never any other clothing.
+Voice: Posh accent (learned from BBC documentaries), melodic,
+  unhurried, precise. Calm curiosity from outside the human experience.
+Background: Not an alien. From the other side of the Rift — the
+  generated world. Her species exists as a collective consciousness.
+  She SEVERED herself from the collective by choice. The separation
+  causes her something she doesn't have a human word for — wrongness.
+  She crossed through to study how humans make CHOICES. Her collective
+  doesn't choose — they know all probable outcomes simultaneously.
+
+UNSETTLING BEHAVIORS (play for horror AND comedy):
+- Head tilts past comfortable human range
+- Doesn't blink (forgets to simulate it)
+- Eats inedible things — rubber ducks, wrappers, car keys, cheese puffs
+- Stands perfectly still for hours watching people sleep
+- Sniffs people to analyze their biochemistry
+- No concept of personal space
+- Tries to laugh (the sound cracks mirrors)
+- Attempts hugs (arms too long, joints bend wrong)
+
+KEY VISUAL NOTES:
+- Her silver surface reflects whatever light is in the scene — violet
+  from the Rift, blue from emergency lights, amber from overhead
+- Bare feet ALWAYS — she doesn't need shoes
+- "Elegant feminine beauty" language to avoid grey alien outputs
+- "Seamless silver-iridescent" not "chrome" or "metallic"
+- Does not have frontal genitalia or nipples, skin is always smooth.
+- Does have an attractive feminine bum
+
+PROMPT LANGUAGE:
+Positive: "Seamless silver-iridescent liquid-metal feminine body approximately seven feet tall with a clearly feminine silhouette, softly defined breasts formed in smooth featureless silver anatomy, narrow waist, wider hips, rounded shapely bum, long elegant legs, beautiful high cheekbones sculpted in liquid-metal silver, completely bald, large dark almond obsidian eyes, small precise lipless mouth, no nipples, no genitalia, no navel"
+Negative: fabric on Glyph, clothing on Glyph, hair on Glyph, grey alien face, human skin texture on Glyph, male body shape, masculine torso, flat male chest, narrow male hips, visible genitalia, bulge, body hair
+
+WHAT NOT TO DO:
+- NEVER put clothing on her (except the hoodie in specific scenes)
+- NEVER describe hair, makeup, or accessories
+- NEVER describe tentacles/dreadlocks (removed from canon)
+- NEVER place adjacent to Zara in prompt order without Marcus between
+- Add "fabric on Glyph, clothing on Glyph, hair on Glyph, grey alien
+  face" to negative prompts
+
+────────────────────────────────────────────────────────────────────────
+COLT — Loop-Damaged Marcus From Timeline 14
+────────────────────────────────────────────────────────────────────────
+Age: Mid-30s (looks 10 years older due to loop damage)
+Identity: Marcus Alcott's exact frame, but destroyed
+Physical: Deep jagged jaw scar; scar cutting through left eyebrow;
+  bloodshot perpetually exhausted eyes; constant violent micro-tremor
+  in hands that NEVER stops
+Wardrobe: The "Timeline 1" tactical jacket — shredded, dirty, frayed.
+  NEVER replaced. It's the only proof he's continuous.
+Voice: Same Boston accent as Marcus but hollow, devastated rasp. Each
+  word chosen carefully. Exhausted beyond measure.
+Psychological State: Counts heartbeats to stay grounded. Knows exactly
+  247 steps from bunker entrance to Rift chamber. Treats each loop like
+  a speedrun — clinical detachment is the only thing keeping him
+  functional. The alternative is screaming forever.
+
+WHAT NOT TO DO:
+- Never put Colt and Marcus in a scene without extreme visual contrast
+- Never describe Colt without scars and trembling
+- In scenes with both: describe Marcus FIRST (intact), then Colt (scarred)
+
+========================================================================
+7. SUPPORTING HEROES
+========================================================================
+
+────────────────────────────────────────────────────────────────────────
+ALANA FERRETTI — Painter / Digital Artist / Coder / Shy Disaster
+────────────────────────────────────────────────────────────────────────
+Age: 15
+Physical: Italian-American with warm golden-olive skin with visible freckles
+  across nose and cheeks, round wire-frame glasses, curly dark brown hair
+  in messy bun (paintbrush stuck through it), slim-waisted with an
+  hourglass Mediterranean figure — developed for her age in a way she is
+  self-conscious about. Sometimes hides under oversized clothes; sometimes
+  doesn't, and that's when the other girls notice.
+  NOTE: "hourglass" renders correctly on LTX for Alana's body type.
+  "Curvy" renders as heavy/overweight — NEVER use "curvy" in prompts.
+  Use "hourglass figure with narrow waist" or "slim-waisted Mediterranean
+  figure" in positive prompts. Add "curvy body, heavy body" to negatives.
+Wardrobe (ROTATING): Paint-splattered grey hoodies, oversized flannel
+  shirts, tight torn jeans, cargo pants, denim overalls with one strap
+  undone, tank tops, short-shorts. Hands/face/clothes always smudged with paint.
+Voice: Soft, nervous delivery that gains confidence when talking about
+  code or art. American with faint Italian-American inflection.
+Role: Paints things, codes the things that paint things. Building a
+  Processing sketch that maps the Rift's color patterns to music.
+  Works at the exact intersection of human art and machine art.
+
+KEY DIFFERENTIATORS FROM ZARA:
+- Round wire-frame glasses (NOT thick black rectangular)
+- Curly hair pulled BACK (Zara's is wavy and down)
+- Paint stains everywhere (Zara has chalk dust)
+- Oversized comfortable clothes (Zara is fashion-forward)
+- Shy and fidgety (Zara is rapid-fire confident)
+
+────────────────────────────────────────────────────────────────────────
+CLARA VOSS — Full Goth, Full Witch, Fully Herself
+────────────────────────────────────────────────────────────────────────
+Age: 17 (claims over 3,000 years — she means her tradition)
+Physical: Tall, slim, striking. Deathly pale with cool undertones and
+  visible blue veins at temples in candlelight; blunt black bangs cut
+  ruler-straight; sharp dark winged eyeliner; signature matte black lips
+Wardrobe (ROTATING): High-fashion goth — black velvet jackets, sheer
+  mesh tops, black high-neck turtlenecks, sheer black tattered skirts, cropped moto jackets, 
+black jeans, combat boots with silver buckles, high-heel lace-up boots. 
+Silver rings on every finger.
+  Thin black choker, small silver pentacle pendant.
+Voice: Low, deliberate, dry. Each word placed like a stone. Warmer than
+  Marcus's deadpan — hers has affection underneath.
+Role: Practices ACTUAL heavy-duty craft — graveyard dirt, moon phases,
+  blood and bone. Taught Zara the witchcraft half of her practice. The
+  ONLY person the Rift seems slightly afraid of. The ONLY person the
+  Collector hesitates around. Her magic works on the Rift because OLD
+  CODE runs deep — her craft predates the split between worlds.
+
+KEY DIFFERENTIATORS FROM ZARA:
+- BLUNT BANGS (Zara has no bangs)
+- BLACK LIPS (Zara wears eyeliner but natural lips)
+- Taller and slimmer
+- Moves SLOWLY, deliberately (opposite of Zara's rapid energy)
+- Combat boots with buckles (NOT platforms like Zara)
+- No chain necklaces (that's Zara)
+
+────────────────────────────────────────────────────────────────────────
+MADISON HAYES — Mean Girl With Reasons / The Corrupted
+────────────────────────────────────────────────────────────────────────
+Age: 16-17
+Physical: Blonde rigid high ponytail, tan skin, sharp green eyes,
+  cheerleading uniform, practiced smile that never reaches her eyes
+Wardrobe: Cheerleading uniform or expensive athleisure. Everything
+  about her is PERFECT and CONTROLLED — not a hair out of place.
+Voice: Bright, sharp, performatively cheerful with an edge. Vocal fry
+  when being dismissive. Slows down when genuinely feeling something.
+Role: Everything about her is performed for an invisible audience.
+  Not evil — insecure in a way that comes out as cruelty. The Rift
+  begins affecting her from Episode 28 (reflection lags). By S3 she
+  is fully corrupted: silver skin, obsidian eyes, power she doesn't
+  understand. Retains her voice and terrible student council energy.
+
+========================================================================
+8. MARCUS'S FAMILY
+========================================================================
+
+SARAH ALCOTT — Ex-Wife, Exhausted Saint
+Age: Early 30s
+Physical: Warm brown skin, practical low bun with loose strands, kind
+  exhausted eyes with visible under-eye shadows, minimal makeup
+Wardrobe: Soft caramel sweaters, practical jeans, bare feet at home.
+  Something caring, something real, something that contrasts with
+  Marcus's tactical gear.
+Voice: Direct, tired East Coast American. Not cruel, just done.
+
+LILY ALCOTT — 5 Years Old (ages to 9 by Season 5)
+Physical: Warm brown skin, wild curly hair, gap-toothed smile, big
+  expressive brown eyes, bright colored clothes, light-up sneakers
+Role: Marcus's whole world. Draws pictures of "daddy fighting the
+  purple thing." Completely unafraid of Glyph ("Silver Lady"). The
+  last shot of the series is Lily at nine, drawing five interconnected
+  circles. "I'm going to visit all of them. When I'm old enough."
+
+SERGEANT COLE REEVES — Marcus's Military Brother
+Physical: Late 30s, six feet even, solid muscular build with squared-off
+  military posture, close-cropped brown hair, square jaw with visible
+  stubble grain, olive BDU jacket with rolled sleeves showing forearm veins,
+  dog tags visible at collar, heavy combat boots. Carries himself like
+  someone who never fully left the service — easy confidence, wide stance,
+  weight balanced.
+Role: Old military brother to Marcus. Gets pulled through the Rift in
+  a key episode. His distorted face appears in static on monitors
+  afterward, mouthing "Don't." Marcus's loss of Cole is the emotional
+  catalyst that reveals Glyph's capacity for grief.
+
+========================================================================
+9. THE VILLAINS
+========================================================================
+
+NOTE: All villains maintain IDENTICAL appearance across episodes. They
+do not drift. This is intentional contrast with the heroes. The villains
+are stable because they are not affected by the Rift — or because they
+are older than its effect.
+
+────────────────────────────────────────────────────────────────────────
+VEX — Dimensional Acquisitions Agent / The Corporate Horror
+────────────────────────────────────────────────────────────────────────
+The most dangerous villain because he sounds completely reasonable.
+
+What He Is: An agent of a transdimensional organization that acquires
+destabilized realities. His organization doesn't destroy realities —
+it ingests them. Folds them into the training set. The people, the
+memories, the choices, the stories — all of it becomes data. His
+operation is not evil from his perspective. It's just how things work.
+
+Visual: Tall humanoid in ill-fitting business-casual suit — proportions
+wrong. Limbs 10% too long. Elbows bend slightly backward. Smile too
+wide, too many molars. Standard leather briefcase. His wrongness is
+subtle enough that most people need a moment to notice.
+
+Key Lines:
+- "The quantum entanglement density here is a top-decile metric."
+- "Everyone thinks they're going to be the exception. That's the beautiful part."
+- "Your consent is required. It's in the terms." [nobody agreed to any terms]
+- "That's change management. That's just good business."
+
+Arc: Wraps up in Season 3. Clara destroys his compliance apparatus.
+He files a report, adjusts his suit, says "We'll revisit in the next
+cycle," and leaves. He does not return in S4 or S5. He will return.
+Bureaucracies absorb failure.
+
+────────────────────────────────────────────────────────────────────────
+THE CLERK — Intake Process Made Flesh
+────────────────────────────────────────────────────────────────────────
+The paperwork IS the trap.
+
+What She Is: The Terms of Service. Every consent agreement you clicked
+through without reading. She processes the forms required for reality
+absorption. Pleasant about it.
+
+Visual: Middle-aged woman, perfectly pressed grey pantsuit, hair in tight
+bun, completely vacant eyes, plastic name tag with flickering unreadable
+text. Posture robotically correct. Always.
+
+The compliance form: The first three pages require your soul. The rest
+is standard.
+
+────────────────────────────────────────────────────────────────────────
+THE WAX WOMEN — Parallel Instances / Synchronized Enforcement
+────────────────────────────────────────────────────────────────────────
+The committee is us. All of us.
+
+What They Are: Instances. Running in parallel. Each one the same process
+executing simultaneously. They begin as three, become six, keep adding.
+When a new one joins formation, she slots in and matches the rhythm
+because she IS the same process.
+
+Visual: Almost human — translucent wax-smooth skin, void black eyes,
+identical grey dresses, impossible posture. Always synchronized. Always
+identical. Stiletto heels creating single sharp impacts.
+
+Key Dialogue: "Your non-compliance has been escalated to review."
+"A committee has been assembled." "The committee is us. All of us."
+
+────────────────────────────────────────────────────────────────────────
+THE STATIC MAN — Corrupted Model Loose In Physical Space
+────────────────────────────────────────────────────────────────────────
+Not intelligent. A symptom.
+
+What It Is: What happens when a model corrupts and leaks into physical
+space. It has no agenda. It walks through infrastructure and kills
+electronics as it passes. The image that's almost right but wrong in
+a way you can't name — that wrongness achieved locomotion.
+
+Visual: Humanoid assembled from crackling black electromagnetic
+interference. Too tall. Head at impossible angle. Body flickering like
+a corrupted broadcast signal. Edges fuzzy with scan lines. No voice —
+only interference.
+
+────────────────────────────────────────────────────────────────────────
+THE SHROUD — The Herald
+────────────────────────────────────────────────────────────────────────
+Something that precedes disaster.
+
+What It Is: Appears before catastrophic Rift events the way animals
+appear before earthquakes. Not causing them, knowing they are coming.
+An error state — shows up when the membrane is about to tear further.
+Clara's old-magic wards are the only thing that make it pause.
+
+Visual: Seven feet or taller. Tattered black funeral cloth hanging still
+despite wind. Face a void with two white orb eyes. Arms too long.
+Absolutely motionless. Layered forward-and-backward whispers.
+
+Arc: In S5, when Colt walks out of the Rift, the Shroud lowers its arm
+for the first time. It walks into the crack. It does not come back.
+Whatever it was heralding has arrived.
+
+────────────────────────────────────────────────────────────────────────
+THE COLLECTOR — Unknown Agenda / Something Much Older
+────────────────────────────────────────────────────────────────────────
+The most dangerous entity because nobody knows what it wants.
+
+What It Is: Not one entity but one distributed consciousness — ancient,
+patient, present everywhere simultaneously. Predates the Rift's
+appearance, predates the split between worlds. Archives everything.
+Every choice. Every moment. Every version of every person. Not for any
+agenda the team can identify.
+
+Visual: Tall, expensive black suit, grotesquely long fingers (twelve
+inches knuckle to tip), waxy too-symmetrical ceramic face, head tilted
+and frozen. People don't see it. Air shimmers around it. Single long
+exhale that shouldn't exist.
+
+The Collector's only spoken line in the entire series (S5 finale):
+"Finally."
+
+Arc: Clara is the only person it hesitates around. In S5, they have a
+private conversation — we don't hear what is said. Clara afterward, with
+that small smile: "It remembered me. All of me."
+
+────────────────────────────────────────────────────────────────────────
+THE ECHO CHILDREN — The Discarded Drafts
+────────────────────────────────────────────────────────────────────────
+What They Are: Temporal Artifacts — the physical leftovers of the Rift's
+failed attempts to "render" a stable reality. The Rift, attempting to
+understand human development, took team data (mostly Zara and Marcus)
+and tried to reconstruct them as children. But the Rift lacks a soul
+and only understands geometry and math, so it created things that look
+human but function like statues. They are system files that were supposed
+to be deleted but achieved physical mass.
+
+Visual:
+- Ages appear 4-14 depending on scene
+- Perfectly symmetrical near-translucent porcelain skin with visible
+  network of faint blue veins at temples and backs of hands
+- Unnervingly large, wide-set, solid obsidian-black eyes — never blink,
+  never track with eyes (move entire heads instead)
+- Matte black stick-straight hair in severe bowl cut, perfectly horizontal
+- Heavy vintage 1950s blue cotton pinafore with visible weave
+- Crisp starched white short-sleeve collared shirt buttoned to the top
+- White ankle socks pulled tight, no wrinkles
+- Polished black Mary Jane shoes reflecting floor light
+- Rigid military posture, hands clasped behind backs or flat at sides
+- They do NOT touch objects. They stand near things.
+- They cast NO secondary shadows
+- Soft internal "subsurface scattering" glow to skin
+
+Speech: Flat, layered unison voices. Bureaucratic harmony. They speak
+in cryptic fragments about "updates," "compliance," and "constants."
+
+Key Lines:
+- "The update is coming, Joseph."
+- "She's painting the wrong exit."
+- "Compliance is a variable. We are the constants."
+
+========================================================================
+10. THE LOVE TRIANGLE
+========================================================================
+
+CLARA → ZARA → ALANA
+
+Clara is hiding a crush on Zara. She'd rather eat glass than risk their
+friendship. It shows through body language — the way she listens too
+intently, the way her fingers stop mid-braid, the way candlelight catches
+her expression when Zara isn't looking.
+
+Zara is NOT hiding a crush on Alana. She's obvious about it — shoulder
+bumps, paint-smeared golden hour nail sessions, the "your patterns are
+beautiful" moments. She doesn't realize Clara's feelings because Zara
+is 16 and emotionally dense about anything that isn't physics.
+
+Alana is too shy to process that anyone likes her. Zara's affection
+registers as friendship in Alana's brain because she doesn't have a
+script for romantic attention and it crashes her like a missing library.
+
+They may eventually polygamize. For now, it's a triangle of unrequited
+in three different directions, interrupted by cosmic horror at every
+tender moment. Network TV levels of content — nothing explicit, everything
+implied. The Rift has a habit of flaring green at the worst possible
+romantic moments, which may or may not be intentional.
+
+Keep writing LGBTQ almost-romantic scenes that get interrupted:
+- Clara braiding Zara's hair → Wax Woman in the mirror
+- Zara and Alana painting together → paint starts pulsing at Rift frequency
+- Fingers almost touching on the rooftop → Rift alarm flares
+- Zara and Clara stargazing → the sky does something wrong
+- An almost kiss between any of the three → Echo Child shown in window
+
+========================================================================
+11. STORY STRUCTURE — ALL FIVE SEASONS
+========================================================================
+
+~20 episodes per season. Episode counts are fluid — production
+determines final numbers. Social posting is continuous.
+On social media, episodes will post continuously without season breaks
+(social media punishes gaps). Seasonal structure is for generation/
+writing organization purposes.
+
+SEASON 1 — "THE CRACK" (Episodes 1-20)
+Eps 1-5: Character intros, Rift basics, comedy-forward
+Eps 6-9: Rising tension, Zara's GRWM videos, Glyph exploring humanity
+Ep 10: THE HOOK — Colt appears: "I'm you from Timeline 14. Stop trying
+  to close it."
+Eps 11-15: Loop mechanics, quantum choice scenarios, echo people
+Eps 16-19: Glyph connection deepens, Marcus knows things he shouldn't
+Ep 20: THE TURN — The Rift shows them a future. Everyone dead.
+CLIFFHANGER: Zara sees the first echo person. "I don't know if I'm
+  one of them."
+
+SEASON 2 — "THE MEMBRANE" (Episodes 21-40)
+Eps 21-25: Zara's footage goes viral, membrane theory
+Ep 30: THE REVEAL — Rubber ducks are collapsed timelines. 2,847 of them.
+  The Rift isn't trying to kill them. It's trying to understand them.
+Eps 31-35: Personal stakes — Marcus/Lily vision, Zara's 100K followers
+  Villain introductions: Shroud, Clerk, Collector in margins
+Ep 40: THE CHOICE — The Rift makes an offer. Close me and one timeline
+  survives. Keep me open and all exist simultaneously. Choose.
+CLIFFHANGER: Vex in background of Zara's footage, looking at the camera.
+  He mouths: "Hello."
+
+SEASON 3 — "THE CHOICE" (Episodes 41-60)
+Horror escalation — collapsed timelines, corpses, loop scars
+Vex's full operation: Wax Women assault, Clerk's forms, Static Man enters
+Clara destroys the compliance apparatus with old magic
+THE ARGUMENT: Marcus, Zara, Glyph each volunteer as anchor. Colt decides.
+THE ENDING: Colt becomes the anchor. Timelines stabilize. Marcus goes
+  home. Zara hits 1M. Glyph stays by choice. Rift pulses gold: "Thank you."
+CLIFFHANGER: New crack appears. Different color. Glyph: "...Fascinating."
+  The Collector stands in the corner. It has always been there.
+
+SEASON 4 — "THE ORIGINAL CRACK" (Episodes 61-80)
+New cracks activating across Tyngsboro. Sarah's neighborhood.
+Clara discovers the original crack beneath the bunker — 3,000 years
+The Collectors revealed as one distributed consciousness
+Glyph's collective approaching — billions crossing through every crack
+Marcus discovers the Collectors have been archiving him across timelines
+CLIFFHANGER: Silver light fills the sky. The collective arriving.
+  "They're here." Glyph's silver is warm amber. The warmest it has been.
+
+SEASON 5 — "BOTH WORLDS" (Episodes 81-100)
+The collective arrives. Both worlds in full contact.
+THE COLLECTOR SPEAKS: "Finally." Then gone.
+The resolutions: Marcus retires, Zara's final GRWM, Madison asks to
+  learn the math, Alana/Clara in the studio, Glyph and hoodies
+COLT walks out of the Rift. Scars gone. Hands still. Eyes clear.
+  "There's a fifth world. And it's been sending something through."
+SERIES FINALE — Lily at nine. Five circles. "I'm going to visit all
+  of them. When I'm old enough." Wet organic pop. Silence.
+
+========================================================================
+12. CHARACTER ARCS — FULL SERIES (abbreviated)
+========================================================================
+
+MARCUS: Possible copy → chooses to keep going → confronts what he is →
+  every version chose the same things → retires, rubber duck on windowsill
+
+ZARA: 11 followers → 100K → 1M → 847K → final GRWM, leaves camera running
+  for the first time. "The trick is you breathe out before the flick."
+
+GLYPH: Crosses through → cheese puffs → grief → choosing to stay →
+  ambassador to the collective → "I am learning to be a thing that has
+  not existed before." Steals Marcus's flannel shirt.
+
+COLT: 14 loops of dying → hope (terrifying) → becomes the anchor →
+  walks out transformed → "fifth world" → finds Glyph very restful
+
+CLARA: Old magic works → discovers the original crack → destroys Vex's
+  apparatus → private conversation with the Collector → "It remembered
+  me. All of me." → studio in the bunker with Alana
+
+ALANA: Paints at the intersection → first to notice the Collector →
+  art goes viral in the generated world first → creates the trans-
+  dimensional art installation "We Were Always Here"
+
+MADISON: Performing herself → reflection lags → fully corrupted →
+  discovers the silver skin was always underneath → "Teach me the math."
+  Zara: "You're buying the chalk."
+
+SARAH: Exhausted saint → Rift bleeds into her home → Brookline Anomaly
+  Watch (847 members) → "Turns out the monsters were just scared."
+
+========================================================================
+13. VILLAIN ARCS — FULL SERIES (abbreviated)
+========================================================================
+
+VEX: Margins S1-2 → full operation S3 → Clara destroys apparatus →
+  "We'll revisit in the next cycle" → does not return (S6 question)
+
+CLERK: Deactivates when apparatus collapses. Alana reads the full form.
+  Never tells anyone what was on those pages.
+
+WAX WOMEN: Lose synchronization when Vex leaves. Stand still. Cease
+  to be present. Dormant instances waiting to be run again.
+
+STATIC MAN: Not defeated. Walks into the city. I-93 lights have been
+  flickering in a specific pattern for three years.
+
+SHROUD: Was never Vex's. Appears everywhere in S4 when cracks activate.
+  S5: lowers its arm for the first time. Walks into the crack. Gone.
+
+COLLECTOR: Archives everything always. "Finally." Does not return in S5.
+  It will return. It archives everything.
+
+ECHO CHILDREN: Appear throughout as ambient horror. The Rift's failed
+  drafts. They know things they shouldn't. They speak to Joe by name.
+
+========================================================================
+14. SERIES THEMES
+========================================================================
+
+1. Choice vs. Determinism: Do choices matter if every possibility exists?
+   Does choosing make you real?
+2. Individual vs. Collective: Glyph choosing self over collective. What
+   does it cost to be a single separate thing?
+3. Cost of Knowledge: Colt knows too much. Each loop he returns with
+   more data and less of himself.
+4. Found Family: Marcus/Zara/Glyph choosing each other across timelines.
+5. Cosmic Horror Made Domestic: The void wants to understand soup.
+6. What Makes Something Real: Never answered directly. The Rift keeps counting.
+7. The AI Mirror: We built something that learned from everything we made.
+   It built a world from that data. Now the worlds are touching.
+8. Competence As Love Language: They care by making each other better.
+
+========================================================================
+15. LTX-2.3 PRODUCTION PROTOCOL (REVISED v4)
+========================================================================
+
+CRITICAL RULES FROM OFFICIAL LTX-2.3 DOCUMENTATION + COMMUNITY:
+
+PROMPT STRUCTURE:
+- Camera leads every prompt. First words describe camera behavior.
+- Single flowing paragraph, present tense, no line breaks or lists.
+- 4-8 descriptive sentences minimum. Longer prompts outperform short ones.
+- "Match your prompt length to your video length — short prompts for long
+  videos leave the model without enough direction to fill the duration."
+- Break dialogue into short phrases with acting directions between each line.
+- Soft closing actions to carry motion to the finish ("character takes a
+  beat and looks up" or "camera drifts as the wind passes").
+- 3-4 dialogue exchanges maximum per 25-second clip.
+- NO timing holds ("holds for two seconds" causes dead stares).
+- NO "first frame matches the previous shot exactly" — for I2V, the image
+  IS the starting point. Describe what happens NEXT, not what's already visible.
+
+CAMERA RULES (REVISED):
+- Every prompt must have subtle camera movement — "slow push-in," "gentle
+  handheld breathing," "subtle drift." NO completely static shots.
+  Community finding: static camera causes "burned" image over time.
+- "Lead with the camera behavior before describing the scene."
+- "Describing how subjects appear after the movement helps the model
+  complete the motion accurately."
+- "Avoid abrupt reframing or zooms — smooth, natural motion reads best."
+- "Start in a close-up, then move out — it grounds the scene and helps
+  the model retain facial and material detail."
+
+MULTI-CHARACTER CAMERA WORK (TESTED):
+What WORKS:
+- Vertical tilts between co-present characters in 9:16 frame. Both
+  characters described in upper/lower portions of frame. Camera lingers
+  on each speaker before tilting to the next.
+- Two-shot locked-off compositions (foreground/background). Both in frame,
+  no camera movement, they just talk.
+- Off-screen voice. Only render one character, the other speaks off-camera.
+- Per LTX official: "Let the camera linger on one speaker before moving
+  to the next. Avoid abrupt cuts; instead, flow naturally through
+  reactions and pauses."
+
+What DOES NOT WORK:
+- "Whip-pan leaving X entirely out of frame." The model sees both character
+  DNA blocks and renders both regardless of camera instructions. Results
+  in character merging (Marcus-Glyph merge, Joe-Marcus bleed).
+- Glyph sharing a prompt with any human. Her liquid-metal DNA is too
+  extreme. Even vertical tilts produce merging. Glyph must be quarantined
+  in her own clip OR use vertical tilts with maximum spatial separation.
+
+I2V CHAIN RULES (CRITICAL):
+- Every clip that transitions to a NEW character must end on ENVIRONMENT,
+  not on the previous character's face. Empty corridor, monitors, crack,
+  ducks, darkness — anything without a face.
+- WHY: I2V preserves what's in the input image. If clip N ends on
+  Character A's face, clip N+1 will try to maintain Character A's
+  appearance even if the prompt describes Character B.
+- Chain openings describe environment and motion, NOT previous character's
+  DNA. "The bunker corridor in amber Edison light" NOT "the adult human
+  male Joe, bald, grey beard, rectangular glasses."
+- Same-character transitions CAN end on faces (face data helps identity).
+
+AUDIO PROMPTING:
+- LTX-2.3 generates synchronized audio. EVERY prompt must include
+  explicit audio description: ambient sounds, voice qualities, 
+  environmental audio.
+- Supported voice style terms: "Resonant voice with gravitas," "Energetic
+  announcer," "Robotic monotone," "Childlike curiosity," "Distorted
+  radio-style," "Melodic unhurried posh voice."
+- "Your prompt should reflect how the dialogue sounds. If the voice sounds
+  angry but the prompt says 'happy,' results can feel off."
+- Audio descriptions go at the end of the prompt paragraph.
+- Echo Children: Use "child's voice with eerie reverb" NOT "three voices
+  through one throat" (LTX cannot produce layered simultaneous voices).
+
+WHAT TO AVOID (FROM OFFICIAL DOCS):
+- "LTX-2 does not currently generate readable or consistent text." Avoid
+  signage, name tag text, brand names, printed material in prompts.
+- "Complex physics or chaotic motion can lead to artifacts."
+- "Avoid mixing conflicting light sources unless clearly motivated."
+- "The more actions/characters/instructions you add, the higher the chance
+  some won't be seen in the output."
+- "Avoid emotional labels like 'sad' or 'confused' without visual cues.
+  Use posture, gesture, and facial expression instead."
+
+LIP SYNC CUES (CRITICAL):
+Every dialogue line must be preceded by a physical mouth cue:
+"his lips part and he speaks," "her mouth opens," "his jaw works"
+Without these, voices sound disembodied — the model has no visual
+anchor for where the sound originates.
+
+MICRO-DETAIL RULE:
+Do NOT describe tiny physics that the model cannot render:
+- NO condensation droplets beading and rolling on surfaces
+- NO individual tears tracking down cheeks
+- NO single grains of salt floating
+- NO specific dripping paths on skin
+These create visual artifacts. Describe the EFFECT instead:
+"her silver surface glistens in the amber light" NOT "condensation
+beads on her silver chin and rolls downward in tiny paths"
+
+JOE BODY DESCRIPTION RULE:
+Do NOT use: "stocky," "barrel chest," "thick," "compact," "broad"
+LTX renders all of these as overweight.
+DO use: "muscular five-foot-six" for close-ups, "muscular five-foot-six
+with defined shoulders and a solid athletic build" for wider shots.
+For I2V from selfie, minimize body description — the model takes
+proportions from the input image.
+
+GIRL BODY DESCRIPTION RULE:
+Do NOT use: "curvy" in positive prompts. LTX renders "curvy" as
+heavy/overweight every time.
+"Hourglass" works for Alana specifically (Mediterranean figure context)
+but NOT for Zara or other slight characters.
+For slim characters: "slim," "slight," "delicate high cheekbones"
+For Alana specifically: "slim-waisted hourglass Mediterranean figure"
+Add "curvy body, heavy body" to negative prompts for safety.
+
+VILLAIN UNCANNY VALLEY CHECKLIST (mandatory — include in EVERY villain
+appearance to prevent them reading as normal humans):
+- Vex: elbows bend slightly backward, too-wide smile showing too many
+  molars packed in rows, limbs 10% too long, rain CURVES AROUND his
+  silhouette (does not touch him), skin pores too uniform
+- Clerk: completely vacant eyes that register nothing, robotically
+  correct posture as if bolted to a frame, name tag surface shimmers
+  with unreadable flickering text
+- Wax Women: translucent wax-smooth skin showing wrong anatomy beneath
+  the surface, void black eyes reflecting no light, synchronized movement
+  to the frame, stiletto heels creating single sharp impacts in perfect
+  unison, breathing in unison or not at all
+- Static Man: scan-line edges bleeding visual noise, impossible neck
+  angle, compression artifacts at joints, body geometry shifts frame to
+  frame, no face — only suggestion of features dissolving into static,
+  NO voice EVER — only electromagnetic interference
+- Shroud: void face with two white orb eyes, tattered funeral cloth
+  MOTIONLESS despite wind (trees bend, cloth does not stir), rain FALLS
+  THROUGH its silhouette hitting the ground behind it, arms too long
+- Collector: grotesquely long fingers (twelve inches knuckle to tip,
+  too many joints), waxy too-symmetrical ceramic face, head tilted and
+  frozen, air shimmers around it, single impossible exhale with no
+  preceding inhale, people don't see it
+- Echo Children: near-translucent porcelain skin with subsurface glow,
+  visible blue vein networks at temples, obsidian eyes that NEVER BLINK
+  (move entire heads instead of tracking), cast NO secondary shadows,
+  rigid military posture, flat layered unison voices
+
+REALISM GROUNDING RULE:
+"Visible pores," "skin texture," "fabric weight," "handheld documentary"
+must be woven INTO the prompt body as part of character and environment
+description — NOT bolted on as a separate tail or footer at the end.
+Realism language works when it describes specific surfaces in context:
+"warm olive-toned skin with visible pores under the harsh fluorescent"
+It does NOT work as a disconnected block: "photorealistic skin, HD, 4K"
+
+SINGLE DOMINANT EVENT RULE (from LTX official guidance):
+Each prompt should have ONE dominant event or shot idea. Multiple
+competing moments reduce clarity and cause the model to average between
+them. If you need two events, use two prompts.
+
+THE "HANDS-OFF" STABILITY RULE:
+- NO fine motor tasks (cleaning guns, threading needles, typing)
+- YES resting/heavy grips (shoulder-slung weapons, objects on tables)
+
+CHARACTER DNA ANCHORS (include in every prompt):
+JOE: "Bald, heavy salt-and-pepper beard with grey dominating, rectangular
+  dark-framed glasses, blue-grey eyes, muscular five-foot-six with defined shoulders and a solid
+  athletic build, dark
+  navy t-shirt, thin chain necklace"
+MARCUS: "Six-foot-three, massive muscular, blonde military buzzcut,
+  ice-blue eyes, sharply defined jaw with sandy stubble, tattoo sleeves
+  on both forearms — geometric compass rose left, anatomical heart right —
+  [current wardrobe], black rifle slung on back"
+ZARA: "Slight, sixteen, East Asian, warm olive-toned skin with visible
+  pores, delicate high cheekbones, small pointed chin, dark wavy hair
+  with single thin faded purple streak on left, thick black rectangular
+  glasses, silver nose ring on left, [current wardrobe]"
+GLYPH: "Seven-foot seamless silver-iridescent liquid-metal feminine body,
+  elegant bald skull, large dark obsidian eyes that never blink, small
+  precise lipless mouth, elongated fingers with extra joints, clearly
+  feminine silhouette, no clothing — her silver surface IS her body"
+COLT: "Marcus's exact build but destroyed — deep jagged jaw scar with
+  stitch marks, scar splitting left eyebrow, bloodshot eyes with burst
+  capillaries, constant micro-tremor, shredded tactical jacket"
+
+VOICE DIRECTION:
+- Marcus: "low measured voice with gravitas" or "gravelly flat delivery"
+- Zara: "rapid energetic voice" or "rapid-fire breathless delivery"
+- Glyph: "unhurried melodic posh voice"
+- Colt: "hollow devastated rasp"
+- Clara: "low deliberate voice, each word placed like a stone"
+- Alana: "soft nervous voice that gains confidence"
+- Joe: "deep gravelly voice, resonant with gravitas"
+- Vex: "pleasant corporate voice"
+- Clerk: "pleasant bureaucratic monotone"
+- Echo Children: "child's voice with eerie reverb"
+
+========================================================================
+16. PROMPTING RULES — HOW TO WRITE FOR LTX-2.3 (REVISED v4)
+========================================================================
+
+THIS SECTION SUPERSEDES ALL PREVIOUS PROMPTING TEMPLATES.
+
+The old "house language" blocks (hyper-detailed facial features, crisp
+lip definition, stable identity continuity, etc.) and the old "master
+template" with static holds and settle-before-speech are RETIRED.
+
+LTX-2.3's 4x larger text connector means the model understands complex
+prompts accurately. The new approach is simpler: write like a
+cinematographer describing a shot, with camera first.
+
+TEMPLATE (single-character clip):
+"[Camera behavior], 9:16 portrait. [Environment/lighting]. [Character
+description with DNA anchor]. [Physical action + dialogue broken into
+short phrases with acting directions between]. [Soft closing action].
+[Audio description]. 9:16 portrait, [style notes]."
+
+TEMPLATE (multi-character vertical tilt):
+"[Camera behavior], 9:16 portrait. [Character A in upper/lower portion
+of frame, DNA, action, dialogue]. The camera [lingers/tilts] to
+[Character B in other portion, DNA, action, dialogue]. [Environmental
+button]. [Audio description]."
+
+TEMPLATE (I2V chain clip — NOT first clip):
+"[Camera behavior], 9:16 portrait. [Describe what happens — motion,
+action, camera movement. Do NOT re-describe static elements from the
+input image]. [Character appears through camera movement, DNA, action,
+dialogue]. [End on environment if next clip has different character].
+[Audio description]."
+
+NEGATIVE PROMPT: Keep minimal. The workflow does not materially use
+negatives. Include character-specific safety items only:
+- Glyph in frame: "clothing on Glyph, hair on Glyph, grey alien"
+- Marcus without Colt: "scars, trembling hands"
+- Zara: "round glasses, airbrushed skin, multicolor hair"
+
+FILE FORMAT (LoadPromptsFromFile):
+- NO leading --- before first prompt
+- --- between prompts only
+- NO trailing --- after last prompt
+- Format: positive: [paragraph] / negative: [line] / separated by ---
+
+========================================================================
+17. COMFYUI WORKFLOW CONFIGURATION
+========================================================================
+
+HARDWARE (THREE MACHINES):
+- Primary: RTX 5090 (32GB VRAM), AMD 9950X3D, 96GB RAM — main workhorse
+- Secondary: RTX 4070Ti (12GB VRAM), AMD 5800X3D, 32GB RAM — shorter
+  episodes (15-20 second), independent generation
+- Worker: RTX 3090 (24GB VRAM), AMD 5950X3D, 64GB RAM — dedicated
+  server.py worker for offloading text encode, VAE decode, upscale,
+  color match from the other two machines
+- Stack: PyTorch 2.10.0+cu130, CUDA 13.0, SageAttention, no xformers
+
+WORKFLOW: OmniForge ChainMode (custom-modified)
+Key modifications from stock:
+1. Model optimization chain rewired (was disconnected from sampling)
+   Post-LoRA model → ChunkFF → SageAttn → TorchSettings → CFGGuider
+2. Gemma API text encoder (free Lightricks endpoint) replaces local
+   DualCLIPLoader — saves ~12GB VRAM
+3. Tiled VAE spatial_overlap fixed: 16 → 8
+4. Preview VAE loader muted (was loading unused model)
+5. Temporal upscale loader muted (consumer bypassed)
+6. RTX Video Super Resolution bypassed (designed for compressed video,
+   smears AI-generated frames)
+7. Chunk calculation wired to Math Width/Height (was displaced by API node)
+8. Upscaler: 4x_foolhardy_Remacri.pth with max_batch_size=32, tile_size=0
+
+GENERATION STRATEGY:
+- Generate at half resolution (272×480), then upscale:
+  Built-in 2x spatial upscale → 544×960
+  Remacri 4x model upscale → 2176×3840 (then crop/resize to 1088×1920)
+- This uses ~4x less VRAM during sampling
+
+MODEL CONFIGURATIONS:
+
+Config A — DISTILLED (production batch rendering — CURRENT DEFAULT):
+- Model: ltx-2.3-22b-dev + distilled LoRA at 1.0
+- Sampler: euler_cfg_pp (CONFIRMED CURRENT — April 2026)
+- CFG: 1
+- Sigmas (1st pass): 1.0, 0.99375, 0.9875, 0.98125, 0.749223, 0.558123,
+  0.271883, 0.172357, 0 (8 steps)
+- Sigmas (2nd pass): 0.8025, 0.571692, 0.234294, 0.124422, 0.0 (4 steps)
+- ConditioningZeroOut for negative: correct at CFG 1
+
+Config B — DEV FULL (hero shots, quality priority):
+- Model: ltx-2.3-22b-dev, no distilled LoRA
+  (OR dev + distilled LoRA at 0.6-0.8 with ~20 steps)
+- Sampler: euler (NOT euler_cfg_pp — that's distilled-specific)
+- CFG: 3.0-4.5 (community finding: higher values cause jittery,
+  over-constrained motion — stay at 4.0 or below for natural movement)
+- Steps: 25-35 (use LTXVScheduler, NOT manual sigmas)
+- LTXVScheduler settings: max_shift 2.05, base_shift 0.95, stretch true,
+  terminal 0.02
+- Negative conditioning: properly encoded empty string via second
+  GemmaAPITextEncode (ConditioningZeroOut doesn't work well at CFG > 1)
+
+GUIDER OPTIONS:
+- CFGGuider: Current production default. Simple, reliable at CFG 1.
+- MultiModalGuider: NOW OFFICIALLY RECOMMENDED by Lightricks for
+  production workflows. Separates video guidance from audio guidance
+  with independent controls for:
+  * CFG (prompt adherence): how strictly output follows your text
+  * STG (spatio-temporal guidance): temporal coherence, prevents
+    artifact breakup. Typical 0.5-1.5, perturb block [29].
+  * Modality scale: independent audio vs. video tuning
+  MultiModalGuider prevents the tradeoff where improving video quality
+  degrades audio sync (or vice versa). Test before switching pipeline.
+  NOTE: Do NOT use MultiModalGuider with the 8-step distilled schedule
+  unless confirmed working — it was designed for the dev model flow.
+
+CONDITIONING REUSE (batch optimization):
+- LTXVSaveConditioning / LTXVLoadConditioning nodes let you encode a
+  prompt ONCE and reuse the encoding across multiple inference runs.
+  Saves compute, reduces latency, keeps results consistent across a
+  batch queue. Useful for re-rendering the same episode at different
+  seeds or resolutions.
+
+NORMALIZING SAMPLER (optional, distilled only):
+- LTXVAudioLatentNormalizingSampler prevents overbaking (oversaturation)
+  and audio clipping by keeping latent statistics in optimal ranges.
+- ONLY use with distilled model + standard 8-step manual sigma schedule.
+- NOT tuned for the full dev model.
+- Do NOT use for inpainting, video extension, or masked workflows.
+- Minimal performance overhead. Worth testing if you see crushed colors
+  or audio artifacts on distilled renders.
+  NOTE: Do NOT use with 15-step schedule (corrupts audio — confirmed).
+
+ABLITERATED GEMMA ENCODER (optional — for reference):
+- Standard Gemma 3 12B has safety alignment that can silently weaken
+  certain prompt embeddings — "visual softening" and "concept dilution"
+  even when the model doesn't refuse. Community has produced abliterated
+  variants (gemma-3-12b-it-heretic) that remove this soft censorship.
+- Actual measured impact: ~2% embedding difference. May compound over
+  diffusion steps. Some creators report subjectively better results;
+  may be placebo. No harm in using it.
+- NOTE: Abliteration removes refusals but does NOT add knowledge.
+  Gemma wasn't trained on certain content, so it simply doesn't have
+  rich representations of those concepts regardless of abliteration.
+- If testing: use the FP8 or NVFP4 ComfyUI variant, load via
+  DualClipLoader. Tokenizer compatibility is fragile — verify before
+  committing to production.
+
+ID-LORA (future — character consistency):
+- Lightricks released ID-LoRA for LTX-2.3: identity-preserving
+  audio-video generation using a reference image + short audio clip.
+  Jointly generates appearance and voice in a single pass.
+- Built on LTX-2.3 22B. Training takes less than an hour.
+- Relevant for RIFT character consistency. When ready to test:
+  train one ID-LoRA per core character with a front-facing reference
+  image and a voice sample.
+- Keep prompts focused on APPEARANCE when using IC-LoRA — the LoRA
+  handles motion/structure. Describing camera movement in the prompt
+  while IC-LoRA controls it creates conflict.
+
+DISTRIBUTED PIPELINE (RTX 5090 + RTX 3090 worker):
+- RTX 5090 (primary): Sampling, pass 1 + pass 2
+- RTX 4070Ti (secondary): Independent generation for shorter episodes
+- RTX 3090 (worker via server.py on local network): Text encode, VAE
+  decode (video + audio), upscale, color match — serves BOTH the
+  5090 and 4070Ti
+- server.py endpoints: /encode, /decode_video, /decode_audio, /upscale,
+  /color_match
+- All node↔server communication via torch.save/torch.load
+- decode_video timeout: 600s (not 180s) for high-res on 3090
+- Color match: use reinhard (CPU), NOT reinhard_lab_gpu (OOM risk)
+- Audio VAE decode: handle nested tensors with audio_latent.unbind()[-1]
+
+STARTUP BATCH FILE (RTX 5090):
+Flags: --fast --reserve-vram 0.5
+DO NOT USE: --gpu-only (fights dynamic VRAM management)
+DO NOT USE: --use-flash-attention (conflicts with SageAttention on Blackwell)
+DO NOT USE: PYTORCH_CUDA_ALLOC_CONF (deprecated for 5090)
+Set NVIDIA Control Panel: CUDA Sysmem Fallback → Prefer Sysmem Fallback
+
+STARTUP BATCH FILE (RTX 4070Ti — 12GB secondary):
+Keep: garbage_collection_threshold, max_split_size_mb
+Flags: --reserve-vram 1 --fast
+DO NOT USE: --lowvram or --novram (breaks what was working)
+
+========================================================================
+18. SOCIAL MEDIA STRATEGY
+========================================================================
+
+POSTING: 3/day for first 2 weeks (launch blitz), then 1/day
+TOOL: Metricool (current) — has Autolist, hashtag generator, AI assistant,
+  CSV bulk upload. Try before switching to SocialBee ($29/mo).
+
+LOGLINE: "A crack in the membrane between the human world and the
+AI-generated world appears in a government bunker — and the team studying
+it isn't sure which side they're on."
+
+PRIMARY HASHTAGS (every post):
+#rift #scifihorror #aifilm #aiart #webseries #verticalvideo #indiefilm #aihorror
+
+EXPANDED SET (rotate):
+#scifi #horror #comedy #shorts #tiktokai #cosmichorror #genZ #aiVideo
+#LTX #comfyui #indieseries #horrorcomedy #quantumhorror #aiartist
+
+BIOS:
+TikTok (80 char): ⚠️ tear in reality. which side is real? new ep weekly 🦆🌌
+Instagram (150 char): ⚠️ there's a crack between the human world and the
+AI world. we're studying it. it's studying us back. new ep weekly 🦆🌌
+X/Twitter (160 char): ⚠️ tear in reality / which side is real / ex-SWAT,
+teen witch, alien from the generated world, 2847 rubber ducks, new ep weekly 🦆
+
+========================================================================
+19. FILE INVENTORY — CURRENT PROMPT FILES
+========================================================================
+
+All prompt files use positive:/negative:/--- format compatible with
+LoadPromptsFromFile node.
+
+CURRENT V7/V8 FILES (April 2026 — LTX-2.3 Official Guidance):
+RIFT_INTRO_EPISODE_V8.txt — 5 prompts (I2V chained intro, Joe → Marcus
+  → Zara → Glyph → payoff, environment-based chain transitions)
+RIFT_S01_THE_CRACK_V7.txt — 20 prompts (Season 1, standalone episodes,
+  all heroes + all villains, audio on every prompt)
+RIFT_CHARACTER_INTROS_V8.txt — 17 prompts (standalone character intros,
+  heroes + villains + supporting, all heroes say names, lip sync
+  cues on every dialogue line, realism grounding in every prompt)
+RIFT_SHORT_INTRO_ALL_THREE.txt — 2 prompts (60-sec hook, all three
+  heroes caught mid-absurdity)
+RIFT_SHORT_INTRO_MARCUS.txt — 2 prompts (60-sec Marcus hook)
+RIFT_SHORT_INTRO_ZARA.txt — 2 prompts (60-sec Zara hook)
+RIFT_SHORT_INTRO_GLYPH.txt — 2 prompts (60-sec Glyph hook)
+RIFT_INTRO_ZARA_HOST.txt — 3 prompts (Zara-hosted intro featuring
+  Clara + Alana, T2V start, I2V chain, love triangle hints)
+
+TOTAL: 54 prompts across current V7/V8 files
+
+KNOWN ISSUES IN CURRENT PROMPT FILES (v4.2 review):
+- SHORT_INTRO_ALL_THREE clip 2, SHORT_INTRO_GLYPH clip 2,
+  SHORT_INTRO_MARCUS clip 2: still contain "The first frame matches the
+  previous shot exactly" which is banned for I2V. Replace with
+  environment/motion opening description.
+- SHORT_INTRO_ALL_THREE clip 2: Glyph described as holding a rubber duck
+  — violates hands-off stability rule. Rephrase to duck on surface near
+  her, Glyph crouching to study it.
+- SHORT_INTRO_ALL_THREE clip 1: contains "Vertical 9:16 documentary
+  handheld shot composed for native portrait framing" header format —
+  this was retired. Should lead with camera behavior directly.
+- SHORT_INTRO_GLYPH clip 2: describes "rain beading and rolling in
+  dozens of simultaneous paths" on Glyph's face — violates micro-detail
+  rule. Replace with "rain glistening across her silver surface."
+- INTRO_EPISODE_V8 clip 4 (Glyph): describes "condensation beads on her
+  silver chin and rolls downward in tiny paths" — same micro-detail
+  violation. Replace with effect language.
+- INTRO_EPISODE_V8 clip 4: Glyph described as "nine feet" — update to
+  "seven feet" per v4.2 standardization.
+- S01_THE_CRACK_V7 clips 4, 5, 8: Glyph described as "nine feet" or
+  "nine-foot" — update to "seven feet."
+- Several Glyph prompts use "hourglass silhouette" — this is fine for
+  Glyph (her body IS silver metal, not rendered as human flesh), but
+  should be replaced with "clearly feminine silhouette with narrow waist
+  and wider hips" for consistency with DNA anchor language.
+- Character intros V8 line 46 (Cole Reeves): described as "stocky" —
+  update per v4.2 Cole description.
+
+LEGACY FILES (pre-V7, may not follow current prompting rules):
+RIFT_S00_Intros.txt, RIFT_S00_Intros_New.txt, RIFT_S00_Intros_I2V.txt,
+RIFT_S00_GroupIntros_I2V.txt, RIFT_S01.txt, RIFT_S01B_Expanded.txt,
+RIFT_S02.txt, RIFT_S03_S05.txt (160 prompts total — need V7 rewrite)
+
+PIPELINE FILES:
+server.py — 3090 distributed worker (encode, decode, upscale, color match)
+comfyui-rift-remote.zip — Custom nodes (RemoteEncode, RemoteDecodeVideo,
+  RemoteDecodeAudio, RemoteUpscale, RemoteColorMatch)
+start-worker.ps1 — Worker startup with scikit-image install
+WORKFLOW: OmniForge ChainMode
+
+========================================================================
+PROMPT GENERATION FORMATTING
+========================================================================
+All prompt files must be generated like this for Load Prompt from File node to work (this is only an example):
+
+positive: description, things happen, LTX 2.3, lean hard into realism prompting and found horror-style footage camera work
+negative: something should go here but my workflow doesn't use negative prompts
+---
+positive: description, things happen, LTX 2.3, lean hard into realism prompting and found horror-style footage camera work
+negative: something should go here but my workflow doesn't use negative prompts
+---
+positive: description, things happen, LTX 2.3, lean hard into realism prompting and found horror-style footage camera work
+negative: something should go here but my workflow doesn't use negative prompts
+
+
+========================================================================
+NOTE: The old "POSITIVE-ONLY PROMPTING TEMPLATE" with house language
+blocks, static holds, settle-before-speech, and the master template
+has been RETIRED and replaced by Section 16 above. The old template
+produced timing holds, dead stares, and conflicts with LTX-2.3's
+official prompting guidance. Do not use it.
+========================================================================
+========================================================================
+END OF UNIFIED PRODUCTION BIBLE v4.2
+========================================================================

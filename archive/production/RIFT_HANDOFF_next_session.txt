@@ -1,0 +1,178 @@
+# RIFT SESSION HANDOFF
+Generated: 2026-06-28 (end of session)
+Archive excerpt. Local network details, transcript paths and unrelated setup notes omitted.
+
+================================================================
+1. WHAT THIS SESSION DID (high level)
+================================================================
+Two threads, both COMPLETE:
+
+A) Finished hardening the PIPEWORKS LTX Enhancer ComfyUI node:
+   - Fixed the "randomize" config-path bug (robust path resolution)
+   - Converted api_endpoint + model to config-driven DROPDOWNS
+   - Fixed Gemini 400 (removed top-level "seed" from openai_compat body)
+   - Fixed DeepSeek 400 (image-gating: only send image to vision models)
+   - Added persisted-defaults system (settings survive node recreate)
+
+B) Rewrote ALL 21 GHOSTS LTX vignettes into the structured shot-list
+   format (header + numbered Shot N beats + woven Dialogue/Sound FX).
+
+Node is confirmed WORKING end-to-end on the Gemini path ("Alright, nice,
+working" + "working" after the seed fix). DeepSeek confirmed text-only.
+
+================================================================
+2. THE ENHANCER NODE  CURRENT STATE
+================================================================
+FILE: F:\ComfyUI_windows_portable_nvidia\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-pipeworks-ltx-enhancer\nodes.py
+CLASS: PIPEWORKS_LTX_Ollama_Enhancer  (display: "PIPEWORKS LTX Enhancer (Ollama)")
+CONFIG (personas): same folder \persona_config.json
+SIDECAR (auto-written): same folder \_last_used_defaults.json  (created on first run)
+STUDIO CONFIG (keys/endpoints): G:\Prompt Studio\rift_studio_config.json
+
+CONFIRMED FACTS (do not re-litigate):
+  - Gemini over OpenAI-compat = VISION path. Works. Does not refuse Joe's content.
+  - Gemini rejects top-level "seed" (400 INVALID_ARGUMENT). Seed is NOT sent on
+    the openai_compat path. (Still sent on the ollama path.)
+  - DeepSeek-V4 = TEXT-ONLY over its compat API. Rejects image_url content part
+    (400: unknown variant `image_url`). Node now DROPS the image for non-vision
+    compat models and runs text-only with a console note.
+  - Local Ollama (6900XT box, [private endpoint omitted]) = off-cloud/uncensored
+    text path for entity/horror where safety alignment dilutes concepts.
+
+ARCHITECTURE SETTLED:
+  - Gemini API  -> SFW / persona / vision (I2V-from-first-frame) work
+  - Local Ollama (Qwen3-abliterated) -> entity/horror text-only
+  - DeepSeek -> text-only alternative
+
+KEY MECHANISMS IN THE NODE:
+  - _resolve_studio_config_path(widget): env PIPEWORKS_STUDIO_CONFIG -> widget
+    value IF it's a real existing file -> hardcoded DEFAULT_STUDIO_CONFIG.
+    Rejects control keywords ("randomize" etc). studio_config_path widget now
+    lives in OPTIONAL, defaults "", auto-resolves. LEAVE IT BLANK.
+  - _load_studio_endpoint_options(): reads config at import -> ENDPOINT_OPTIONS
+    (Gemini, DeepSeek) and MODEL_OPTIONS (union of all endpoints' models + local
+    Ollama default, dedup, order-preserved). Drives the two dropdowns.
+    TRADEOFF: combos built at import time. Model list is ONE combined list (can't
+    filter model-by-endpoint without a JS extension). Add models to config +
+    restart ComfyUI to refresh.
+  - Mode auto-detect (no dependency cycle): force_i2v > ref_count(>0=i2v,0=t2v)
+    > mode dropdown.
+  - Image gating: model_is_vision = name matches _VISION_HINTS (gemini/vl/llava/
+    etc). openai_compat + non-vision -> drop image. ollama -> keep image always.
+  - PERSISTED DEFAULTS: _BUILTIN_DEFAULTS (set to Joe's real working setup) ->
+    _load_node_defaults() merges sidecar over builtins (with combo-validity
+    guards) -> NODE_DEFAULTS -> INPUT_TYPES reads every default from NODE_DEFAULTS.
+    _save_node_defaults(...) is called at top of enhance() after the enabled guard,
+    writing the run's widget values to the sidecar. So a node RECREATE comes up
+    pre-configured, and changing+running a setting makes it the new default.
+    Builtins: persona=ltx_official_i2v, mode=i2v, backend=openai_compat,
+    model=gemini-3.1-pro-preview, api_endpoint=Gemini, keep_alive_zero=False,
+    temperature=0.7, seed=0, validate=True, append_warnings=False.
+
+PERSONAS in persona_config.json (relevant):
+  - none (general enhancer), meiling, suki (locked DNA overlays)
+  - ltx_official_t2v, ltx_official_i2v: "standalone":true -> the verbatim
+    Lightricks Gemma system prompt is used ALONE (skips general_core/mode/banned).
+    _validate skips RIFT word-count + I2V-anchor checks for standalone personas
+    (only banned-descriptor check applies).
+
+PENDING / TO VERIFY NEXT SESSION (node):
+  - RELOAD ComfyUI to pick up this session's code (path fix, dropdowns, seed fix,
+    image-gating, persisted defaults). On reload:
+      * api_endpoint + model show as dropdowns
+      * studio_config_path is at the bottom (optional), blank, and a recreate
+        no longer carries a stray "randomize" control
+      * a fresh/recreated node comes up on the builtin defaults above
+      * after one real run, _last_used_defaults.json appears in the node folder
+  - CAVEAT on persisted defaults: the sidecar is a single GLOBAL "last used" set,
+    not per-node. Two enhancer nodes with different settings -> whichever ran last
+    wins as the default for the NEXT freshly-created node. Existing saved-workflow
+    nodes keep their own saved values. For Joe's single-enhancer usage this is
+    correct. True per-node memory would need a JS extension (not built; offer if
+    he asks).
+
+================================================================
+3. GHOSTS LTX FILE  DONE
+================================================================
+FILE: F:\ComfyUI_windows_portable_nvidia\ComfyUI_windows_portable\ComfyUI\custom_nodes\comfyui-inspire-pack\prompts\example\RIFT PROMPTS\_LTX_T2V_v19\RIFT_VIGNETTES_GHOSTS_21x30s_LTX_v20test.txt
+
+All 21 vignettes rewritten to structured shot-list format:
+  - Header line: medium commitment + "One single continuous unbroken
+    point-of-view take... no edits and no cuts" + static scene setup + POV/
+    unseen-operator note.
+  - Numbered "Shot N: [POV, Handheld, <camera intent>]" beats.
+  - Woven "(Dialogue (voice direction, gravelly Boston accent): -- "...")" and
+    "(Sound FX: ...)" blocks placed at the beat where they occur.
+  - All original dialogue preserved VERBATIM, just relocated.
+  - Operator never shown: disembodied hand entering frame, or "the camera moves"
+    for moving-POV shots (NEVER "he walks"  that spawns phantom bodies).
+  - Every negative carries the full cut-prevention set (scene change, hard cut,
+    jump cut, multiple shots, separate shots, edited footage) + per-scene guards
+    + phantom guards.
+  - Parser-clean: paired positive/negative, --- between only, no leading/trailing
+    ---, ASCII only. Verified file ends on vignette 21 (Whitcomb angel) negative
+    with no trailing separator.
+
+The 21 (in order): 1 door/gazebo/hallway/lone-man-follow, 2 textile mill girl +
+3rd-floor windows light, 3 Continental soldier roadblock through windshield,
+4 lake raft wet footprints + dive, 5 fieldstone well rubber duck + echoing voice
+("he says hello / you already know"), 6 self-repairing wall in wrong order,
+7 orchard invisible ladder-climber + sliding basket, 8 frost grave in 91-degree
+August, 9 wicker rocking chair + invisible footsteps + screen door, 10 steel
+bridge ghost riveter 1937 + glowing dropped rivet, 11 Polaroids  7th ejects with
+two figures, 12 belfry 13th bell + motionless bell + still pigeons (fears
+"fourteen"), 13 self-driving hearse signaling, 14 dead payphone (line pulled
+2004) collect call from house on Milk Street, 15 bathroom mirror handprints
+pressing OUT, too tall, 16 Victorian dollhouse lights + 2-inch figure + second
+smaller figure, 17 barn lantern climbing missing stairs over collapsed floor,
+18 library yearbook back-row featureless figure that moves between pages,
+19 empty-house piano hymn, can't get past the bridge, 20 predawn milk bottles
+(dairy closed 1971) + note "I know why", 21 Whitcomb 1891 granite angel head
+tracking/anticipating the camera.
+
+DOOR VIGNETTE (#1) is the dialed-in reference: 4 shots, opener "alright,
+everybody saw the video. The door, the guy. I'm back and I brought a flashlight
+this time." -> open door reveals long hallway + lone distant man -> man turns,
+knowing smile, exits left into side corridor -> Joe pushes in, talks himself into
+following ("should I follow him? I think I have to... If I stop posting, you all
+know why.").
+
+================================================================
+4. LTX-2.3 SHOT-LIST FINDING (the crux  already settled, don't re-derive)
+================================================================
+The "Shot N: [tag]" numbered format does NOT produce cuts. LTX renders ONE
+continuous smooth take and reads shot markers as ordered temporal BEATS within
+that single take. Joe empirically confirmed: the official Gemma enhancer
+(node 274 TextGenerateLTX2Prompt, use_default_template=true) PRESERVES shot-list
+structure verbatim and "the video comes out exactly as written" as one continuous
+shot. So shot-list = clean per-beat ordering + per-beat camera intent (prevents
+beat-bleed), NOT a way to get edits. (Earlier in the lineage Claude briefly
+over-pivoted to FLF/prose based on web articles about base prose prompts  that
+was corrected. Those articles don't apply to Joe's enhancer-normalized shot-list
+pipeline.)
+
+PHANTOM-PEOPLE ROOT CAUSE (also settled): "semantic entanglement  all video
+attends to all prompt," so every ambiguous pronoun / "you guys" / "he" in a POV
+prompt spawns extra rendered people. FIX: Joe IS the camera (write "the camera
+moves forward," never "he walks"); lock figures singular + distant ("one lone
+man," repeated); drop complex hand sequences (door just "swings open"); add
+phantom guards to negatives ("a second man, a third person, a figure behind the
+camera").
+
+================================================================
+5. OPEN / NEXT ACTIONS
+================================================================
+PENDING:
+  [ ] Reload ComfyUI; verify node dropdowns + persisted-defaults behavior
+      (see section 2 "PENDING / TO VERIFY").
+  [ ] Run the dialed-in door vignette through the Gemini I2V-from-frame path end
+      to end now that seed + image-gating bugs are fixed; eyeball output quality.
+  [ ] DECISION: move the other v20test files to structured shot-list format now
+      that GHOSTS is done and the format is validated? Candidates:
+        - SIGHTINGS: F:\...\_LTX_T2V_v19\RIFT_VIGNETTES_SIGHTINGS_10x30s_LTX_v19.txt
+          (this was the ORIGINAL proven shot-list reference  may already be in
+          format; check before rewriting)
+        - ENTITIES vignettes
+        - "Team Solo" vignettes
+  [ ] (Optional, only if asked) per-node persisted defaults via a JS extension.
+  [ ] (Optional) per-endpoint model dropdown filtering via a JS extension.
